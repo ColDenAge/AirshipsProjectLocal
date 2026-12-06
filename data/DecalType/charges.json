@@ -1,0 +1,62 @@
+[
+	{
+		"name": "SMALL_CHARGE",
+		"variants": ["MEDIUM_CHARGE", "LARGE_CHARGE"], "variantType": "SIZES",
+		"categories": ["HERALDRY"], "sort": 80,
+		"w": 1, "h": 1,
+		"charge": {
+			"w": 16, "h": 16,
+			"tint": "ARMS0"
+		}
+	},
+	{
+		"name": "MEDIUM_CHARGE",
+		"w": 2, "h": 2,
+		"charge": {
+			"w": 32, "h": 32,
+			"tint": "ARMS0"
+		}
+	},
+	{
+		"name": "LARGE_CHARGE",
+		"w": 3, "h": 3,
+		"charge": {
+			"w": 48, "h": 48,
+			"tint": "ARMS0"
+		}
+	},
+	{
+		"name": "MODERN_GOLD_CHARGE",
+		"variants": ["ORNATE_GOLD_CHARGE"],
+		"categories": ["HERALDRY"], "sort": 90,
+		"w": 2, "h": 2,
+		"flipWithShip": true,
+		"appearances": [
+			{ "appearance": { "src": "modules", "x": 46, "y": 61, "h": 2, "flipped": true } },
+			{ "x": 16, "appearance": { "src": "modules", "x": 46, "y": 61, "h": 2 } }
+		],
+		"charge": {
+			"x": 8, "y": 8,
+			"w": 16, "h": 16,
+			"tincture": "OR"
+		},
+		"subColor": { "r": 245, "g": 228, "b": 116 },
+		"subBaseColor": { "r": 88, "g": 92, "b": 96 }
+	},
+	{
+		"name": "ORNATE_GOLD_CHARGE",
+		"w": 2, "h": 2,
+		"flipWithShip": true,
+		"appearances": [
+			{ "appearance": { "src": "modules", "x": 47, "y": 61, "h": 2, "flipped": true } },
+			{ "x": 16, "appearance": { "src": "modules", "x": 47, "y": 61, "h": 2 } }
+		],
+		"charge": {
+			"x": 8, "y": 8,
+			"w": 16, "h": 16,
+			"tincture": "OR"
+		},
+		"subColor": { "r": 245, "g": 228, "b": 116 },
+		"subBaseColor": { "r": 88, "g": 92, "b": 96 }
+	}
+]

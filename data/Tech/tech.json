@@ -1,0 +1,571 @@
+[
+    {
+        "name": "OFFICER_TRAINING",
+        "sort": 50,
+        "tier": 0,
+        "bonuses": [ "FLEET_ACADEMY_UNLOCK", "GARRISON" ],
+        "img": { "src": "tech", "x": 0, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "MILITARY_TRAINING",
+        "sort": 100,
+        "tier": 0,
+        "bonuses": [ "MARINES", "FIRE_EXTINGUISHERS" ],
+        "aliases": [ "FIRE_SAFETY" ],
+        "img": { "src": "tech", "x": 0, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "RIFLING",
+        "sort": 230,
+        "tier": 0,
+        "bonuses": [ "RIFLES" ],
+        "img": { "src": "tech", "x": 128, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "GUNNERY",
+        "sort": 250,
+        "tier": 0,
+        "bonuses": [ "CANNONS" ],
+        "img": { "src": "tech", "x": 832, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "MACHINERY",
+        "sort": 300,
+        "tier": 0,
+        "bonuses": [ "PROPELLERS", "TRACKS" ],
+        "img": { "src": "tech", "x": 576, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "MERCANTILISM",
+        "sort": 360,
+        "tier": 0,
+        "bonuses": [ "MERCANTILISM" ],
+        "img": { "src": "tech", "x": 128, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ENERGISED_SUSPENDIUM",
+        "sort": 400,
+        "tier": 0,
+        "bonuses": [ "SUSPENDIUM_CHAMBERS" ],
+        "img": { "src": "tech", "x": 320, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "EXPLOSIVES",
+        "sort": 150,
+        "tier": 0,
+        "bonuses": [ "BOMBS" ],
+        "img": { "src": "tech", "x": 448, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "EMPIRICISM",
+        "sort": 500,
+        "tier": 0,
+        "bonuses": [ "FIELD_STATION" ],
+        "img": { "src": "tech", "x": 192, "y": 448, "w": 64, "h": 64 }
+    },
+    
+    {
+        "name": "SECURITY",
+        "sort": 1000,
+        "tier": 1,
+        "bonuses": [ "POLICE", "SPY_AGENCY_UNLOCK" ],
+        "dependencies": [ "OFFICER_TRAINING" ],
+        "img": { "src": "tech", "x": 64, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "AERIAL_CORPS",
+        "sort": 1100,
+        "tier": 1,
+        "bonuses": [ "HUSSARS", "HARPOONS" ],
+        "dependencies": [ "MILITARY_TRAINING" ],
+        "aliases": [ "AERIAL_TACTICS" ],
+        "img": { "src": "tech", "x": 256, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "AMMO_STORAGE",
+        "sort": 1200,
+        "tier": 1,
+        "choices": [
+            {
+                "name": "EFFICIENT_AMMO_STORAGE",
+                "bonuses": [ "EFFICIENT_AMMO_STORAGE" ],
+                "img": { "src": "tech", "x": 256, "y": 192, "w": 64, "h": 64 }
+            },
+            {
+                "name": "SAFER_AMMO_STORAGE",
+                "bonuses": [ "SAFER_AMMO_STORAGE" ],
+                "img": { "src": "tech", "x": 320, "y": 192, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "MILITARY_TRAINING" ]
+    },
+    {
+        "name": "HEAVY_WOODEN_ARMOUR",
+        "sort": 1570,
+        "tier": 1,
+        "bonuses": [ "HEAVY_WOODEN_ARMOUR", "SPONSONS", "SHIPYARD" ],
+        "dependencies": [ "GUNNERY" ],
+        "aliases": [ "SPONSONS" ],
+        "img": { "src": "tech", "x": 896, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "METALLURGY",
+        "sort": 1550,
+        "tier": 1,
+        "bonuses": [ "MEDIUM_STEEL_ARMOUR", "IMPERIAL_CANNON", "METALLURGY_SAW_BONUS" ],
+        "dependencies": [ "GUNNERY" ],
+        "img": { "src": "tech", "x": 768, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ARTICULATED_MACHINERY",
+        "sort": 1600,
+        "tier": 1,
+        "bonuses": [ "BUZZSAW", "LEGS" ],
+        "dependencies": [ "MACHINERY" ],
+        "aliases": [ "LANDSHIPS" ],
+        "img": { "src": "tech", "x": 448, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "OPTICS",
+        "sort": 1540,
+        "tier": 1,
+        "bonuses": [ "TELESCOPES", "DECK_GUNS" ],
+        "dependencies": [ "RIFLING" ],
+        "img": { "src": "tech", "x": 512, "y": 128, "w": 64, "h": 64 }
+    },
+    {
+        "name": "HIGH_PRESSURE_SUSPENDIUM",
+        "sort": 1700,
+        "tier": 1,
+        "bonuses": [ "UNIVERSITY_UNLOCK", "HIGH_PRESSURE_SUSPENDIUM" ],
+        "dependencies": [ "ENERGISED_SUSPENDIUM", "EMPIRICISM" ],
+        "img": { "src": "tech", "x": 704, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ECONOMICS",
+        "sort": 1680,
+        "tier": 1,
+        "choices": [
+            {
+                "name": "AUTARKY",
+                "bonuses": [ "AUTARKY" ],
+                "img": { "src": "tech", "x": 576, "y": 448, "w": 64, "h": 64 }
+            },
+            {
+                "name": "TRADING",
+                "bonuses": [ "TRADING" ],
+                "img": { "src": "tech", "x": 640, "y": 448, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "MERCANTILISM" ]
+    },
+    {
+        "name": "ADVANCED_EXPLOSIVES",
+        "sort": 1300,
+        "tier": 1,
+        "bonuses": [ "ROCKETS" ],
+        "dependencies": [ "EXPLOSIVES" ],
+        "img": { "src": "tech", "x": 192, "y": 192, "w": 64, "h": 64 }
+    },
+    
+    {
+        "name": "CIVIL_SOCIETY",
+        "sort": 2000,
+        "tier": 2,
+        "choices": [
+            {
+                "name": "SURVEILLANCE_STATE",
+                "bonuses": [ "SURVEILLANCE_STATE" ],
+                "img": { "src": "tech", "x": 256, "y": 448, "w": 64, "h": 64 }
+            },
+            {
+                "name": "FREE_PRESS",
+                "bonuses": [ "FREE_PRESS" ],
+                "img": { "src": "tech", "x": 384, "y": 448, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "SECURITY" ]
+    },
+        {
+        "name": "ELITE_INFANTRY",
+        "sort": 2050,
+        "tier": 2,
+        "bonuses": [ "GRAPPLING_HOOKS", "TRAINED_MUSKETEERS", "GRENADIER_CONDITIONING" ],
+        "dependencies": [ "AERIAL_CORPS" ],
+        "img": { "src": "tech", "x": 0, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "AERIAL_STRATEGY",
+        "sort": 2040,
+        "tier": 2,
+        "bonuses": [ "COMMAND_CENTRES", "FLIGHT_CENTRES", "OBSERVATION_DOMES" ],
+        "dependencies": [ "SECURITY", "AERIAL_CORPS" ],
+        "img": { "src": "tech", "x": 0, "y": 384, "w": 64, "h": 64 }
+    },
+    {
+        "name": "FORTIFICATIONS",
+        "sort": 2720,
+        "tier": 2,
+        "bonuses": [ "MASSIVE_STONE_WALLS", "FASTER_BUILDING_CONSTRUCTION", "FASTER_UPGRADE_CONSTRUCTION" ],
+        "dependencies": [ "ECONOMICS" ],
+        "img": { "src": "tech", "x": 736, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "HEAVY_CANNON",
+        "sort": 2530,
+        "tier": 2,
+        "bonuses": [ "HEAVY_CANNON" ],
+        "dependencies": [ "METALLURGY", "HEAVY_WOODEN_ARMOUR" ],
+        "img": { "src": "tech", "x": 672, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "GYROSCOPES",
+        "sort": 2500,
+        "tier": 2,
+        "bonuses": [ "TURRETS" ],
+        "dependencies": [ "OPTICS" ],
+        "img": { "src": "tech", "x": 384, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "MACHINING",
+        "sort": 2700,
+        "tier": 2,
+        "bonuses": [ "GATLING_GUNS", "GATLING_SKYBOATS", "FACTORY" ],
+        "dependencies": [ "ARTICULATED_MACHINERY", "ECONOMICS" ],
+        "img": { "src": "tech", "x": 512, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "HEAVIER_THAN_AIR_FLIGHT",
+        "sort": 2200,
+        "tier": 2,
+        "bonuses": [ "TRIPLANES" ],
+        "dependencies": [ "AERIAL_CORPS" ],
+        "img": { "src": "tech", "x": 64, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "COMBUSTIBLES",
+        "sort": 2300,
+        "tier": 2,
+        "bonuses": [ "FLAMETHROWERS" ],
+        "dependencies": [ "ADVANCED_EXPLOSIVES" ],
+        "img": { "src": "tech", "x": 800, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "SCIENTIFIC_SUSPENDIUM_MINING",
+        "sort": 2780,
+        "tier": 2,
+        "bonuses": [ "LARGE_SUSPENDIUM_CHAMBERS", "AIR_DRAGOONS" ],
+        "dependencies": [ "HIGH_PRESSURE_SUSPENDIUM" ],
+        "img": { "src": "tech", "x": 608, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "CARTOGRAPHY",
+        "sort": 2800,
+        "tier": 2,
+        "bonuses": [ "CARTOGRAPHY" ],
+        "dependencies": [ "HIGH_PRESSURE_SUSPENDIUM" ],
+        "img": { "src": "tech", "x": 832, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "BIOMIMETICS",
+        "isSpider": true,
+        "sort": 2600,
+        "tier": 2,
+        "bonuses": [ "SPIDER_LEGS", "MECH_TENTACLES" ],
+        "dependencies": [ "ARTICULATED_MACHINERY" ],
+        "img": { "src": "tech", "x": 256, "y": 256, "w": 64, "h": 64 }
+    },
+    
+    {
+        "name": "BUREAUCRACY",
+        "sort": 3000,
+        "tier": 3,
+        "bonuses": [ "IMPROVED_LOGISTICS", "BUREAUCRACY_LESS_UNREST" ],
+        "dependencies": [ "CIVIL_SOCIETY", "AERIAL_STRATEGY" ],
+        "img": { "src": "tech", "x": 448, "y": 448, "w": 64, "h": 64 }
+    },
+    
+    {
+        "name": "SUSPENDIUM_CANNON",
+        "sort": 3700,
+        "tier": 3,
+        "bonuses": [ "SUSPENDIUM_CANNON" ],
+        "dependencies": [ "MACHINING", "SCIENTIFIC_SUSPENDIUM_MINING" ],
+        "img": { "src": "tech", "x": 64, "y": 256, "w": 64, "h": 64 }
+    },
+    {
+        "name": "EXPERIMENTAL_RESEARCH",
+        "sort": 3800,
+        "tier": 3,
+        "bonuses": [ "MAD_SCIENCE_LAB" ],
+        "dependencies": [ "SCIENTIFIC_SUSPENDIUM_MINING" ],
+        "img": { "src": "tech", "x": 768, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ADVANCED_METALLURGY",
+        "sort": 3550,
+        "tier": 3,
+        "bonuses": [ "HEAVY_STEEL_ARMOUR", "INCREASED_CANNON_DAMAGE", "INCREASED_SAW_DAMAGE" ],
+        "dependencies": [ "HEAVY_CANNON", "BIOMIMETICS" ],
+        "img": { "src": "tech", "x": 0, "y": 256, "w": 64, "h": 64 }
+    },
+    {
+        "name": "SMALL_ARMS_BALLISTICS",
+        "sort": 3620,
+        "tier": 3,
+        "choices": [
+            {
+                "name": "ARMOUR_PIERCING_ROUNDS",
+                "bonuses": [ "ARMOUR_PIERCING_ROUNDS" ],
+                "img": { "src": "tech", "x": 384, "y": 384, "w": 64, "h": 64 }
+            },
+            {
+                "name": "LIGHTWEIGHT_ROUNDS",
+                "bonuses": [ "LIGHTWEIGHT_ROUNDS" ],
+                "img": { "src": "tech", "x": 384, "y": 320, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "MACHINING" ]
+    },
+    {
+        "name": "COMPUTERS",
+        "sort": 3500,
+        "tier": 3,
+        "bonuses": [ "COMPUTERS", "CLOCKWORK_HUSSARS" ],
+        "dependencies": [ "GYROSCOPES" ],
+        "img": { "src": "tech", "x": 864, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "AUTOMATED_LOADING_SYSTEMS",
+        "sort": 3530,
+        "tier": 3,
+        "bonuses": [ "HEAVY_TURRETS" ],
+        "dependencies": [ "GYROSCOPES", "HEAVY_CANNON" ],
+        "img": { "src": "tech", "x": 896, "y": 256, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ANTI_AIR_TACTICS",
+        "sort": 3600,
+        "tier": 3,
+        "bonuses": [ "FLAK_CANNONS" ],
+        "dependencies": [ "MACHINING" ],
+        "img": { "src": "tech", "x": 928, "y": 192, "w": 64, "h": 64 }
+    },
+    {
+        "name": "LOADING_DRILLS",
+        "sort": 3030,
+        "tier": 3,
+        "choices": [
+            {
+                "name": "FASTER_CANNON_RELOAD",
+                "bonuses": [ "FASTER_CANNON_RELOAD" ],
+                "img": { "src": "tech", "x": 320, "y": 256, "w": 64, "h": 64 }
+            },
+            {
+                "name": "SAFER_CANNONS",
+                "bonuses": [ "SAFER_CANNONS" ],
+                "img": { "src": "tech", "x": 384, "y": 256, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "ELITE_INFANTRY" ]
+    },
+    {
+        "name": "AERODYNAMICS",
+        "sort": 3180,
+        "tier": 3,
+        "bonuses": [ "AERODYNAMICS", "BIPLANES" ],
+        "dependencies": [ "HEAVIER_THAN_AIR_FLIGHT" ],
+        "img": { "src": "tech", "x": 64, "y": 320, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ADVANCED_FLIGHT",
+        "sort": 3200,
+        "tier": 3,
+        "bonuses": [ "BOMBERS", "ROCKET_PLANES", "FLIGHT_HANGARS" ],
+        "dependencies": [ "HEAVIER_THAN_AIR_FLIGHT" ],
+        "img": { "src": "tech", "x": 512, "y": 256, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ADVANCED_FLAMMABLES",
+        "sort": 3300,
+        "tier": 3,
+        "choices": [
+            {
+                "name": "HIGH_PRESSURE_JELLY",
+                "bonuses": [ "HIGH_PRESSURE_JELLY" ],
+                "img": { "src": "tech", "x": 256, "y": 320, "w": 64, "h": 64 }
+            },
+            {
+                "name": "HIGH_TEMPERATURE_JELLY",
+                "bonuses": [ "HIGH_TEMPERATURE_JELLY" ],
+                "img": { "src": "tech", "x": 192, "y": 320, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "COMBUSTIBLES" ]
+    },
+    {
+        "name": "CYBERNETICS",
+        "sort": 3400,
+        "tier": 3,
+        "bonuses": [ "TORPEDOES" ],
+        "dependencies": [ "COMBUSTIBLES", "GYROSCOPES" ],
+        "img": { "src": "tech", "x": 128, "y": 256, "w": 64, "h": 64 }
+    },
+    
+    {
+        "name": "MILITARY_ORGANISATION",
+        "sort": 4100,
+        "tier": 4,
+        "choices": [
+            {
+                "name": "UNIVERSAL_CONSCRIPTION",
+                "bonuses": [ "UNIVERSAL_CONSCRIPTION" ],
+                "img": { "src": "tech", "x": 448, "y": 256, "w": 64, "h": 64 }
+            },
+            {
+                "name": "MARTIAL_CASTE",
+                "bonuses": [ "MARTIAL_CASTE", "BETTER_GUARDS" ],
+                "img": { "src": "tech", "x": 576, "y": 256, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "BUREAUCRACY" ]
+    },
+    {
+        "name": "STATE_SECURITY",
+        "sort": 4150,
+        "tier": 4,
+        "bonuses": [ "SECURITY_MINISTRY_UNLOCK", "QUARTERMASTERS" ],
+        "dependencies": [ "BUREAUCRACY" ],
+        "aliases": ["QUARTERMASTERS"],
+        "img": { "src": "tech", "x": 320, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ADVANCED_ROCKETRY",
+        "sort": 4200,
+        "tier": 4,
+        "choices": [
+            {
+                "name": "ACTIVE_STABILISATION",
+                "bonuses": [ "ACTIVE_STABILISATION" ],
+                "img": { "src": "tech", "x": 512, "y": 384, "w": 64, "h": 64 }
+            },
+            {
+                "name": "RAPID_ROCKET_FIRE",
+                "bonuses": [ "RAPID_ROCKET_FIRE" ],
+                "img": { "src": "tech", "x": 448, "y": 384, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "AERODYNAMICS" ]
+    },
+    {
+        "name": "TORPEDO_PLANES",
+        "sort": 4250,
+        "tier": 4,
+        "bonuses": [ "TORPEDO_PLANES" ],
+        "dependencies": [ "ADVANCED_FLIGHT", "CYBERNETICS" ],
+        "img": { "src": "tech", "x": 128, "y": 320, "w": 64, "h": 64 }
+    },
+    {
+        "name": "EXOSKELETONS",
+        "sort": 4280,
+        "tier": 4,
+        "bonuses": [ "EXOSKELETONS" ],
+        "dependencies": [ "LOADING_DRILLS", "CYBERNETICS" ],
+        "img": { "src": "tech", "x": 832, "y": 384, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ADVANCED_FUZES",
+        "sort": 4300,
+        "tier": 4,
+        "choices": [
+            {
+                "name": "SAFETY_FUZES",
+                "bonuses": [ "SAFETY_FUZES" ],
+                "img": { "src": "tech", "x": 640, "y": 256, "w": 64, "h": 64 }
+            },
+            {
+                "name": "OPTIMAL_DISTANCE_FUZE",
+                "bonuses": [ "OPTIMAL_DISTANCE_FUZE" ],
+                "img": { "src": "tech", "x": 704, "y": 256, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "CYBERNETICS" ]
+    },
+    {
+        "name": "GUIDANCE_SYSTEMS",
+        "sort": 4350,
+        "tier": 4,
+        "bonuses": [ "GUIDANCE_SYSTEMS" ],
+        "dependencies": [ "CYBERNETICS", "COMPUTERS" ],
+        "img": { "src": "tech", "x": 0, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "ROBOTICS",
+        "isSpider": true,
+        "sort": 4400,
+        "tier": 4,
+        "bonuses": [ "MECH_SPIDERS" ],
+        "dependencies": [ "COMPUTERS" ],
+        "img": { "src": "tech", "x": 192, "y": 256, "w": 64, "h": 64 }
+    },
+	{
+        "name": "AUTOMATED_SUPPLY_SYSTEMS",
+        "sort": 4450,
+        "tier": 4,
+        "bonuses": [ "AUTOMATED_SUPPLY_SYSTEMS" ],
+        "dependencies": [ "AUTOMATED_LOADING_SYSTEMS" ],
+        "img": { "src": "tech", "x": 768, "y": 384, "w": 64, "h": 64 }
+    },
+	{
+        "name": "INDUSTRIAL_AUTOMATION",
+        "sort": 4460,
+        "tier": 4,
+        "bonuses": [ "INDUSTRIAL_AUTOMATION" ],
+        "dependencies": [ "AUTOMATED_LOADING_SYSTEMS", "ADVANCED_METALLURGY" ],
+        "img": { "src": "tech", "x": 896, "y": 448, "w": 64, "h": 64 }
+    },
+    {
+        "name": "BIOSTRUCTURES",
+        "sort": 4800,
+        "tier": 4,
+        "choices": [
+            {
+                "name": "RETICULATED_PLATING",
+                "bonuses": [ "RETICULATED_PLATING" ],
+                "img": { "src": "tech", "x": 768, "y": 256, "w": 64, "h": 64 }
+            },
+            {
+                "name": "SHAPED_HULLS",
+                "bonuses": [ "SHAPED_HULLS" ],
+                "img": { "src": "tech", "x": 832, "y": 256, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "ADVANCED_METALLURGY" ]
+    },
+    {
+        "name": "STATISTICAL_ANALYSIS",
+        "sort": 4900,
+        "tier": 4,
+        "choices": [
+            {
+                "name": "MONOCOQUE_CONSTRUCTION",
+                "bonuses": [ "MONOCOQUE_CONSTRUCTION" ],
+                "img": { "src": "tech", "x": 448, "y": 320, "w": 64, "h": 64 }
+            },
+            {
+                "name": "SELECTIVE_UPARMOURING",
+                "bonuses": [ "SELECTIVE_UPARMOURING" ],
+                "img": { "src": "tech", "x": 320, "y": 320, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "ANTI_AIR_TACTICS" ]
+    },
+	{
+        "name": "ADVANCED_SUSPENDIUM_WEAPONS",
+        "sort": 4990,
+        "tier": 4,
+        "bonuses": [ "ADVANCED_SUSPENDIUM_WEAPONS" ],
+        "dependencies": [ "SUSPENDIUM_CANNON", "EXPERIMENTAL_RESEARCH" ],
+        "img": { "src": "tech", "x": 512, "y": 448, "w": 64, "h": 64 }
+    }
+]

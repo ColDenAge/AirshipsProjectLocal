@@ -1,0 +1,264 @@
+[
+	{
+        "name": "warlord_guard",
+        "doesWork": false,
+        "doesGuard": true,
+        "penDmg": 6,
+        "barrelX": 9,
+        "barrelY": 5,
+        "shotSpeed": 0.65,
+        "inaccuracy": 0.05,
+        "weaponReload": 1000,
+        "crewEffectiveness": 0.7,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 7,
+        "minWorkingHP": 3,
+        "animLooks": ["pirate4" ],
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 0,
+            "y": 31
+        },
+        "supplyCost": 0.2,
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "blood_spray_internal",
+        "bloodParticleExternal": "blood_spray",
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["rifle0", "rifle1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.7,
+                        "max": 0.9
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "aimTime": 400
+    },
+    {
+        "name": "hero_triplane",
+        "shipWeaponsDodge": 120,
+        "ammoCapacity": 700,
+        "leaveOnEmptyAmmo": true,
+        "rearmTime": 3000,
+        "isMachine": true,
+        "doesWork": false,
+        "doesGuard": false,
+        "canBoard": false,
+        "shootsShips": true,
+        "canFly": true,
+        "crashesOnDeath": true,
+        "canWalk": false,
+        "airXMinSpeed": 0.3,
+        "airXTopSpeed": 0.8,
+        "airUpTopSpeed": 0.4,
+        "airDownTopSpeed": 0.4,
+        "airXAcceleration": 0.0002,
+        "airUpAcceleration": 0.0001,
+        "airDownAcceleration": 0.001,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": 0.3,
+        "launchMaxXSpeed": 0.3,
+        "launchMinYSpeed": -0.06,
+        "launchMaxYSpeed": -0.04,
+        "launchLength": 1500,
+        "popOutDelayMin": 1800,
+        "popOutDelayRange": 300,
+        "strafeOvershoot": 200,
+        "penDmg": 20,
+        "weaponReload": 133,
+        "barrelX": 64,
+        "barrelY": 11,
+        "shotSpeed": 0.7,
+        "inaccuracy": 0.001,
+        "maxRange": 600,
+        "shootTroopsRange": 400,
+        "interceptTroops": false,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 10000,
+        "minWorkingHP": 1,
+        "returnToRepairHP": 9,
+        "msPerHPRepaired": 2000,
+        "animLook": "triplane",
+        "simpleLookImg": {
+            "src": "spritesheet",
+            "x": 742,
+            "y": 390,
+            "w": 67,
+            "h": 37
+        },
+        "recolorOriginalA": { "r": 217, "g": 213, "b": 203 },
+        "recolorReplacementA": "COA_2",
+        "recolorOriginalB": { "r": 187, "g": 66, "b": 29 },
+        "recolorReplacementB": "COA_1",
+        "supplyCost": 2,
+        "shot": { "src": "spritesheet", "x": 48, "y": 304, "w": 1, "h": 1 },
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticleExternal": "damaged_spark",
+        "explosionSize": 1.8,
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["gatling0", "gatling5", "gatling6"],
+                    "volume": {
+                        "min": 0.5,
+                        "max": 0.6
+                    },
+                    "pitch": {
+                        "min": 0.7,
+                        "max": 0.8
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "launchSnd": {
+            "layers": [
+                {
+                    "variations": ["plane"],
+                    "volume": 1,
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+    },
+	{
+        "name": "cultist_guard",
+        "doesWork": false,
+        "doesGuard": true,
+        "penDmg": 6,
+        "meleeAttack": true,
+        "weaponReload": 1000,
+        "crewEffectiveness": 0.9,
+        "insideSpeed": 1.2,
+        "goingUpSpeedMult": 1.1,
+        "maxHP": 7,
+        "minWorkingHP": 3,
+        "animLook": "arachnid",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 1,
+            "y": 14
+        },
+        "supplyCost": 0.2,
+        "shouts": "cultist",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "blood_spray_internal",
+        "bloodParticleExternal": "blood_spray",
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["spider_a0", "spider_a1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 1.3,
+                        "max": 1.4
+                    }
+                }
+            ]
+        },
+        "aimTime": 200
+    },
+]

@@ -1,0 +1,269 @@
+[
+	{
+		"name": "SOIL",
+		"sort": -950,
+		"removeCost": 3,
+		"addCost": 3,
+		"canPlace": true,
+		"canPlaceInMissionEditor": true,   
+		"canOverhang": false, 
+		"damageMultiplier": 0.5,
+		"hp": 30,
+		"armour": 20,
+		"weight": 100,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "dust",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 28, "y": 1 },
+					{ "x": 29, "y": 1 },
+					{ "x": 30, "y": 1 },
+					{ "x": 31, "y": 1 },
+					{ "x": 28, "y": 1, "flipped": true },
+					{ "x": 29, "y": 1, "flipped": true },
+					{ "x": 30, "y": 1, "flipped": true },
+					{ "x": 31, "y": 1, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 28, "y": 1 },
+					{ "x": 29, "y": 1 },
+					{ "x": 30, "y": 1 },
+					{ "x": 31, "y": 1 },
+					{ "x": 28, "y": 1, "flipped": true },
+					{ "x": 29, "y": 1, "flipped": true },
+					{ "x": 30, "y": 1, "flipped": true },
+					{ "x": 31, "y": 1, "flipped": true }
+				]
+			},
+		},
+		"externalTopApps": {
+			"normal": {
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 37, "y": 10 },
+						{ "x": 38, "y": 10 },
+						{ "x": 39, "y": 10 },
+						{ "x": 40, "y": 10 },
+						{ "x": 37, "y": 10, "flipped": true },
+						{ "x": 38, "y": 10, "flipped": true },
+						{ "x": 39, "y": 10, "flipped": true },
+						{ "x": 40, "y": 10, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 37, "y": 10 },
+						{ "x": 38, "y": 10 },
+						{ "x": 39, "y": 10 },
+						{ "x": 40, "y": 10 },
+						{ "x": 37, "y": 10, "flipped": true },
+						{ "x": 38, "y": 10, "flipped": true },
+						{ "x": 39, "y": 10, "flipped": true },
+						{ "x": 40, "y": 10, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "ROCK",
+		"sort": -900,
+		"removeCost": 15,
+		"addCost": 20,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,   
+		"canOverhang": true, 
+		"damageMultiplier": 1,
+		"hp": 10,
+		"armour": 45,
+		"weight": 400,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 14, "y": 17 },
+					{ "x": 15, "y": 17 },
+					{ "x": 16, "y": 17 },
+					{ "x": 17, "y": 17 },
+					{ "x": 14, "y": 17, "flipped": true },
+					{ "x": 15, "y": 17, "flipped": true },
+					{ "x": 16, "y": 17, "flipped": true },
+					{ "x": 17, "y": 17, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 14, "y": 17 },
+					{ "x": 15, "y": 17 },
+					{ "x": 16, "y": 17 },
+					{ "x": 17, "y": 17 },
+					{ "x": 14, "y": 17, "flipped": true },
+					{ "x": 15, "y": 17, "flipped": true },
+					{ "x": 16, "y": 17, "flipped": true },
+					{ "x": 17, "y": 17, "flipped": true }
+				]
+			},
+		},
+		"externalTopApps": {
+			"snow": {
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 37, "y": 10 },
+						{ "x": 38, "y": 10 },
+						{ "x": 39, "y": 10 },
+						{ "x": 40, "y": 10 },
+						{ "x": 37, "y": 10, "flipped": true },
+						{ "x": 38, "y": 10, "flipped": true },
+						{ "x": 39, "y": 10, "flipped": true },
+						{ "x": 40, "y": 10, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "SUSPENDIUM_ORE",
+		"sort": -850,
+		"removeCost": 10,
+		"addCost": 50,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.7,
+		"hp": 10,
+		"armour": 35,
+		"weight": 300,
+		"liftGenerated": 1000,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "susp_block_spark",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 18, "y": 17 },
+					{ "x": 19, "y": 17 },
+					{ "x": 20, "y": 17 },
+					{ "x": 21, "y": 17 },
+					{ "x": 18, "y": 17, "flipped": true },
+					{ "x": 19, "y": 17, "flipped": true },
+					{ "x": 20, "y": 17, "flipped": true },
+					{ "x": 21, "y": 17, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 18, "y": 17 },
+					{ "x": 19, "y": 17 },
+					{ "x": 20, "y": 17 },
+					{ "x": 21, "y": 17 },
+					{ "x": 18, "y": 17, "flipped": true },
+					{ "x": 19, "y": 17, "flipped": true },
+					{ "x": 20, "y": 17, "flipped": true },
+					{ "x": 21, "y": 17, "flipped": true }
+				]
+			},
+		},
+		"externalTopApps": {
+			"snow": {
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 37, "y": 10 },
+						{ "x": 38, "y": 10 },
+						{ "x": 39, "y": 10 },
+						{ "x": 40, "y": 10 },
+						{ "x": 37, "y": 10, "flipped": true },
+						{ "x": 38, "y": 10, "flipped": true },
+						{ "x": 39, "y": 10, "flipped": true },
+						{ "x": 40, "y": 10, "flipped": true }
+					]
+				}
+			},
+		},
+		"particleEmitter": {
+			"type": "susp_block_spark",
+			"emitProbability": 0.0005
+		}
+	}
+]

@@ -1,0 +1,41 @@
+[
+    {
+        "name": "INDOCTRINATION",
+        "required": "INDOCTRINATE_UNLOCK_HERO",
+        "sort": -10,
+        "timeTaken": {
+            "base": 67200,
+        },
+        "incomeMultiplier": 0,
+        "economicDamage": 0,
+        "reputationChange": 0,
+    },
+    {
+        "name": "BRUTAL",
+        "sort": 20,
+        "timeTaken": 5600,
+        "incomeMultiplier": 1,
+        "economicDamage": {
+            "base": 2,
+            "deltas": {
+                "BETTER_BRUTAL_TAKEOVER": -1,
+                "PERFECTED_BRUTAL_TAKEOVER": -2
+            }
+        },
+        "reputationChange": {
+            "base": -2,
+            "deltas": {
+                "BETTER_BRUTAL_TAKEOVER": 1,
+                "PERFECTED_BRUTAL_TAKEOVER": 2
+            }
+        },
+        "unrestPeriod": {
+            "base": 145600,
+            "deltas": {
+                "BETTER_BRUTAL_TAKEOVER": -72800,
+                "PERFECTED_BRUTAL_TAKEOVER": -145600
+            }
+        },
+        "unrest": 20
+    },
+]

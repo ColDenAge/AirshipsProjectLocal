@@ -1,0 +1,281 @@
+[
+    {
+        "name": "bee",
+        "bodyPlan": "bee",
+        "width": 16,
+        "height": 14,
+        "animations": [
+            {
+                "type": "STANDING",
+                "side": "RIGHT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 4,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": 0.5,
+                        "wEnd": -2.5
+                    }
+                ]
+            },
+        
+            {
+                "type": "FLY_RIGHT",
+                "side": "RIGHT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 4,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": 0.5,
+                        "wEnd": -2.5
+                    }
+                ]
+            },
+            
+            {
+                "type": "FLY_LEFT",
+                "side": "LEFT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 2,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": -0.5,
+                        "wEnd": 2.5
+                    }
+                ]
+            },
+            
+            {
+                "type": "WALK_RIGHT",
+                "side": "RIGHT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 4,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": 0.5,
+                        "wEnd": -2.5
+                    }
+                ]
+            },
+            
+            {
+                "type": "WALK_LEFT",
+                "side": "LEFT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 2,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": -0.5,
+                        "wEnd": 2.5
+                    }
+                ]
+            },
+            
+            {
+                "type": "WALK_RIGHT_ARMED",
+                "side": "RIGHT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 4,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": 0.5,
+                        "wEnd": -2.5
+                    }
+                ]
+            },
+            
+            {
+                "type": "WALK_LEFT_ARMED",
+                "side": "LEFT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6
+                    },
+                    {
+                        "name": "wing",
+                        "x": 2,
+                        "y": 0,
+                        "wPeriod": 20,
+                        "wStart": -0.5,
+                        "wEnd": 2.5
+                    }
+                ]
+            },
+            
+            {
+                "type": "SHOOT_LEFT",
+                "side": "LEFT",
+                "length": 100,
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": -3,
+                        "y": 6,
+                        "wPeriod": 200,
+                        "wStart": 0,
+                        "wEnd": 3,
+                        "cPeriod": 200,
+                        "cOff": 100,
+                        "cW": -3,
+                        "cH": 0
+                    },
+                    {
+                        "name": "wing",
+                        "x": 0,
+                        "y": 0,
+                        "wPeriod": 200,
+                        "wStart": 0,
+                        "wEnd": 4,
+                        "cPeriod": 400,
+                        "cOff": 0,
+                        "cW": 3,
+                        "cH": 2
+                    }
+                ]
+            },
+            {
+                "type": "SHOOT_RIGHT",
+                "side": "RIGHT",
+                "length": 100,
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 3,
+                        "y": 6,
+                        "wPeriod": 200,
+                        "wStart": 0,
+                        "wEnd": -3,
+                        "cPeriod": 200,
+                        "cOff": 100,
+                        "cW": 3,
+                        "cH": 0
+                    },
+                    {
+                        "name": "wing",
+                        "x": 6,
+                        "y": 0,
+                        "wPeriod": 200,
+                        "wStart": 0,
+                        "wEnd": -4,
+                        "cPeriod": 400,
+                        "cOff": 0,
+                        "cW": -3,
+                        "cH": 2
+                    }
+                ]
+            },
+            
+            {
+                "type": "INJURED",
+                "side": "RIGHT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6,
+                        "wPeriod": 1000,
+                        "wStart": 3,
+                        "wEnd": 3
+                    },
+                    {
+                        "name": "wing",
+                        "x": 2,
+                        "y": 4,
+                        "wPeriod": 1000,
+                        "wStart": 2,
+                        "wEnd": 2
+                    }
+                ]
+            },
+            {
+                "type": "DEAD",
+                "side": "RIGHT",
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6,
+                        "wPeriod": 1000,
+                        "wStart": 3,
+                        "wEnd": 3
+                    },
+                    {
+                        "name": "wing",
+                        "x": 2,
+                        "y": 4,
+                        "wPeriod": 1000,
+                        "wStart": 2,
+                        "wEnd": 2
+                    }
+                ]
+            },
+            
+            {
+                "type": "COLLAPSE",
+                "side": "RIGHT",
+                "length": 100,
+                "parts": [
+                    {
+                        "name": "body",
+                        "x": 0,
+                        "y": 6,
+                        "wPeriod": 200,
+                        "wStart": 0,
+                        "wEnd": -3
+                    },
+                    {
+                        "name": "wing",
+                        "x": 4,
+                        "y": 0,
+                        "wPeriod": 200,
+                        "wStart": 0,
+                        "wEnd": -4
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,140 @@
+[
+	{
+		"name": "STELE_TOP",
+		"sort": 10001,
+		"opaque": false,
+		"removeCost": 3,
+		"addCost": 100,
+		"canPlace": true,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": false,
+		"damageMultiplier": 0.5,
+		"hp": 10,
+		"armour": 30,
+		"weight": 150,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "rock_bit",
+		"lightClr": { "r": 255, "g": 0, "b": 30 },
+		"lightRadius": 30,
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 15, "y": 8 },
+					{ "x": 15, "y": 8 },
+					{ "x": 15, "y": 8, "flipped": true },
+					{ "x": 15, "y": 8, "flipped": true },
+					{ "x": 16, "y": 8 },
+					{ "x": 16, "y": 8, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 15, "y": 8 },
+					{ "x": 15, "y": 8 },
+					{ "x": 15, "y": 8, "flipped": true },
+					{ "x": 15, "y": 8, "flipped": true },
+					{ "x": 16, "y": 8 },
+					{ "x": 16, "y": 8, "flipped": true }
+				]
+			},
+		},
+	},
+	{
+		"name": "STELE_BODY",
+		"sort": 10002,
+		"opaque": false,
+		"removeCost": 3,
+		"addCost": 50,
+		"canPlace": true,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": false,
+		"damageMultiplier": 0.5,
+		"hp": 10,
+		"armour": 30,
+		"weight": 180,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 13, "y": 8 },
+					{ "x": 14, "y": 8 },
+					{ "x": 17, "y": 8 },
+					{ "x": 18, "y": 8 },
+					{ "x": 13, "y": 8, "flipped": true },
+					{ "x": 14, "y": 8, "flipped": true },
+					{ "x": 17, "y": 8, "flipped": true },
+					{ "x": 18, "y": 8, "flipped": true },
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 13, "y": 8 },
+					{ "x": 14, "y": 8 },
+					{ "x": 17, "y": 8 },
+					{ "x": 18, "y": 8 },
+					{ "x": 13, "y": 8, "flipped": true },
+					{ "x": 14, "y": 8, "flipped": true },
+					{ "x": 17, "y": 8, "flipped": true },
+					{ "x": 18, "y": 8, "flipped": true },
+				]
+			},
+		},
+	}
+]

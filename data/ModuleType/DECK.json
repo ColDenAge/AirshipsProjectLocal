@@ -1,0 +1,269 @@
+[
+	{
+		"name": "DECK",
+		"variants": [ "STEEL_DECK_COVERED", "RAILING_DECK_COVERED", "ORNATE_DECK_COVERED" ],
+		"categories": ["STRUCTURAL"], "sort": 1,
+		"external": true,
+		"w": 1, "h": 1,
+		"framesAreVariants": true,
+		"appearance": {
+			"src": "spritesheet",
+			"frames": [
+				{ "x": 26, "y": 5 },
+				{ "x": 27, "y": 5 },
+				{ "x": 28, "y": 5 },
+				{ "x": 29, "y": 5 },
+				{ "x": 30, "y": 5 },
+				{ "x": 31, "y": 5 },
+				{ "x": 32, "y": 5 },
+				{ "x": 33, "y": 5 }
+			]
+		},
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": {
+				"src": "spritesheet",
+				"frames": [
+					{ "x": 26, "y": 5 },
+					{ "x": 27, "y": 5 },
+					{ "x": 28, "y": 5 },
+					{ "x": 29, "y": 5 },
+					{ "x": 30, "y": 5 },
+					{ "x": 31, "y": 5 },
+					{ "x": 32, "y": 5 },
+					{ "x": 33, "y": 5 }
+				]
+			}
+		} ],
+		"drawExternalsBelowDecals": true,
+		"drawAppearanceInside": false,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"moveDelay": 200,
+		"hp": 30,
+		"fireHP": 10,
+		"weight": 2,
+		"cost": 2,
+		"hardness": 0.8,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "DECK_WITH_LADDER",
+		"variants": [ "STEEL_DECK_WITH_LADDER", "RAILING_DECK_WITH_LADDER", "ORNATE_DECK_WITH_LADDER" ],
+		"categories": ["STRUCTURAL"], "sort": 1,
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 39, "y": 61 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 39, "y": 62 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"upDoors": [ 0 ],
+		"moveDelay": 220,
+		"hp": 50,
+		"fireHP": 10,
+		"weight": 3,
+		"cost": 3,
+		"hardness": 0.8,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "ORNATE_DECK",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 50, "y": 20 },
+		"mask": { "x": 51, "y": 20 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 49, "y": 20 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"moveDelay": 200,
+		"hp": 40,
+		"fireHP": 10,
+		"weight": 3,
+		"cost": 3,
+		"hardness": 0.6,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "ORNATE_DECK_COVERED",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 38, "y": 62 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 41, "y": 62 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"moveDelay": 200,
+		"hp": 60,
+		"fireHP": 10,
+		"weight": 4,
+		"cost": 4,
+		"hardness": 0.8,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "ORNATE_DECK_WITH_LADDER",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 41, "y": 61 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 41, "y": 62 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"upDoors": [ 0 ],
+		"moveDelay": 220,
+		"hp": 60,
+		"fireHP": 10,
+		"weight": 4,
+		"cost": 4,
+		"hardness": 0.8,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "RAILING_DECK",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 16, "y": 32 },
+		"mask": { "x": 30, "y": 38 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 17, "y": 32 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"moveDelay": 180,
+		"hp": 30,
+		"fireHP": 3,
+		"weight": 2,
+		"cost": 3,
+		"hardness": 0.5,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "RAILING_DECK_COVERED",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 24, "y": 40 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 24, "y": 42 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"moveDelay": 180,
+		"hp": 50,
+		"fireHP": 5,
+		"weight": 3,
+		"cost": 4,
+		"hardness": 0.7,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "RAILING_DECK_WITH_LADDER",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 24, "y": 41 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 24, "y": 42 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"upDoors": [ 0 ],
+		"moveDelay": 200,
+		"hp": 50,
+		"fireHP": 5,
+		"weight": 3,
+		"cost": 4,
+		"hardness": 0.7,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "STEEL_DECK",
+		"variants": [ "RAILING_DECK", "ORNATE_DECK" ],
+		"categories": ["STRUCTURAL"], "sort": 1,
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 26, "y": 51 },
+		"mask": { "x": 30, "y": 38 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 25, "y": 51 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"moveDelay": 180,
+		"hp": 50,
+		"fireHP": 3,
+		"weight": 3,
+		"cost": 4,
+		"hardness": 0.7,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "STEEL_DECK_COVERED",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 38, "y": 61 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 40, "y": 62 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"moveDelay": 180,
+		"hp": 75,
+		"fireHP": 5,
+		"weight": 4,
+		"cost": 5,
+		"hardness": 0.9,
+		"fragmentsFireMult": 0.5
+	},
+	{
+		"name": "STEEL_DECK_WITH_LADDER",
+		"categories": ["STRUCTURAL"],
+		"external": true,
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 40, "y": 61 },
+		"externalAppearances": [ {
+			"x": 0, "y": 0,
+			"appearance": { "src": "modules", "x": 40, "y": 62 }
+		} ],
+		"drawExternalsBelowDecals": true,
+        "producesHorizontalDrag": false,
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"upDoors": [ 0 ],
+		"moveDelay": 200,
+		"hp": 75,
+		"fireHP": 5,
+		"weight": 4,
+		"cost": 5,
+		"hardness": 0.9,
+		"fragmentsFireMult": 0.5
+	}
+]

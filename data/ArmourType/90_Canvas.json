@@ -1,0 +1,129 @@
+[
+	{
+		"name": "CANVAS",
+		"sort": 997, "variants": [ "TANK_CANVAS", "ZEPPELIN_CANVAS_H", "ZEPPELIN_CANVAS_V", "WICKER", "FUSELAGE" ],
+		"placeSound": "place_wood", "placePitch": 1.6,
+		"cost": 0, "weight": 0, "blastDmgAbsorb": 0, "penDmgAbsorb": 0,
+		"hp": 8,
+		"windowApp": { "src": "armours", "x": 56, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 56, "y": 49 },
+			{ "src": "armours", "x": 56, "y": 50 },
+			{ "src": "armours", "x": 56, "y": 51 },
+			{ "src": "armours", "x": 56, "y": 52 },
+			{ "src": "armours", "x": 56, "y": 53 }
+		],
+		"smallHitSound": { "layers": [ { "variations": [ "rip", "torn" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ { "variations": [ "rip", "torn" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ { "variations": [ "branchcrack0", "branchcrack1", "branchcrack2" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 0.95, "max": 1.05 }
+		} ] }
+	},
+	{
+		"name": "TANK_CANVAS", "deriveFrom": "CANVAS",
+		"placePitch": 1.5,
+		"windowApp": { "src": "armours", "x": 58, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 58, "y": 49 },
+			{ "src": "armours", "x": 58, "y": 50 },
+			{ "src": "armours", "x": 58, "y": 51 },
+			{ "src": "armours", "x": 58, "y": 52 },
+			{ "src": "armours", "x": 58, "y": 53 }
+		],
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_wood_1", "hit_wood_2", "hit_wood_3", "hit_wood_4" ],
+			"volume": { "min": 1.2, "max": 2 }, "pitch": { "min": 0.95, "max": 1 }
+		} ] }
+	},
+	{
+		"name": "ZEPPELIN_CANVAS_H", "deriveFrom": "CANVAS",
+		"placePitch": 1.55,
+		"windowApp": { "src": "armours", "x": 59, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 59, "y": 49 },
+			{ "src": "armours", "x": 59, "y": 50 },
+			{ "src": "armours", "x": 59, "y": 51 },
+			{ "src": "armours", "x": 59, "y": 52 },
+			{ "src": "armours", "x": 59, "y": 53 } ]
+	},
+	{
+		"name": "ZEPPELIN_CANVAS_V", "deriveFrom": "ZEPPELIN_CANVAS_H",
+		"windowApp": { "src": "armours", "x": 60, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 60, "y": 49 },
+			{ "src": "armours", "x": 60, "y": 50 },
+			{ "src": "armours", "x": 60, "y": 51 },
+			{ "src": "armours", "x": 60, "y": 52 },
+			{ "src": "armours", "x": 60, "y": 53 } ]
+	},
+	{
+		"name": "WICKER", "deriveFrom": "CANVAS",
+		"placePitch": 1.5,
+		"windowApp": { "src": "armours", "x": 61, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 61, "y": 49 },
+			{ "src": "armours", "x": 61, "y": 50 },
+			{ "src": "armours", "x": 61, "y": 51 },
+			{ "src": "armours", "x": 61, "y": 52 },
+			{ "src": "armours", "x": 61, "y": 53 }
+		],
+		"smallHitSound": { "layers": [ { "variations": [ "branchcrack0", "branchcrack1", "branchcrack2" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ { "variations": [ "branchcrack0", "branchcrack1", "branchcrack2" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ { "variations": [ "branchcrack0", "branchcrack1", "branchcrack2" ],
+			"volume": { "min": 1.2, "max": 2 }, "pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	},
+	{
+		"name": "FUSELAGE", "deriveFrom": "CANVAS",
+		"placeSound": "place_metal", "placePitch": 1.5,
+		"windowApp": { "src": "armours", "x": 62, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 62, "y": 49 },
+			{ "src": "armours", "x": 62, "y": 50 },
+			{ "src": "armours", "x": 62, "y": 51 },
+			{ "src": "armours", "x": 62, "y": 52 },
+			{ "src": "armours", "x": 62, "y": 53 }
+		],
+		"smallHitSound": { "layers": [ {
+			"variations": [ "hit_metal_hollow_1", "hit_metal_hollow_2", "hit_metal_hollow_3", "hit_metal_hollow_4" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.12, "max": 1.2 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "hit_metal_hollow_1", "hit_metal_hollow_2", "hit_metal_hollow_3", "hit_metal_hollow_4" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 1.05, "max": 1.12 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_metal_hollow_1", "hit_metal_hollow_2", "hit_metal_hollow_3", "hit_metal_hollow_4" ],
+			"volume": { "min": 1.2, "max": 2 }, "pitch": { "min": 1, "max": 1.05 }
+		} ] }
+	},
+	{
+		"name": "WINDOW_BAY", "deriveFrom": "FUSELAGE", "hidden": true,
+		"placeSound": "place_stone", "placePitch": 1.8,
+		"windowApp": { "src": "armours", "x": 63, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 63, "y": 49 },
+			{ "src": "armours", "x": 63, "y": 50 },
+			{ "src": "armours", "x": 63, "y": 51 },
+			{ "src": "armours", "x": 63, "y": 52 },
+			{ "src": "armours", "x": 63, "y": 53 }
+		],
+		"smallHitSound": { "layers": [ { "variations": [ "hit0", "hit1", "hit2", "hit3" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ { "variations": [ "hit0", "hit1", "hit2", "hit3" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ { "variations": [ "hit0", "hit1", "hit2", "hit3" ],
+			"volume": { "min": 1.5, "max": 2.4 }, "pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	}
+]

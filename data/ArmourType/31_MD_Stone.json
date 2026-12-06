@@ -1,0 +1,62 @@
+[
+	{
+		"name": "STONE_WALL", "deriveFrom": "BRICK_WALL",
+		"sort": 75, "variants": [ "DWARF_CASTLE_WALL", "CASTLE_WALL", "HV_COBBLESTONES" ],
+		"placePitch": 1,
+		"cost": { "base": 4, "deltas":{ "CHEAP_STONE": -2, "STONE_RUINS": -1 } },
+		"weight": { "base": 100 },
+        "hp": { "base": 85, "multipliers": { "GRACILE": 0.25 } },
+		"blastDmgAbsorb": { "base": 6, "multipliers": { "STURDY_SHELLS": 1.3 } },
+		"penDmgAbsorb": { "base": 3 },
+		"windowApp": { "src": "armours", "x": 1, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 1, "y": 49 },
+			{ "src": "armours", "x": 1, "y": 50 },
+			{ "src": "armours", "x": 1, "y": 51 },
+			{ "src": "armours", "x": 1, "y": 52 },
+			{ "src": "armours", "x": 1, "y": 53 } ]
+	},
+	{
+		"name": "DWARF_CASTLE_WALL", "deriveFrom": "STONE_WALL",
+		"windowApp": { "src": "armours", "x": 4, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 4, "y": 49 },
+			{ "src": "armours", "x": 4, "y": 50 },
+			{ "src": "armours", "x": 4, "y": 51 },
+			{ "src": "armours", "x": 4, "y": 52 },
+			{ "src": "armours", "x": 4, "y": 53 } ]
+	},
+	{
+		"name": "CASTLE_WALL", "deriveFrom": "STONE_WALL",
+		"placePitch": 1.1,
+		"windowApp": { "src": "armours", "x": 7, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 7, "y": 49 },
+			{ "src": "armours", "x": 7, "y": 50 },
+			{ "src": "armours", "x": 7, "y": 51 },
+			{ "src": "armours", "x": 7, "y": 52 },
+			{ "src": "armours", "x": 7, "y": 53 } ]
+	},
+	{
+		"name": "ROUGH_BLOCKS", "deriveFrom": "STONE_WALL", "hidden": true,
+		"placePitch": 1.05,
+		"windowApp": { "src": "armours", "x": 13, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 13, "y": 49 },
+			{ "src": "armours", "x": 13, "y": 50 },
+			{ "src": "armours", "x": 13, "y": 51 },
+			{ "src": "armours", "x": 13, "y": 52 },
+			{ "src": "armours", "x": 13, "y": 53 } ]
+	},
+	{
+		"name": "HV_COBBLESTONES", "deriveFrom": "STONE_WALL",
+		"placePitch": 0.95,
+		"windowApp": { "src": "armours", "x": 16, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 16, "y": 49 },
+			{ "src": "armours", "x": 16, "y": 50 },
+			{ "src": "armours", "x": 16, "y": 51 },
+			{ "src": "armours", "x": 16, "y": 52 },
+			{ "src": "armours", "x": 16, "y": 53 } ]
+	}
+]

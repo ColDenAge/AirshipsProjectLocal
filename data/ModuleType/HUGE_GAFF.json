@@ -1,0 +1,141 @@
+[
+    {
+        "name": "HUGE_GAFF",
+        "categories": ["PROPULSION"],
+        "availableFor": ["AIRSHIP"],
+        "verticallyFlippedVersion": "HUGE_GAFF_VF",
+        "armourType": "MAST",
+        "isSail": true,
+        "external": true,
+        "w": 5,
+        "h": 8,
+        "appearance": {
+            "src": "normalsail",
+            "x": 0,
+            "y": 46,
+            "w": 5,
+            "h": 8
+        },
+        "mask": {
+            "x": 0,
+            "y": 46,
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 20,
+                    "y": 46,
+					"w": 5,
+					"h": 8
+                }
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 20,
+                    "y": 53,
+					"w": 5,
+					"h": 8
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 25,
+                    "y": 53,
+					"w": 5,
+					"h": 8
+                }
+            }
+        ],
+        "externalSubColor": { "r": 217, "g": 203, "b": 177 },
+        "externalDrawPriority": true,
+        "windows": [],
+        "hp": 140,
+        "fireHP": 70,
+        "moveDelay": 800,
+        "weight": 190,
+        "cost": 50,
+        "propulsion": 0.21,
+        "producesHorizontalDrag": false,
+        "crew": 4,
+        "recommendedCrew": 5,
+		"upDoors": [ 4 ],
+		"rightDoors": [ 0 ],
+        "canOccupy": [
+            { "x": 4, "y": 5 },
+            { "x": 4, "y": 4 },
+            { "x": 4, "y": 3 },
+            { "x": 4, "y": 2 },
+			{ "x": 4, "y": 1 },
+			{ "x": 4, "y": 0 },
+			{ "x": 4, "y": 6 },
+			{ "x": 4, "y": 7 }
+        ]
+    },
+    {
+        "name": "HUGE_GAFF_VF",
+        "deriveFrom": "HUGE_GAFF",
+        "appearance": {
+            "src": "flippedsail",
+            "x": 0,
+            "y": 10,
+            "w": 5,
+            "h": 8
+        },
+        "mask": {
+            "x": 0,
+            "y": 10,
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "flippedsail",
+                    "x": 20,
+                    "y": 10,
+					"w": 5,
+					"h": 8
+                }
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "flippedsail",
+                    "x": 20,
+                    "y": 3,
+					"w": 5,
+					"h": 8
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "flippedsail",
+                    "x": 25,
+                    "y": 3,
+					"w": 5,
+					"h": 8
+                }
+            }
+        ],
+    },
+]

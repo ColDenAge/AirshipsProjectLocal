@@ -1,0 +1,35 @@
+[
+    {
+        "name": "CARGO",
+        "categories": ["RESOURCES"],
+        "availableFor": [ "AIRSHIP", "LANDSHIP" ],
+        "w": 3,
+        "h": 2,
+        "appearance": {
+            "src": "spritesheet",
+            "x": 56,
+            "y": 48,
+            "w": 3,
+            "h": 2
+        },
+        "hp": 300,
+        "fireHP": 50,
+        "moveDelay": 600,
+        "weight": 500,
+        "cost": 25,
+        "supplyRequired": 1,
+        "extraSupplyCapacity": 2,
+        "maintenanceCost": 0.8,
+        "upDoors": [ 1 ],
+        "leftDoors": true,
+        "rightDoors": true,
+        "canOccupy": [
+            { "x": 0, "y": 0 },
+            { "x": 1, "y": 0 },
+            { "x": 2, "y": 0 },
+            { "x": 0, "y": 1 },
+            { "x": 1, "y": 1 },
+            { "x": 2, "y": 1 }
+        ],
+    }
+]

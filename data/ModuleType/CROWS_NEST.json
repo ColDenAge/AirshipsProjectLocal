@@ -1,0 +1,36 @@
+[
+	{
+		"name": "CROWS_NEST",
+		"categories": ["COMMAND_AND_CREW"], "sort": 500,
+		"w": 1, "h": 1,
+		"external": true,
+        "appearance": {
+			"base": { "src": "modules", "x": 19, "y": 54  },
+			"TELESCOPES": { "src": "modules", "x": 17, "y": 54  }
+		},
+		"mask": { "x": 18, "y": 54 },
+        "externalAppearances": {
+			"base": [ {
+				"x": 0, "y": 0,
+				"appearance": { "src": "modules", "x": 18, "y": 54 }
+			} ],
+			"TELESCOPES": [ {
+				"x": 0, "y": 0,
+				"appearance": { "src": "modules", "x": 16, "y": 54 }
+			} ]
+		},
+		"drawExternalsBelowDecals": true,
+		"producesHorizontalDrag": false,
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"topOnly": true, "frontOnly": true, "backOnly": true,
+		"moveDelay": 600,
+		"hp": 15,
+		"fireHP": 5,
+		"weight": 4,
+		"cost": 20,
+		"accuracyBonus": 0.1,
+		"crew": 1, "recommendedCrew": 1,
+		"hardness": 0.5,
+		"fragmentsFireMult": 0.5
+	}
+]

@@ -1,0 +1,227 @@
+[
+    {
+        "name": "wolf_spider",
+        "canBoard": true,
+        "meleeAttack": true,
+        "penDmg": 6,
+        "weaponReload": 1500,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 1.0,
+        "maxHP": 7,
+        "minWorkingHP": 1,
+        "animLook": "wolf_spider",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 59,
+            "y": 21
+        },
+        "simpleLookSpider": {
+            "src": "spritesheet",
+            "x": 62,
+            "y": 21
+        },
+        "supplyCost": 0.2,
+        "hasHook": true,
+        "hookImg": {"src": "spritesheet", "x": 551, "y": 308, "w": 5, "h": 6},
+        "hookRopeWidth": 1.6,
+        "hookRopeLength": 360,
+        "jumpStrength": 0.3,
+        "assumedJumpDist": 90,
+        "outsideSpeed": 0.05,
+        "winchSpeed": 0.25,
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["spider0", "spider1", "spider2"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "ichor_internal",
+        "bloodParticleExternal": "ichor",
+        "hookLaunchSnd": {
+            "layers": [
+                {
+                    "variations": ["splatlaunch0", "splatlaunch1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "hookHitSnd": {
+            "layers": [
+                {
+                    "variations": ["splat0"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["spider_a0", "spider_a1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "aimTime": 200
+    },
+    {
+        "name": "black_widow_spider",
+        "canBoard": true,
+        "meleeAttack": true,
+        "penDmg": 5,
+        "directDmg": 10,
+        "weaponReload": 1500,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 1.0,
+        "maxHP": 6,
+        "minWorkingHP": 1,
+        "animLook": "black_widow_spider",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 60,
+            "y": 21
+        },
+        "simpleLookSpider": {
+            "src": "spritesheet",
+            "x": 63,
+            "y": 21
+        },
+        "supplyCost": 0.2,
+        "hasHook": true,
+        "hookImg": {"src": "spritesheet", "x": 551, "y": 308, "w": 5, "h": 6},
+        "hookRopeWidth": 1.6,
+        "hookRopeLength": 360,
+        "jumpStrength": 0.3,
+        "assumedJumpDist": 90,
+        "outsideSpeed": 0.05,
+        "winchSpeed": 0.25,
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["spider0", "spider1", "spider2"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "ichor_internal",
+        "bloodParticleExternal": "ichor",
+        "hookLaunchSnd": {
+            "layers": [
+                {
+                    "variations": ["splatlaunch0", "splatlaunch1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "hookHitSnd": {
+            "layers": [
+                {
+                    "variations": ["splat0"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["spider_a0", "spider_a1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "aimTime": 200
+    },
+    {
+        "name": "mech_spider",
+        "isMachine": true,
+        "canBoard": true,
+        "meleeAttack": true,
+        "penDmg": 8,
+        "weaponReload": 1500,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 1.0,
+        "insideSpeed": 2.5,
+        "reloadSlowdown": 1.0,
+        "maxHP": 14,
+        "minWorkingHP": 1,
+        "animLook": "mech_spider",
+        "simpleLook": {
+            "flipped": false,
+            "src": "spritesheet",
+            "x": 58,
+            "y": 21
+        },
+        "simpleLookSpider": {
+            "src": "spritesheet",
+            "x": 61,
+            "y": 21
+        },
+        "supplyCost": 0.2,
+        "jumpStrength": 0.45,
+        "assumedJumpDist": 120,
+        "outsideSpeed": 0.05,
+        "aimTime": 200,
+        "hasHook": true,
+        "hookImg": {"src": "spritesheet", "x": 551, "y": 308, "w": 5, "h": 6},
+        "hookRopeWidth": 1.1,
+        "hookRopeLength": 400,
+        "winchSpeed": 0.5,
+    }
+]

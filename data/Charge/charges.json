@@ -1,0 +1,939 @@
+[
+	{
+		"name": "RAM",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 0, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 0, "y": 0 },
+	},
+	{
+		"name": "TOWER",
+		"bonus": "CHEAP_STONE",
+		"appearance": { "src": "heraldry", "x": 1, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 1, "y": 0 },
+	},
+	{
+		"name": "WHEEL",
+		"bonus": "FASTER_COMMANDS",
+		"appearance": { "src": "heraldry", "x": 2, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 2, "y": 0 },
+	},
+	{
+		"name": "SCALES",
+		"bonus": "EXTRA_INCOME",
+		"appearance": { "src": "heraldry", "x": 3, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 3, "y": 0 },
+	},
+	{
+		"name": "EAGLE",
+		"bonus": "PRECISE_GUNNERY",
+		"appearance": { "src": "heraldry", "x": 4, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 4, "y": 0 },
+	},
+	{
+		"name": "TREE",
+		"bonus": "CHEAP_WOOD",
+		"appearance": { "src": "heraldry", "x": 5, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 5, "y": 0 },
+	},
+	{
+		"name": "RAT",
+		"bonus": "INFORMANTS",
+		"appearance": { "src": "heraldry", "x": 6, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 6, "y": 0 },
+	},
+	{
+		"name": "LION",
+		"bonus": "DANGEROUS_FIGHTERS",
+		"appearance": { "src": "heraldry", "x": 7, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 7, "y": 0 },
+	},
+	{
+		"name": "CROWN",
+		"bonus": "RIGHTFUL_KING",
+		"appearance": { "src": "heraldry", "x": 8, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 8, "y": 0 },
+	},
+	{
+		"name": "ANVIL",
+		"bonus": "CHEAP_STEEL",
+		"appearance": { "src": "heraldry", "x": 9, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 9, "y": 0 },
+	},
+	{
+		"name": "DRAGON",
+		"bonus": "DRAGONS",
+		"appearance": { "src": "heraldry", "x": 10, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 10, "y": 0 },
+	},
+	{
+		"name": "MOUNTAIN",
+		"bonus": "SUSPENDIUM_SPECIALISTS",
+		"appearance": { "src": "heraldry", "x": 11, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 11, "y": 0 },
+	},
+	{
+		"name": "WAVES",
+		"bonus": "FIREFIGHTERS",
+		"appearance": { "src": "heraldry", "x": 12, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 12, "y": 0 },
+        "overrides": {
+            "FESS": {
+                "0": { "app": { "src": "heraldry", "x": 32, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "PALE": {
+                "0": { "app": { "src": "heraldry", "x": 31, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_PALE": {
+                "0": { "app": { "src": "heraldry", "x": 22, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 21, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_FESS": {
+                "0": { "app": { "src": "heraldry", "x": 9, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 4, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "BORDURE": {
+                "0": { "app": { "src": "heraldry", "x": 27, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "ORLE": {
+                "0": { "app": { "src": "heraldry", "x": 28, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "DOUBLE_TRESSURE": {
+                "0": { "app": { "src": "heraldry", "x": 30, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_CHEVRON": {
+                "0": { "app": { "src": "heraldry", "x": 20, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 19, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_BEND_SINISTER": {
+                "0": { "app": { "src": "heraldry", "x": 18, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 14, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "SCARPE": {
+                "0": { "app": { "src": "heraldry", "x": 36, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 40, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "ON_BEND": {
+                "0": { "app": { "src": "heraldry", "x": 33, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "ON_BEND_SINISTER": {
+                "0": { "app": { "src": "heraldry", "x": 34, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "ON_CROSS": {
+                "0": { "app": { "src": "heraldry", "x": 38, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "FLAUNCHES": {
+                "0": { "app": { "src": "heraldry", "x": 24, "y": 6}, "tincture": "CHARGE0" },
+            }
+        },
+        "unlitOverrides": {
+            "FESS": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 32, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "PALE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 31, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_PALE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 22, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 21, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_FESS": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 9, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 4, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "BORDURE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 27, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "ORLE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 28, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "DOUBLE_TRESSURE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 30, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_CHEVRON": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 20, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 19, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_BEND_SINISTER": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 18, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 14, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "SCARPE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 36, "y": 6}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 40, "y": 6}, "tincture": "CHARGE1" },
+            },
+            "ON_BEND": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 33, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "ON_BEND_SINISTER": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 34, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "ON_CROSS": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 38, "y": 6}, "tincture": "CHARGE0" },
+            },
+            "FLAUNCHES": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 24, "y": 6}, "tincture": "CHARGE0" },
+            }
+        },
+        "shieldOverrides": {
+            "CHARGE": {
+                "0": { "src": "unlit_heraldry", "x": 297, "y": 503, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "FESS": {
+                "0": { "src": "unlit_heraldry", "x": 297, "y": 513, "w": 36, "h": 16, "dx": 0, "dy": 10, "tincture": "CHARGE0" },
+            },
+            "PALE": {
+                "0": { "src": "unlit_heraldry", "x": 307, "y": 503, "w": 16, "h": 41, "dx": 10, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "QUARTERLY": {
+                "0": { "src": "unlit_heraldry", "x": 297, "y": 503, "w": 18, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 314, "y": 503, "w": 18, "h": 19, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+                "2": { "src": "unlit_heraldry", "x": 297, "y": 522, "w": 18, "h": 22, "dx": 0, "dy": 19, "tincture": "CHARGE2" },
+                "3": { "src": "unlit_heraldry", "x": 314, "y": 522, "w": 18, "h": 22, "dx": 18, "dy": 19, "tincture": "CHARGE3" },
+            },
+            "PARTY_PER_PALE": {
+                "0": { "src": "unlit_heraldry", "x": 297, "y": 503, "w": 18, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 314, "y": 503, "w": 18, "h": 41, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_FESS": {
+                "0": { "src": "unlit_heraldry", "x": 296, "y": 503, "w": 36, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 296, "y": 522, "w": 36, "h": 22, "dx": 0, "dy": 19, "tincture": "CHARGE1" },
+            },
+            "BORDURE": {
+                "0": { "src": "unlit_heraldry", "x": 0, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "ORLE": {
+                "0": { "src": "unlit_heraldry", "x": 37, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "DOUBLE_TRESSURE": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_CHEVRON": {
+                "0": { "src": "unlit_heraldry", "x": 296, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 333, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_BEND_SINISTER": {
+                "0": { "src": "unlit_heraldry", "x": 185, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 259, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "SCARPE": {
+                "0": { "src": "unlit_heraldry", "x": 481, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 555, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "COUNTERCHARGED": {
+                "0": { "src": "unlit_heraldry", "x": 296, "y": 503, "w": 19, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 314, "y": 503, "w": 19, "h": 41, "dx": 18, "dy": 0, "tincture": "TINCTURE0" },
+            },
+            "ON_BEND": {
+                "0": { "src": "unlit_heraldry", "x": 370, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "ON_BEND_SINISTER": {
+                "0": { "src": "unlit_heraldry", "x": 407, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "ON_CROSS": {
+                "0": { "src": "unlit_heraldry", "x": 592, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "DIMIDIATED": {
+                "0": { "src": "unlit_heraldry", "x": 296, "y": 503, "w": 19, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 314, "y": 503, "w": 19, "h": 41, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "FLAUNCHES": {
+                "0": { "src": "unlit_heraldry", "x": 259, "y": 696, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "PER_FESS_COUNTERCHANGED": {
+                "0": { "src": "unlit_heraldry", "x": 296, "y": 503, "w": 36, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 296, "y": 522, "w": 36, "h": 22, "dx": 0, "dy": 19, "tincture": "TINCTURE0" },
+            },
+            "QUARTERLY_COUNTERCHANGED": {
+                "0": { "src": "unlit_heraldry", "x": 297, "y": 503, "w": 18, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 314, "y": 503, "w": 18, "h": 19, "dx": 18, "dy": 0, "tincture": "TINCTURE0" },
+                "2": { "src": "unlit_heraldry", "x": 297, "y": 522, "w": 18, "h": 22, "dx": 0, "dy": 19, "tincture": "TINCTURE0" },
+                "3": { "src": "unlit_heraldry", "x": 314, "y": 522, "w": 18, "h": 22, "dx": 18, "dy": 19, "tincture": "CHARGE0" },
+            },
+        }
+	},
+	{
+		"name": "EYE",
+		"bonus": "MASTER_SPIES",
+		"appearance": { "src": "heraldry", "x": 13, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 13, "y": 0 },
+	},
+	{
+		"name": "WRENCH",
+		"bonus": "EXPERT_REPAIRS",
+		"appearance": { "src": "heraldry", "x": 14, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 14, "y": 0 },
+	},
+	{
+		"name": "GUILLOTINE",
+		"bonus": "REVOLUTION",
+		"appearance": { "src": "heraldry", "x": 15, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 15, "y": 0 },
+	},
+	{
+		"name": "SPIDER",
+		"bonus": "SPY_NETWORK",
+		"appearance": { "src": "heraldry", "x": 16, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 16, "y": 0 },
+	},
+	{
+		"name": "WOLF",
+		"bonus": "WOLFPACK",
+		"tech": "LANDSHIPS",
+		"appearance": { "src": "heraldry", "x": 17, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 17, "y": 0 },
+	},
+	{
+		"name": "BOAR",
+		"bonus": "PILLAGERS",
+		"appearance": { "src": "heraldry", "x": 18, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 18, "y": 0 },
+	},
+	{
+		"name": "ROUNDEL",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 19, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 19, "y": 0 },
+	},
+	{
+		"name": "ANNULET",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 20, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 20, "y": 0 },
+	},
+	{
+		"name": "CRESCENT",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 21, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 21, "y": 0 },
+	},
+	{
+		"name": "GOUTTE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 22, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 22, "y": 0 },
+	},
+	{
+		"name": "SUN",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 23, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 23, "y": 0 },
+	},
+	{
+		"name": "MULLET",
+		"bonus": "POWERFUL_EXPLOSIVES",
+		"appearance": { "src": "heraldry", "x": 24, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 24, "y": 0 },
+	},
+	{
+		"name": "ESTOILE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 25, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 25, "y": 0 },
+	},
+	{
+		"name": "GEAR",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 26, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 26, "y": 0 },
+	},
+	{
+		"name": "FLOWER",
+		"bonus": "CHARMERS",
+		"appearance": { "src": "heraldry", "x": 27, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 27, "y": 0 },
+	},
+	{
+		"name": "VOL",
+		"bonus": "AERIAL_ACES",
+		"tech": "HEAVIER_THAN_AIR_FLIGHT",
+		"appearance": { "src": "heraldry", "x": 28, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 28, "y": 0 },
+	},
+	{
+		"name": "KEY",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 29, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 29, "y": 0 },
+	},
+	{
+		"name": "ANCHOR",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 30, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 30, "y": 0 },
+	},
+	{
+		"name": "LOZENGE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 31, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 31, "y": 0 },
+	},
+	{
+		"name": "HARPOON",
+		"bonus": "MONSTER_HUNTERS",
+		"appearance": { "src": "heraldry", "x": 32, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 32, "y": 0 },
+	},
+	{
+		"name": "SPEARHEAD",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 33, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 33, "y": 0 },
+	},
+	{
+		"name": "BEE",
+		"bonus": "INDUSTRIOUS",
+		"appearance": { "src": "heraldry", "x": 34, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 34, "y": 0 },
+	},
+	{
+		"name": "GARGOYLE",
+		"bonus": "REIGN_OF_TERROR",
+		"appearance": { "src": "heraldry", "x": 35, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 35, "y": 0 },
+	},
+	{
+		"name": "TURTLEDOVE",
+		"bonus": "TRADERS",
+		"appearance": { "src": "heraldry", "x": 36, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 36, "y": 0 },
+	},
+	{
+		"name": "MOONS_ABOVE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 37, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 37, "y": 0 },
+	},
+	{
+		"name": "CRAB",
+		"bonus": "STURDY_SHELLS",
+		"appearance": { "src": "heraldry", "x": 38, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 38, "y": 0 },
+	},
+	{
+		"name": "CROSSED_SWORDS",
+		"bonus": "CLOSE_COMBAT",
+		"appearance": { "src": "heraldry", "x": 39, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 39, "y": 0 },
+	},
+	{
+		"name": "WHALE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 40, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 40, "y": 0 },
+	},
+	{
+		"name": "CROSSED_KEYS",
+		"bonus": "JOINT_EFFORTS",
+		"appearance": { "src": "heraldry", "x": 41, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 41, "y": 0 },
+	},
+	{
+		"name": "ARCH",
+		"bonus": "CITY_PLANNERS",
+		"appearance": { "src": "heraldry", "x": 42, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 42, "y": 0 },
+	},
+	{
+		"name": "CANNON",
+		"bonus": "HEAVY_GUNNERY",
+		"appearance": { "src": "heraldry", "x": 43, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 43, "y": 0 },
+	},
+	{
+		"name": "CHEVRON_COUPED",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 44, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 44, "y": 0 },
+	},
+	{
+		"name": "FISH",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 45, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 45, "y": 0 },
+	},
+	{
+		"name": "PHIAL",
+		"bonus": "RESEARCHERS",
+		"appearance": { "src": "heraldry", "x": 46, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 46, "y": 0 },
+	},
+    {
+		"name": "HUNTING_HORN",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 47, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 47, "y": 0 },
+	},
+    {
+		"name": "FIST",
+		"bonus": "OVERLORDS",
+		"appearance": { "src": "heraldry", "x": 48, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 48, "y": 0 },
+	},
+    {
+		"name": "CHALICE",
+		"bonus": "WEALTHY",
+		"appearance": { "src": "heraldry", "x": 49, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 49, "y": 0 },
+	},
+    {
+		"name": "SEXTANT",
+		"bonus": "NAVIGATORS",
+		"appearance": { "src": "heraldry", "x": 51, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 51, "y": 0 },
+	},
+	{
+		"name": "BILLET",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 40, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 40, "y": 1 },
+	},
+	{
+		"name": "EGG",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 41, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 41, "y": 1 },
+	},
+	{
+		"name": "PORTCULLIS",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 42, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 42, "y": 1 },
+	},
+	{
+		"name": "WINDMILL",
+		"bonus": "RURAL",
+		"appearance": { "src": "heraldry", "x": 43, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 43, "y": 1 },
+	},
+	{
+		"name": "HEXAGON",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 44, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 44, "y": 1 },
+	},
+	{
+		"name": "ESCUTCHEON",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 45, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 45, "y": 1 },
+	},
+	{
+		"name": "PEACOCK",
+		"bonus": "MAGNIFICENT",
+		"appearance": { "src": "heraldry", "x": 46, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 46, "y": 1 },
+	},
+	{
+		"name": "TURTLE",
+		"bonus": "ISOLATIONIST",
+		"appearance": { "src": "heraldry", "x": 47, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 47, "y": 1 },
+	},
+	{
+		"name": "GORGE",
+		"bonus": "AGENTS_OF_CHAOS",
+		"appearance": { "src": "heraldry", "x": 48, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 48, "y": 1 },
+        "overrides": {
+            "FESS": {
+                "0": { "app": { "src": "heraldry", "x": 32, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "PALE": {
+                "0": { "app": { "src": "heraldry", "x": 31, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_PALE": {
+                "0": { "app": { "src": "heraldry", "x": 22, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 21, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_FESS": {
+                "0": { "app": { "src": "heraldry", "x": 9, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 4, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "BORDURE": {
+                "0": { "app": { "src": "heraldry", "x": 27, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "ORLE": {
+                "0": { "app": { "src": "heraldry", "x": 28, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "DOUBLE_TRESSURE": {
+                "0": { "app": { "src": "heraldry", "x": 30, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_CHEVRON": {
+                "0": { "app": { "src": "heraldry", "x": 20, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 19, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_BEND_SINISTER": {
+                "0": { "app": { "src": "heraldry", "x": 18, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 14, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "SCARPE": {
+                "0": { "app": { "src": "heraldry", "x": 36, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 40, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "ON_BEND": {
+                "0": { "app": { "src": "heraldry", "x": 33, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "ON_BEND_SINISTER": {
+                "0": { "app": { "src": "heraldry", "x": 34, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "ON_CROSS": {
+                "0": { "app": { "src": "heraldry", "x": 38, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "FLAUNCHES": {
+                "0": { "app": { "src": "heraldry", "x": 24, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "COUNTERCHARGED": {
+                "0": { "app": { "src": "heraldry", "x": 25, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "heraldry", "x": 26, "y": 5}, "tincture": "TINCTURE0" },
+            },
+        },
+        "unlitOverrides": {
+            "FESS": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 32, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "PALE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 31, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_PALE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 22, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 21, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_FESS": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 9, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 4, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "BORDURE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 27, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "ORLE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 28, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "DOUBLE_TRESSURE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 30, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_CHEVRON": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 20, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 19, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_BEND_SINISTER": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 18, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 14, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "SCARPE": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 36, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 40, "y": 5}, "tincture": "CHARGE1" },
+            },
+            "ON_BEND": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 33, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "ON_BEND_SINISTER": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 34, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "ON_CROSS": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 38, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "FLAUNCHES": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 24, "y": 5}, "tincture": "CHARGE0" },
+            },
+            "COUNTERCHARGED": {
+                "0": { "app": { "src": "unlit_heraldry", "x": 25, "y": 5}, "tincture": "CHARGE0" },
+                "1": { "app": { "src": "unlit_heraldry", "x": 26, "y": 5}, "tincture": "TINCTURE0" },
+            },
+        },
+        "shieldOverrides": {
+            "CHARGE": {
+                "0": { "src": "unlit_heraldry", "x": 703, "y": 599, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "FESS": {
+                "0": { "src": "unlit_heraldry", "x": 703, "y": 609, "w": 36, "h": 16, "dx": 0, "dy": 10, "tincture": "CHARGE0" },
+            },
+            "PALE": {
+                "0": { "src": "unlit_heraldry", "x": 713, "y": 599, "w": 16, "h": 41, "dx": 10, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "QUARTERLY": {
+                "0": { "src": "unlit_heraldry", "x": 74, "y": 696, "w": 18, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 129, "y": 696, "w": 18, "h": 19, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+                "2": { "src": "unlit_heraldry", "x": 185, "y": 714, "w": 18, "h": 22, "dx": 0, "dy": 19, "tincture": "CHARGE2" },
+                "3": { "src": "unlit_heraldry", "x": 166, "y": 714, "w": 18, "h": 22, "dx": 18, "dy": 19, "tincture": "CHARGE3" },
+            },
+            "PARTY_PER_PALE": {
+                "0": { "src": "unlit_heraldry", "x": 629, "y": 599, "w": 18, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 684, "y": 599, "w": 18, "h": 41, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_FESS": {
+                "0": { "src": "unlit_heraldry", "x": 629, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 666, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "BORDURE": {
+                "0": { "src": "unlit_heraldry", "x": 0, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "ORLE": {
+                "0": { "src": "unlit_heraldry", "x": 37, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "DOUBLE_TRESSURE": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 1, "tincture": "CHARGE0" },
+            },
+            "PARTY_PER_CHEVRON": {
+                "0": { "src": "unlit_heraldry", "x": 296, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 333, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "PARTY_PER_BEND_SINISTER": {
+                "0": { "src": "unlit_heraldry", "x": 185, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 259, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "SCARPE": {
+                "0": { "src": "unlit_heraldry", "x": 481, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 555, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "COUNTERCHARGED": {
+                "0": { "src": "unlit_heraldry", "x": 703, "y": 599, "w": 19, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 721, "y": 599, "w": 19, "h": 41, "dx": 18, "dy": 0, "tincture": "TINCTURE0" },
+            },
+            "ON_BEND": {
+                "0": { "src": "unlit_heraldry", "x": 370, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "ON_BEND_SINISTER": {
+                "0": { "src": "unlit_heraldry", "x": 407, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "ON_CROSS": {
+                "0": { "src": "unlit_heraldry", "x": 592, "y": 648, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "DIMIDIATED": {
+                "0": { "src": "unlit_heraldry", "x": 703, "y": 599, "w": 19, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 721, "y": 599, "w": 19, "h": 41, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "FLAUNCHES": {
+                "0": { "src": "unlit_heraldry", "x": 222, "y": 696, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+        }
+	},
+	{
+		"name": "BOOK",
+		"bonus": "SCHOLARS",
+		"tech": "HIGH_PRESSURE_SUSPENDIUM",
+		"appearance": { "src": "heraldry", "x": 49, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 49, "y": 1 },
+	},
+	{
+		"name": "BELL",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 50, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 50, "y": 1 },
+	},
+	{
+		"name": "CANDLE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 51, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 51, "y": 1 },
+	},
+	{
+		"name": "FETTERLOCK",
+		"bonus": "PARANOID",
+		"appearance": { "src": "heraldry", "x": 52, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 52, "y": 1 },
+	},
+	{
+		"name": "OCTOPUS",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 54, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 54, "y": 1 },
+	},
+	{
+		"name": "ARMILLARY_SPHERE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 55, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 55, "y": 1 },
+	},
+	{
+		"name": "TREFOIL",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 56, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 56, "y": 1 },
+	},
+	{
+		"name": "QUATREFOIL",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 57, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 57, "y": 1 },
+	},
+	{
+		"name": "LADDER",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 58, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 58, "y": 1 },
+	},
+	{
+		"name": "BEEHIVE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 59, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 59, "y": 1 },
+	},
+	{
+		"name": "DRUM",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 60, "y": 1 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 60, "y": 1 },
+	},
+	{
+		"name": "BUTTERFLY",
+		"bonus": "GRACILE",
+		"appearance": { "src": "heraldry", "x": 52, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 52, "y": 0 },
+	},
+	{
+		"name": "DRAGONFLY",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 53, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 53, "y": 0 },
+	},
+	{
+		"name": "POMEGRANATE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 54, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 54, "y": 0 },
+	},
+	{
+		"name": "LEAF",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 55, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 55, "y": 0 },
+	},
+	{
+		"name": "LAUREL_WREATH",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 56, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 56, "y": 0 },
+	},
+	{
+		"name": "SWAN",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 57, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 57, "y": 0 },
+	},
+	{
+		"name": "WURM_LIZARD",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 58, "y": 0 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 58, "y": 0 },
+	},
+	{
+		"name": "HAMMER",
+		"bonus": "HAMMER",
+		"appearance": { "src": "heraldry", "x": 30, "y": 3 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 30, "y": 3 },
+	},
+	{
+		"name": "AXE",
+		"bonus": "AXE",
+		"appearance": { "src": "heraldry", "x": 32, "y": 3 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 32, "y": 3 },
+	},
+	{
+		"name": "PILLAR",
+		"bonus": "PILLAR",
+		"appearance": { "src": "heraldry", "x": 34, "y": 3 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 34, "y": 3 },
+	},
+	{
+		"name": "BRIDGE",
+		"bonus": "BRIDGE",
+		"appearance": { "src": "heraldry", "x": 35, "y": 3 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 35, "y": 3 },
+	},
+	{
+		"name": "GRAPPLING_HOOK",
+		"bonus": "BETTER_GRENADIERS",
+		"tech": "ELITE_INFANTRY",
+		"appearance": { "src": "heraldry", "x": 21, "y": 3 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 21, "y": 3 },
+	},
+	{
+		"name": "CASTLE",
+		"bonus": "CASTLE",
+		"appearance": { "src": "heraldry", "x": 28, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 28, "y": 2 },
+	},
+	{
+		"name": "LIGHTHOUSE",
+		"bonus": "LIGHTHOUSE",
+		"appearance": { "src": "heraldry", "x": 40, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 40, "y": 2 },
+	},
+	{
+		"name": "WINGED_WHEEL",
+		"bonus": "WINGED_WHEEL",
+		"appearance": { "src": "heraldry", "x": 41, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 41, "y": 2 },
+	},
+	{
+		"name": "HEART",
+		"bonus": "HEART",
+		"appearance": { "src": "heraldry", "x": 42, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 42, "y": 2 },
+	},
+	{
+		"name": "SCYTHE",
+		"bonus": "SCYTHE",
+		"appearance": { "src": "heraldry", "x": 43, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 43, "y": 2 },
+	},
+	{
+		"name": "EFFIGY",
+		"bonus": "EFFIGY",
+		"appearance": { "src": "heraldry", "x": 44, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 44, "y": 2 },
+	},
+	{
+		"name": "MASCLE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 45, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 45, "y": 2 },
+	},
+	{
+		"name": "TRIANGLE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 46, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 46, "y": 2 },
+	},
+	{
+		"name": "RUSTRE",
+		"bonus": "NO_BONUS",
+		"appearance": { "src": "heraldry", "x": 47, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 47, "y": 2 },
+	},
+	{
+		"name": "FRET",
+		"bonus": "COOPERATION",
+		"appearance": { "src": "heraldry", "x": 49, "y": 2 },
+		"unlitAppearance": { "src": "unlit_heraldry", "x": 49, "y": 2 },
+		"shieldOverrides": {
+            "CHARGE": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 743, "w": 36, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+            },
+            "QUARTERLY": {
+                "0": { "src": "unlit_heraldry", "x": 148, "y": 743, "w": 18, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 166, "y": 743, "w": 18, "h": 19, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+                "2": { "src": "unlit_heraldry", "x": 148, "y": 762, "w": 18, "h": 22, "dx": 0, "dy": 19, "tincture": "CHARGE2" },
+                "3": { "src": "unlit_heraldry", "x": 166, "y": 762, "w": 18, "h": 22, "dx": 18, "dy": 19, "tincture": "CHARGE3" },
+            },
+            "COUNTERCHARGED": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 743, "w": 18, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 129, "y": 743, "w": 18, "h": 41, "dx": 18, "dy": 0, "tincture": "TINCTURE0" },
+            },
+            "DIMIDIATED": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 743, "w": 19, "h": 41, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 129, "y": 743, "w": 18, "h": 41, "dx": 18, "dy": 0, "tincture": "CHARGE1" },
+            },
+            "PER_FESS_COUNTERCHANGED": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 743, "w": 36, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 111, "y": 762, "w": 36, "h": 22, "dx": 0, "dy": 19, "tincture": "TINCTURE0" },
+            },
+            "QUARTERLY_COUNTERCHANGED": {
+                "0": { "src": "unlit_heraldry", "x": 111, "y": 743, "w": 18, "h": 19, "dx": 0, "dy": 0, "tincture": "CHARGE0" },
+                "1": { "src": "unlit_heraldry", "x": 129, "y": 743, "w": 18, "h": 19, "dx": 18, "dy": 0, "tincture": "TINCTURE0" },
+                "2": { "src": "unlit_heraldry", "x": 111, "y": 762, "w": 18, "h": 22, "dx": 0, "dy": 19, "tincture": "TINCTURE0" },
+                "3": { "src": "unlit_heraldry", "x": 129, "y": 762, "w": 18, "h": 22, "dx": 18, "dy": 19, "tincture": "CHARGE0" },
+            },
+        }
+	}
+]

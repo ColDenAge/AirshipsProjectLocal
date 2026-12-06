@@ -1,0 +1,46 @@
+[
+	{
+		"name": "BERTH",
+		"categories": ["COMMAND_AND_CREW"], "sort": -2,
+		"availableFor": ["AIRSHIP"],
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 60, "y": 26 },
+		"windows": [ { "x": 0, "y": 0 } ],
+		"upDoors": [ 0 ],
+		"moveDelay": 600,
+		"hp": 40,
+		"fireHP": 20,
+		"weight": 15,
+		"cost": 15,
+		"maintenanceCost": {
+			"base": 3,
+			"cases": [
+				{
+					"bonuses": ["UNIVERSAL_CONSCRIPTION"],
+					"value": 2
+				},
+				{
+					"bonuses": ["POPULATION_CENTRE"],
+					"value": 2
+				}
+			]
+		},
+		"quarters": 3, "quartersType": "sailor"
+	},
+	{
+		"name": "BUNK",
+		"categories": ["COMMAND_AND_CREW"], "sort": -2,
+		"availableFor": ["BUILDING"],
+		"w": 1, "h": 1,
+		"appearance": { "src": "modules", "x": 60, "y": 27 },
+		"windows": [ { "x": 0, "y": 0 } ],
+		"upDoors": [ 0 ],
+		"moveDelay": 600,
+		"hp": 42,
+		"fireHP": 21,
+		"weight": 20,
+		"cost": 15,
+		"maintenanceCost": 1,
+		"quarters": 3, "quartersType": "soldier"
+	}
+]

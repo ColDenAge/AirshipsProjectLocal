@@ -1,0 +1,5610 @@
+[
+    {
+        "name": "janissaries",
+        "frequency": "TEST",
+        "title": "janissaries_start_t",
+        "text": "janissaries_start",
+        "filter": {
+            "aBonuses": ["PARASITIC_CLOCKWORK_WASPS_STUDIED"],
+            "aNotBonuses": ["CLOCKWORK_JANISSARIES", "CLOCKWORK_JANISSARIES_REJECTED"],
+            "oneEmpireOnly": true
+        },
+        "options": [
+            {
+                "label": "janissaries_no_l",
+                "title": "janissaries_no_t",
+                "text": "janissaries_no",
+                "aiBase": 100,
+                "bonus": "CLOCKWORK_JANISSARIES_REJECTED"
+            },
+            {
+                "label": "janissaries_yes_l",
+                "title": "janissaries_yes_t",
+                "text": "janissaries_yes",
+                "aiBase": -100,
+                "rep": -15,
+                "bonus": "CLOCKWORK_JANISSARIES"
+            }
+        ]
+    },
+    {
+        "name": "occult_book_fake",
+        "frequency": "MEDIUM",
+        "title": "occult_book_start_t",
+        "text": "occult_book_start",
+        "filter": {
+            "adjacent": true,
+            "aNotBonuses": ["OCCULT_BOOK"],
+            "bBonuses": ["OCCULT_LIBRARY"],
+            "bNotBonuses": ["WORM_EYE_CULT", "OCCULT_BOOK"],
+            "aMoney": 2000,
+            "notRelationship": ["WAR"],
+        },
+        "options": [
+            {
+                "label": "ignore_label",
+                "aiBase": 0
+            },
+            {
+                "label": "buy_occult_book_l",
+                "title": "buy_occult_book_t",
+                "text": "buy_occult_book_fake",
+                "otherMoney": -2000,
+                "aiBase": 10,
+                "aiDefensivePact": 5,
+                "aiAlliance": 10,
+                "filter": {
+                    "aNotBonuses": ["OCCULT_BOOK"],
+                    "bBonuses": ["OCCULT_LIBRARY"],
+                    "bNotBonuses": ["WORM_EYE_CULT", "OCCULT_BOOK"],
+                    "aMoney": 2000,
+                    "notRelationship": ["WAR"],
+                },
+                "options": [
+                    {
+                        "label": "keep_useless_occult_book_l",
+                        "title": "keep_occult_book_t",
+                        "text": "keep_occult_book",
+                        "noticeTitle": "keep_occult_book_n_t",
+                        "noticeText": "keep_occult_book_n",
+                        "aiBase": -20,
+                        "aiGrievances": 5,
+                        "grievances": 3,
+                        "money": 2000,
+                        "filter": { "notRelationship": ["WAR"] }
+                    },
+                    {
+                        "label": "sell_occult_book_l",
+                        "title": "sell_occult_book_real_t",
+                        "text": "sell_occult_book_fake",
+                        "noticeTitle": "sell_occult_book_n_t",
+                        "noticeText": "sell_occult_book_n",
+                        "aiHonest": 0.3,
+                        "aiDefensivePact": 6,
+                        "aiAlliance": 12,
+                        "otherMoney": 2000,
+                        "filter": { "notRelationship": ["WAR"] }
+                    }
+                ]
+            },
+            {
+                "label": "steal_occult_book_l",
+                "title": "steal_occult_book_t",
+                "text": "steal_occult_book",
+                "aiBase": 20,
+                "aiHonest": -0.5,
+                "aiRepLossSensitivity": -3,
+                "aiGrievances": 5,
+                "options": [
+                    {
+                        "label": "occult_book_condemn_l",
+                        "title": "occult_book_condemn_t",
+                        "text": "occult_book_condemn_fake",
+                        "noticeTitle": "occult_book_condemn_t",
+                        "noticeText": "occult_book_condemn_n",
+                        "rep": -3,
+                        "otherGrievances": 5,
+                        "aiBase": 5,
+                        "aiGrievances": 5,
+                        "aiAggressive": 0.5,
+                        "aiHonest": 0.25
+                    },
+                    {
+                        "label": "occult_book_demand_payment_l",
+                        "title": "occult_book_demand_payment_t",
+                        "text": "occult_book_demand_payment_fake",
+                        "aiBase": 10,
+                        "aiDefensivePact": 5,
+                        "aiAlliance": 10,
+                        "options": [
+                            {
+                                "label": "occult_book_no_payment_l",
+                                "title": "occult_book_no_payment_t",
+                                "text": "occult_book_no_payment",
+                                "noticeTitle": "occult_book_no_payment_t",
+                                "noticeText": "occult_book_no_payment_n",
+                                "otherRep": -4,
+                                "grievances": 6,
+                                "aiBase": 15,
+                                "aiGrievances": 4,
+                                "aiAggressive": 0.2,
+                                "aiRepLossSensitivity": -4
+                            },
+                            {
+                                "label": "occult_book_payment_l",
+                                "title": "occult_book_payment_t",
+                                "text": "occult_book_payment",
+                                "noticeTitle": "occult_book_payment_t",
+                                "noticeText": "occult_book_payment_n",
+                                "otherRep": -1,
+                                "grievances": 2,
+                                "money": 2000,
+                                "otherMoney": -2000,
+                                "filter": {
+                                    "aMoney": 2000
+                                },
+                                "aiHonest": 0.25
+                            },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "occult_book_hidden",
+        "frequency": "MEDIUM",
+        "title": "occult_book_start_t",
+        "text": "occult_book_start",
+        "filter": {
+            "adjacent": true,
+            "aNotBonuses": ["OCCULT_BOOK"],
+            "bBonuses": ["OCCULT_LIBRARY"],
+            "bNotBonuses": ["WORM_EYE_CULT", "OCCULT_BOOK"],
+            "aMoney": 2000,
+            "notRelationship": ["WAR"],
+        },
+        "options": [
+            {
+                "label": "ignore_label",
+                "aiBase": 0
+            },
+            {
+                "label": "buy_occult_book_l",
+                "title": "buy_occult_book_t",
+                "text": "buy_occult_book_fake",
+                "otherMoney": -2000,
+                "aiBase": 10,
+                "aiDefensivePact": 5,
+                "aiAlliance": 10,
+                "filter": {
+                    "aNotBonuses": ["OCCULT_BOOK"],
+                    "bBonuses": ["OCCULT_LIBRARY"],
+                    "bNotBonuses": ["WORM_EYE_CULT", "OCCULT_BOOK"],
+                    "aMoney": 2000,
+                    "notRelationship": ["WAR"],
+                },
+                "options": [
+                    {
+                        "label": "keep_useless_occult_book_l",
+                        "title": "keep_occult_book_t",
+                        "text": "keep_occult_book",
+                        "noticeTitle": "keep_occult_book_n_t",
+                        "noticeText": "keep_occult_book_n",
+                        "aiBase": -20,
+                        "aiGrievances": 5,
+                        "grievances": 3,
+                        "money": 2000,
+                        "filter": { "notRelationship": ["WAR"] }
+                    },
+                    {
+                        "label": "sell_occult_book_l",
+                        "title": "sell_occult_book_real_t",
+                        "text": "sell_occult_book_real",
+                        "noticeTitle": "sell_occult_book_n_t",
+                        "noticeText": "sell_occult_book_n",
+                        "aiHonest": 0.3,
+                        "aiDefensivePact": 6,
+                        "aiAlliance": 12,
+                        "bonus": "OCCULT_BOOK",
+                        "otherMoney": 2000,
+                        "filter": { "notRelationship": ["WAR"] }
+                    }
+                ]
+            },
+            {
+                "label": "steal_occult_book_l",
+                "title": "steal_occult_book_t",
+                "text": "steal_occult_book",
+                "aiBase": 20,
+                "aiHonest": -0.5,
+                "aiRepLossSensitivity": -3,
+                "aiGrievances": 5,
+                "options": [
+                    {
+                        "label": "occult_book_condemn_l",
+                        "title": "occult_book_condemn_t",
+                        "text": "occult_book_condemn_real",
+                        "noticeTitle": "occult_book_condemn_t",
+                        "noticeText": "occult_book_condemn_n",
+                        "bonus": "OCCULT_BOOK",
+                        "rep": -3,
+                        "otherGrievances": 5,
+                        "aiBase": 5,
+                        "aiGrievances": 5,
+                        "aiAggressive": 0.5,
+                        "aiHonest": 0.25
+                    },
+                    {
+                        "label": "occult_book_demand_payment_l",
+                        "title": "occult_book_demand_payment_t",
+                        "text": "occult_book_demand_payment_real",
+                        "bonus": "OCCULT_BOOK",
+                        "aiBase": 10,
+                        "aiDefensivePact": 5,
+                        "aiAlliance": 10,
+                        "options": [
+                            {
+                                "label": "occult_book_no_payment_l",
+                                "title": "occult_book_no_payment_t",
+                                "text": "occult_book_no_payment",
+                                "noticeTitle": "occult_book_no_payment_t",
+                                "noticeText": "occult_book_no_payment_n",
+                                "otherRep": -4,
+                                "grievances": 6,
+                                "aiBase": 5,
+                                "aiGrievances": 4,
+                                "aiAggressive": 0.2,
+                                "aiRepLossSensitivity": -4
+                            },
+                            {
+                                "label": "occult_book_payment_l",
+                                "title": "occult_book_payment_t",
+                                "text": "occult_book_payment",
+                                "noticeTitle": "occult_book_payment_t",
+                                "noticeText": "occult_book_payment_n",
+                                "otherRep": -1,
+                                "grievances": 2,
+                                "money": 2000,
+                                "otherMoney": -2000,
+                                "filter": {
+                                    "aMoney": 2000
+                                },
+                                "aiHonest": 0.25
+                            },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "occult_book_real",
+        "frequency": "MEDIUM",
+        "title": "occult_book_start_t",
+        "text": "occult_book_start",
+        "filter": {
+            "adjacent": true,
+            "aNotBonuses": ["OCCULT_BOOK"],
+            "bBonuses": ["OCCULT_LIBRARY"],
+            "bNotBonuses": ["WORM_EYE_CULT", "OCCULT_BOOK"],
+            "aMoney": 2000,
+            "notRelationship": ["WAR"],
+        },
+        "options": [
+            {
+                "label": "ignore_label",
+                "aiBase": 0
+            },
+            {
+                "label": "buy_occult_book_l",
+                "title": "buy_occult_book_t",
+                "text": "buy_occult_book_real",
+                "otherMoney": -2000,
+                "aiBase": 10,
+                "aiDefensivePact": 5,
+                "aiAlliance": 10,
+                "filter": {
+                    "aNotBonuses": ["OCCULT_BOOK"],
+                    "bBonuses": ["OCCULT_LIBRARY"],
+                    "bNotBonuses": ["WORM_EYE_CULT", "OCCULT_BOOK"],
+                    "aMoney": 2000,
+                    "notRelationship": ["WAR"],
+                },
+                "options": [
+                    {
+                        "label": "keep_occult_book_l",
+                        "title": "keep_occult_book_t",
+                        "text": "keep_occult_book",
+                        "noticeTitle": "keep_occult_book_n_t",
+                        "noticeText": "keep_occult_book_n",
+                        "aiBase": 5,
+                        "aiGrievances": 5,
+                        "aiJust": -0.1,
+                        "otherBonus": "OCCULT_BOOK",
+                        "grievances": 3,
+                        "money": 2000,
+                        "filter": { "notRelationship": ["WAR"] }
+                    },
+                    {
+                        "label": "sell_occult_book_l",
+                        "title": "sell_occult_book_real_t",
+                        "text": "sell_occult_book_real",
+                        "noticeTitle": "sell_occult_book_n_t",
+                        "noticeText": "sell_occult_book_n",
+                        "aiHonest": 0.3,
+                        "aiDefensivePact": 6,
+                        "aiAlliance": 12,
+                        "bonus": "OCCULT_BOOK",
+                        "otherMoney": 2000,
+                        "filter": { "notRelationship": ["WAR"] }
+                    }
+                ]
+            },
+            {
+                "label": "steal_occult_book_l",
+                "title": "steal_occult_book_t",
+                "text": "steal_occult_book",
+                "aiBase": 20,
+                "aiHonest": -0.5,
+                "aiRepLossSensitivity": -3,
+                "aiGrievances": 5,
+                "options": [
+                    {
+                        "label": "occult_book_condemn_l",
+                        "title": "occult_book_condemn_t",
+                        "text": "occult_book_condemn_real",
+                        "noticeTitle": "occult_book_condemn_t",
+                        "noticeText": "occult_book_condemn_n",
+                        "bonus": "OCCULT_BOOK",
+                        "rep": -3,
+                        "otherGrievances": 5,
+                        "aiBase": 5,
+                        "aiGrievances": 5,
+                        "aiAggressive": 0.5,
+                        "aiHonest": 0.25
+                    },
+                    {
+                        "label": "occult_book_demand_payment_l",
+                        "title": "occult_book_demand_payment_t",
+                        "text": "occult_book_demand_payment_real",
+                        "bonus": "OCCULT_BOOK",
+                        "aiBase": 10,
+                        "aiDefensivePact": 5,
+                        "aiAlliance": 10,
+                        "options": [
+                            {
+                                "label": "occult_book_no_payment_l",
+                                "title": "occult_book_no_payment_t",
+                                "text": "occult_book_no_payment",
+                                "noticeTitle": "occult_book_no_payment_t",
+                                "noticeText": "occult_book_no_payment_n",
+                                "otherRep": -4,
+                                "grievances": 6,
+                                "aiBase": 5,
+                                "aiGrievances": 4,
+                                "aiAggressive": 0.2,
+                                "aiRepLossSensitivity": -4
+                            },
+                            {
+                                "label": "occult_book_payment_l",
+                                "title": "occult_book_payment_t",
+                                "text": "occult_book_payment",
+                                "noticeTitle": "occult_book_payment_t",
+                                "noticeText": "occult_book_payment_n",
+                                "otherRep": -1,
+                                "grievances": 2,
+                                "money": 2000,
+                                "otherMoney": -2000,
+                                "filter": {
+                                    "aMoney": 2000
+                                },
+                                "aiHonest": 0.25
+                            },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "ship_salvage",
+        "frequency": "HIGH",
+        "title": "ship_salvage_t",
+        "text": "ship_salvage",
+        "globalOnceOnly": true,
+        "mapPin": "bCity",
+        "filter": {
+            "aTown": true,
+            "aCity": true,
+            "bTown": true,
+            "bCity": true,
+            "bHasUpgrade": "DEEP_MINES",
+            "citiesAdjacent": true,
+            "notRelationship": ["WAR"],
+            "aMoney": 500,
+            "minRelationshipLevelAge": 72800
+        },
+        "options": [
+            {
+                "label": "ignore_label",
+                 "filter": {
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"notRelationship": ["WAR"],
+					"aiBase": 0,
+				},
+            },
+            {
+                "label": "attempt_salvage_l",
+                "title": "attempt_salvage_t",
+                "text": "attempt_salvage",
+                "mapPin": "bCity",
+                "otherMoney": -500,
+                "filter": {
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"notRelationship": ["WAR"],
+					"aMoney": 500
+				},
+				"aiBase": 10,
+				"aiAggressive": 0.25,
+                "options": [
+                    {
+                        "label": "ignore_label",
+                        "title": "salvage_version_t",
+                        "text": "salvage_version",
+                        "aiBase": 10,
+                        "aiGrievances": -5,
+                        "aiAlliance": 20,
+                        "filter": {
+				            "notRelationship": ["WAR"],
+			            },
+                        "options": [
+                            {
+                                "forB": false,
+                                "label": "basic_salvage_l",
+                                "title": "basic_salvage_t",
+                                "text": "basic_salvage",
+                                "mapPin": "aCity",
+                                "aiBase": 1,
+                                "filter": {
+							        "aStillOwned": true,
+						        },
+                                "addConstruction": "incidents/HMS Minotaur Salvaged"
+                            },
+                            {
+                                "forB": false,
+                                "label": "repair_salvage_l",
+                                "title": "repair_salvage_t",
+                                "text": "repair_salvage",
+                                "mapPin": "aCity",
+                                "money": -1000,
+                                "aiBase": 10,
+                                "filter": {
+							        "aStillOwned": true,
+							        "aMoney": 1000
+						        },
+                                "addConstruction": "incidents/HMS Minotaur Repaired"
+                            },
+                            {
+                                "forB": false,
+                                "label": "fancy_salvage_l",
+                                "title": "fancy_salvage_t",
+                                "text": "fancy_salvage",
+                                "mapPin": "aCity",
+                                "money": -2500,
+                                "aiRepLossSensitivity": 4,
+                                "filter": {
+							        "aStillOwned": true,
+							        "aMoney": 2500
+						        },
+                                "rep": 5,
+                                "addConstruction": "incidents/HMS Minotaur Fancy"
+                            }
+                        ]
+                    },
+                    {
+                        "label": "salvage_compete_l",
+                        "title": "salvage_compete_t",
+                        "text": "salvage_compete",
+                        "mapPin": "bCity",
+                        "otherMoney": -500,
+                        "aiBase": 12,
+                        "aiAggressive": 0.25,
+                         "filter": {
+					        "bStillOwned": true,
+					        "bMoney": 500,
+					        "notRelationship": ["WAR"],
+				        },
+                        "options": [
+                            {
+                                "label": "allow_salvage_compete_l",
+                                "title": "salvage_version_t",
+                                "text": "salvage_version",
+                                "mapPin": "bCity",
+                                "aiBase": 10,
+                                "aiHonest": 0.25,
+                                "aiGrievances": -5,
+                                 "filter": {
+					                "bStillOwned": true,
+					                "notRelationship": ["WAR"],
+				                },
+                                "options": [
+                                    {
+                                        "forB": true,
+                                        "label": "basic_salvage_l",
+                                        "title": "basic_salvage_t",
+                                        "text": "basic_salvage",
+                                        "mapPin": "bCity",
+                                        "aiBase": 1,
+                                        "filter": {
+							                "bStillOwned": true,
+						                },
+                                        "addConstruction": "incidents/HMS Minotaur Salvaged"
+                                    },
+                                    {
+                                        "forB": true,
+                                        "label": "repair_salvage_l",
+                                        "title": "repair_salvage_t",
+                                        "text": "repair_salvage",
+                                        "mapPin": "bCity",
+                                        "money": -1000,
+                                        "aiBase": 10,
+                                        "filter": {
+							                "bStillOwned": true,
+							                "bMoney": 1000
+						                },
+                                        "addConstruction": "incidents/HMS Minotaur Repaired"
+                                    },
+                                    {
+                                        "forB": true,
+                                        "label": "fancy_salvage_l",
+                                        "title": "fancy_salvage_t",
+                                        "text": "fancy_salvage",
+                                        "mapPin": "bCity",
+                                        "aiRepLossSensitivity": 4,
+                                        "money": -2500,
+                                        "filter": {
+							                "bStillOwned": true,
+							                "bMoney": 2500
+						                },
+                                        "rep": 5,
+                                        "addConstruction": "incidents/HMS Minotaur Fancy"
+                                    }
+                                ]
+                            },
+                            {
+                                "label": "blow_up_salvage_l",
+                                "title": "blow_up_salvage_t",
+                                "text": "blow_up_salvage",
+                                "noticeTitle": "blow_up_salvage_n_t",
+                                "noticeText": "blow_up_salvage_n",
+                                "mapPin": "bCity",
+                                "aiBase": 10,
+                                "aiAggressive": 0.5,
+                                "aiGrievances": 5,
+                                "aiHonest": -1,
+                                "aiRepLossSensitivity": -3,
+                                "filter": {
+                                    "aStillOwned": true,
+					                "bStillOwned": true,
+					                "notRelationship": ["WAR"],
+				                },
+                                "otherRep": -3,
+                                "grievances": 6
+                            }
+                        ]
+                    },
+                    {
+                        "label": "blow_up_salvage_l",
+                        "title": "blow_up_salvage_t",
+                        "text": "blow_up_salvage",
+                        "noticeTitle": "blow_up_salvage_n_t",
+                        "noticeText": "blow_up_salvage_n",
+                        "mapPin": "bCity",
+                        "aiBase": 10,
+                        "aiAggressive": 0.5,
+                        "aiGrievances": 5,
+                        "aiHonest": -1,
+                        "aiRepLossSensitivity": -3,
+                        "filter": {
+			                "bStillOwned": true,
+			                "notRelationship": ["WAR"],
+		                },
+                        "otherRep": -3,
+                        "grievances": 6
+                    }
+                ]
+            },
+            {
+                "label": "salvage_monument_request_l",
+                "title": "salvage_monument_request_t",
+                "text": "salvage_monument_request",
+                "mapPin": "bCity",
+                "otherMoney": -300,
+                "aiRepLossSensitivity": 3,
+                "aiHonest": 0.5,
+                "aiGrievances": -5,
+                "aiAlliance": 10,
+                "filter": {
+                    "aStillOwned": true,
+	                "bStillOwned": true,
+	                "aMoney": 300,
+	                "notRelationship": ["WAR"],
+                },
+                "options": [
+                    {
+                        "label": "salvage_monument_refuse_l",
+                        "title": "salvage_monument_refuse_t",
+                        "text": "salvage_monument_refuse",
+                        "mapPin": "bCity",
+                        "grievances": 2,
+                        "aiAggressive": 0.1,
+                        "aiGrievances": 5,
+                        "filter": {
+                            "aStillOwned": true,
+			                "bStillOwned": true,
+			                "notRelationship": ["WAR"],
+		                },
+                    },
+                    {
+                        "label": "salvage_monument_accept_l",
+                        "title": "salvage_monument_accept_t",
+                        "text": "salvage_monument_accept",
+                        "noticeTitle": "salvage_monument_accept_t",
+                        "noticeText": "salvage_monument_accept",
+                        "mapPin": "bCity",
+                        "aiRepLossSensitivity": 3,
+                        "aiAlliance": 20,
+                        "otherMoney": -300,
+                        "rep": 5,
+                        "otherRep": 5,
+                        "filter": {
+                            "aStillOwned": true,
+			                "bStillOwned": true,
+			                "notRelationship": ["WAR"],
+		                },
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "opium_war",
+        "frequency": "HIGH",
+        "title": "opium_problem_t",
+        "text": "opium_problem",
+        "filter": {
+            "aNotBonuses": ["OPIUM_STUPOR", "OPIUM_MERCHANTS", "WEAK_MERCHANTS", "FASTER_COMMANDS"],
+            "bNotBonuses": ["OPIUM_MERCHANTS", "WEAK_MERCHANTS"],
+            "bBonuses": ["OPIUM"],
+            "tradeTreaty": true,
+            "notRelationship": ["ALLIANCE"]
+        },
+        "options": [
+            {
+				"label": "ignore_label",
+				"title": "opium_ignored_t",
+				"text": "opium_ignored",
+				"noticeTitle": "opium_ignored_n_t",
+				"noticeText": "opium_ignored_n",
+				"bonus": "OPIUM_MERCHANTS",
+				"otherBonus": "OPIUM_STUPOR",
+				"filter": {
+                    "bBonuses": ["OPIUM"],
+                    "notRelationship": ["ALLIANCE"]
+                },
+                "aiAggressive": -0.5,
+                "aiRelativeStrength": -20
+			},
+			{
+			    "label": "ban_opium_l",
+			    "title": "ban_opium_t",
+			    "text": "ban_opium",
+			    "aiBase": 5,
+			    "filter": {
+                    "bBonuses": ["OPIUM"],
+                    "notRelationship": ["ALLIANCE"]
+                },
+			    "options": [
+			        {
+				        "label": "ignore_label",
+				        "title": "opium_ban_ignored_t",
+				        "text": "opium_ban_ignored",
+				        "noticeTitle": "opium_ban_ignored_n_t",
+				        "noticeText": "opium_ban_ignored_n",
+				        "otherBonus": "WEAK_MERCHANTS",
+				        "aiBase": 10,
+				        "aiAggressive": -0.2,
+				        "aiRelativeStrength": -20,
+				        "filter": {
+                            "bBonuses": ["OPIUM"],
+                            "notRelationship": ["ALLIANCE"]
+                        },
+			        },
+			        {
+			            "label": "demand_opium_market_l",
+			            "title": "demand_opium_market_t",
+			            "text": "demand_opium_market",
+			            "aiBase": 3,
+			            "filter": {
+                            "bBonuses": ["OPIUM"],
+                            "notRelationship": ["ALLIANCE"]
+                        },
+			            "options": [
+			                {
+			                    "label": "agree_open_market_l",
+			                    "title": "agree_open_market_t",
+			                    "text": "agree_open_market",
+			                    "noticeTitle": "agree_open_market_n_t",
+			                    "noticeText": "agree_open_market_n",
+                				"bonus": "OPIUM_MERCHANTS",
+				                "otherBonus": "OPIUM_STUPOR",
+        				        "aiBase": 10,
+				                "aiAggressive": -0.25,
+				                "aiRelativeStrength": -20,
+				                "filter": {
+                                    "bBonuses": ["OPIUM"],
+                                    "notRelationship": ["ALLIANCE"]
+                                },
+			                },
+			                {
+			                    "label": "expel_foreigners_l",
+			                    "title": "expel_foreigners_t",
+			                    "text": "expel_foreigners",
+			                    "filter": {
+                                    "bBonuses": ["OPIUM"],
+                                    "notRelationship": ["ALLIANCE"]
+                                },
+                                "aiBase": 3,
+                                "aiGrievances": 2,
+			                    "cancelTradeTreaty": true,
+			                    "cancelResearchTreaty": true,
+			                    "options": [
+			                        {
+			                            "label": "accept_expulsions_l",
+			                            "title": "accept_expulsions_t",
+			                            "text": "accept_expulsions",
+			                            "noticeTitle": "accept_expulsions_n_t",
+			                            "noticeText": "accept_expulsions_n",
+			                            "otherRep": -3,
+			                            "otherGrievances": 5,
+			                            "otherBonus": "WEAK_MERCHANTS",
+			                            "aiBase": 32,
+			                            "aiAggressive": -0.3,
+			                            "aiRelativeStrength": -40,
+			                            "aiRepLossSensitivity": -3,
+			                            "filter": {
+                                            "bBonuses": ["OPIUM"],
+                                            "notRelationship": ["ALLIANCE"]
+                                        },
+			                        },
+			                        {
+			                            "label": "opium_war_l",
+			                            "title": "opium_war_t",
+			                            "text": "opium_war",
+			                            "noticeTitle": "opium_war_n_t",
+			                            "noticeText": "opium_war_n",
+			                            "relationshipLevel": "WAR",
+						                "warDeclarer": "other",
+						                "otherBonus": "OPIUM_MERCHANTS",
+						                "aiBase": 5,
+						                "aiGrievances": 2,
+						                "aiAggressive": 0.1,
+						                "filter": {
+                                            "bBonuses": ["OPIUM"],
+                                            "notRelationship": ["ALLIANCE"]
+                                        },
+			                        }
+			                    ]
+			                }
+			            ]
+			        }
+			    ]
+			}
+        ]
+    },
+    {
+        "name": "poachers",
+        "frequency": "MEDIUM",
+        "title": "poachers_start_t",
+        "text": "poachers_start",
+        "filter": {
+            "aTown": true,
+            "aCity": true,
+            "bTown": true,
+            "bCity": true,
+            "citiesAdjacent": true,
+            "aWithNest": ["turtledove"],
+            "notRelationship": ["WAR"],
+        },
+        "mapPin": "aNest",
+        "options": [
+            {
+				"label": "ignore_label",
+				"aiBase": 5,
+                "forB": false,
+                "title": "turtledoves_poached_t",
+                "text": "turtledoves_poached",
+                "removeMyNest": true,
+                "filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"aWithNest": ["turtledove"],
+				},
+				"mapPin": "aNest",
+			},
+			{
+			    "label": "demand_poacher_fix_l",
+			    "title": "demand_poacher_fix_t",
+			    "text": "demand_poacher_fix",
+			    "aiBase": 10,
+			    "options": [
+			        {
+			            "label": "stop_poachers_l",
+			            "title": "stop_poachers_t",
+			            "text": "stop_poachers",
+			            "noticeTitle": "stop_poachers_t",
+			            "noticeText": "stop_poachers_n",
+			            "grievances": -3,
+			            "aiBase": 9,
+			            "aiJust": 0.5,
+			            "filter": {
+					        "notRelationship": ["WAR"],
+					        "aStillOwned": true,
+					        "bStillOwned": true,
+					        "aWithNest": ["turtledove"],
+				        },
+				        "mapPin": "aNest",
+			        },
+			        {
+			            "label": "tax_poachers_l",
+			            "title": "tax_poachers_t",
+			            "text": "tax_poachers",
+			            "noticeTitle": "tax_poachers_n_t",
+			            "noticeText": "tax_poachers_n",
+			            "grievances": 5,
+			            "otherMoney": 800,
+			            "aiRelativeStrength": 20,
+			            "aiGrievances": 3,
+			            "filter": {
+					        "notRelationship": ["WAR"],
+					        "aStillOwned": true,
+					        "bStillOwned": true,
+					        "aWithNest": ["turtledove"],
+				        },
+				        "mapPin": "aNest",
+			        }
+			    ],
+			    "filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"aWithNest": ["turtledove"],
+				},
+				"mapPin": "aNest",
+			},
+			{
+			    "label": "kill_poachers_l",
+			    "title": "kill_poachers_t",
+			    "text": "kill_poachers",
+			    "noticeTitle": "kill_poachers_n_t",
+			    "noticeText": "kill_poachers_n",
+			    "grievances": 4,
+			    "aiRelativeStrength": "15",
+			    "aiAggressive": 0.5,
+			    "filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"aWithNest": ["turtledove"],
+				},
+				"mapPin": "aNest",
+			},
+		]
+    },
+    {
+        "name": "grievance_pamphlets",
+        "frequency": "MEDIUM",
+        "title": "grievance_pamphlets_start_t",
+        "text": "grievance_pamphlets_start",
+        "filter": {
+            "aMinGrievances": 3,
+            "aMoney": 300,
+            "aBonuses": [ "FREE_PRESS" ],
+        },
+        "options": [
+            {
+				"label": "ignore_label",
+				"aiBase": 5,
+				"aiHonest": 0.5
+			},
+			{
+			    "label": "print_pamphlets_l",
+			    "title": "print_pamphlets_t",
+			    "text": "print_pamphlets",
+			    "noticeTitle": "print_pamphlets_t",
+			    "noticeText": "print_pamphlets_n",
+			    "filter": {
+                    "aMoney": 300
+                },
+			    "rep": -2,
+			    "otherGrievances": 5,
+			    "otherMoney": -300,
+			    "aiBase": -10,
+			    "aiRelativeStrength": 20,
+			    "aiAggressive": 0.25,
+			    "aiGrievances": 1,
+			}
+		]
+    },
+    {
+        "name": "humiliating_tribute",
+        "frequency": "MEDIUM",
+        "title": "humiliating_tribute_start_t",
+        "text": "humiliating_tribute_start",
+        "filter": {
+            "tributeBToA": true
+        },
+        "options": [
+            {
+				"label": "ignore_label",
+				"aiBase": 5,
+				"aiJust": 0.5
+			},
+			{
+			    "label": "demand_humiliation_l",
+			    "title": "demand_humiliation_t",
+			    "text": "demand_humiliation",
+			    "filter": {
+                    "tributeBToA": true
+                },
+			    "aiBase": -20,
+			    "aiRepLossSensitivity": 5,
+			    "aiOtherAboutToWin": 100,
+			    "aiJust": -0.5,
+			    "aiAggressive": 0.5,
+			    "aiRelativeStrength": 20,
+			    "aiGrievances": 5,
+			    "options": [
+			        {
+			            "label": "refuse_humiliation_l",
+			            "title": "refuse_humiliation_t",
+			            "text": "refuse_humiliation",
+			            "noticeTitle": "refuse_humiliation_n_t",
+			            "noticeText": "refuse_humiliation_n",
+			            "grievances": 6,
+			            "aiBase": -20,
+			            "aiRepLossSensitivity": 6,
+			            "aiGrievances": 5,
+			            "aiAggressive": 0.3,
+			            "filter": {
+                            "tributeBToA": true
+                        },
+			        },
+			        {
+			            "label": "accept_humiliation_l",
+			            "title": "accept_humiliation_t",
+			            "text": "accept_humiliation",
+			            "noticeTitle": "accept_humiliation_n_t",
+			            "noticeText": "accept_humiliation_n",
+			            "otherGrievances": 6,
+			            "rep": 3,
+			            "otherRep": -6,
+			            "aiBase": 20,
+			            "aiAboutToWin": -100,
+			            "filter": {
+                            "tributeBToA": true
+                        },
+			        }
+			    ]
+			}
+        ]
+    },
+    {
+		"name": "scinest_science",
+		"alsoUseUpIncidents": ["scinest_dud"],
+		"frequency": "LOW",
+		"title": "scinest_start_t",
+		"text": "scinest_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+			"aMoney": 2000,
+			"bMoney": 400
+		},
+		"hideOtherEmpire": true,
+		"mapPin": "aNest",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "fund_scinest_l",
+				"title": "fund_scinest_t",
+				"text": "fund_scinest",
+				"otherMoney": -400,
+				"filter": {
+					"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+					"aMoney": 400
+				},
+				"mapPin": "aNest",
+				"aiBase": 10,
+				"aiRepLossSensitivity": 10,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "scinest_solo_more_money_t",
+						"text": "scinest_solo_more_money",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"options": [
+							{
+								"forB": false,
+								"label": "scinest_more_money_ignore_l",
+								"title": "scinest_more_money_ignore_t",
+								"text": "scinest_more_money_ignore",
+								"aiBase": 0
+							},
+							{
+								"forB": false,
+								"label": "scinest_more_money_agree_l",
+								"title": "scinest_more_money_science_t",
+								"text": "scinest_more_money_science",
+								"filter": {
+									"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 10,
+								"money": -1200,
+								"research": 2000,
+								"rep": 5,
+								"hideOtherEmpire": true
+							}
+						]
+					},
+					{
+						"label": "fund_scinest_l",
+						"title": "also_fund_scinest_pay_t",
+						"text": "also_fund_scinest_pay",
+						"filter": {
+							"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+							"bMoney": 400
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"aiGrievances": 10,
+						"aiRepLossSensitivity": 10,
+						"otherMoney": -400,
+						"options": [
+							{
+								"label": "scinest_more_money_ignore_l",
+								"title": "scinest_duo_other_giveup_more_money_t",
+								"text": "scinest_duo_other_giveup_more_money",
+								"noticeTitle": "scinest_more_money_ignore_t",
+								"noticeText": "scinest_more_money_ignore",
+								"filter": {
+									"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+								},
+								"mapPin": "aNest",
+								"aiBase": 30,
+								"aiGrievances": -5,
+								"options": [
+									{
+										"forB": true,
+										"label": "scinest_more_money_ignore_l",
+										"title": "scinest_more_money_ignore_t",
+										"text": "scinest_more_money_ignore",
+										"aiBase": 10
+									},
+									{
+										"forB": true,
+										"label": "scinest_more_money_agree_l",
+										"title": "scinest_more_money_science_t",
+										"text": "scinest_more_money_science_b",
+										"filter": {
+											"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+											"bMoney": 1200
+										},
+										"mapPin": "aNest",
+										"aiBase": 5,
+										"aiRepLossSensitivity": 10,
+										"money": -1200,
+										"research": 2000,
+										"rep": 5
+									}
+								]
+							},
+							{
+								"label": "scinest_more_money_agree_l",
+								"title": "scinest_duo_more_money_t",
+								"text": "scinest_duo_more_money",
+								"otherMoney": -1200,
+								"filter": {
+									"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 5,
+								"aiRepLossSensitivity": 10,
+								"options": [
+									{
+										"label": "scinest_more_money_ignore_l",
+										"title": "scinest_more_money_science_t",
+										"text": "scinest_more_money_science",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+										},
+										"aiBase": 10,
+										"aiGrievances": -5,
+										"research": 1200,
+										"rep": 5
+									},
+									{
+										"label": "scinest_more_money_agree_l",
+										"title": "scinest_publish_coop_q_t",
+										"text": "scinest_publish_coop_q",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+											"bMoney": 1200
+										},
+										"aiBase": 10,
+										"aiRepLossSensitivity": 10,
+										"otherMoney": -1200,
+										"options": [
+											{
+												"label": "scinest_publish_do_coop_l",
+												"title": "scinest_publish_coop_q_t",
+												"text": "scinest_publish_coop_q",
+												"mapPin": "aNest",
+												"aiBase": 20,
+												"aiGrievances": -5,
+												"aiHonest": 0.5,
+												"options": [
+													{
+														"label": "scinest_publish_do_coop_l",
+														"title": "scinest_publish_both_coop_t",
+														"text": "scinest_publish_both_coop",
+														"noticeTitle": "scinest_publish_both_coop_t",
+														"noticeText": "scinest_publish_both_coop",
+														"tags": ["coop"],
+														"otherTags": ["coop"],
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": -5,
+														"aiHonest": 0.5,
+														"research": 3000,
+														"otherResearch": 3000,
+														"rep": 3,
+														"otherRep": 3
+													},
+													{
+														"label": "scinest_publish_defect_l",
+														"title": "scinest_publish_betrayed_t",
+														"text": "scinest_publish_betrayed",
+														"noticeTitle": "scinest_publish_betrayer_t",
+														"noticeText": "scinest_publish_betrayer_t",
+														"tags": ["betrayed"],
+														"otherTags": ["betrayal"],
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": 5,
+														"aiHonest": -0.5,
+														"research": 2000,
+														"otherResearch": 2000,
+														"otherRep": 5,
+														"grievances": 2
+													}
+												]
+											},
+											{
+												"label": "scinest_publish_defect_l",
+												"title": "scinest_publish_coop_q_t",
+												"text": "scinest_publish_coop_q",
+												"mapPin": "aNest",
+												"aiBase": 20,
+												"aiGrievances": 5,
+												"aiHonest": -0.5,
+												"options": [
+													{
+														"label": "scinest_publish_do_coop_l",
+														"title": "scinest_publish_betrayer_t",
+														"text": "scinest_publish_betrayer",
+														"noticeTitle": "scinest_publish_betrayed_t",
+														"noticeText": "scinest_publish_betrayed_t",
+														"tags": ["betrayal"],
+														"otherTags": ["betrayed"],
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": -5,
+														"aiHonest": 0.5,
+														"research": 2000,
+														"otherResearch": 2000,
+														"rep": 5,
+														"otherGrievances": 2
+													},
+													{
+														"label": "scinest_publish_defect_l",
+														"title": "scinest_publish_both_defect_t",
+														"text": "scinest_publish_both_defect",
+														"noticeTitle": "scinest_publish_both_defect_t",
+														"noticeText": "scinest_publish_both_defect",
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": 5,
+														"aiHonest": -0.5,
+														"research": 2000,
+														"otherResearch": 2000,
+														"rep": 2,
+														"otherRep": 2
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "scinest_dud",
+		"alsoUseUpIncidents": ["scinest_science"],
+		"frequency": "LOW",
+		"title": "scinest_start_t",
+		"text": "scinest_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+			"aMoney": 2000,
+			"bMoney": 400
+		},
+		"hideOtherEmpire": true,
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "fund_scinest_l",
+				"title": "fund_scinest_t",
+				"text": "fund_scinest",
+				"otherMoney": -400,
+				"filter": {
+					"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+					"aMoney": 400
+				},
+				"aiBase": 10,
+				"aiRepLossSensitivity": 10,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "scinest_solo_more_money_t",
+						"text": "scinest_solo_more_money",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"]
+						},
+						"aiBase": 10,
+						"options": [
+							{
+								"forB": false,
+								"label": "scinest_more_money_ignore_l",
+								"title": "scinest_more_money_ignore_t",
+								"text": "scinest_more_money_ignore",
+								"aiBase": 0
+							},
+							{
+								"forB": false,
+								"label": "scinest_more_money_agree_l",
+								"title": "scinest_more_money_dud_t",
+								"text": "scinest_more_money_dud",
+								"filter": {
+									"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+									"aMoney": 1200
+								},
+								"aiBase": 10,
+								"money": -1200,
+								"hideOtherEmpire": true
+							}
+						]
+					},
+					{
+						"label": "fund_scinest_l",
+						"title": "also_fund_scinest_pay_t",
+						"text": "also_fund_scinest_pay",
+						"filter": {
+							"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+							"bMoney": 400
+						},
+						"aiBase": 10,
+						"aiGrievances": 10,
+						"aiRepLossSensitivity": 10,
+						"otherMoney": -400,
+						"options": [
+							{
+								"label": "scinest_more_money_ignore_l",
+								"title": "scinest_duo_other_giveup_more_money_t",
+								"text": "scinest_duo_other_giveup_more_money",
+								"noticeTitle": "scinest_more_money_ignore_t",
+								"noticeText": "scinest_more_money_ignore",
+								"filter": {
+									"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+								},
+								"aiBase": 30,
+								"aiGrievances": -5,
+								"options": [
+									{
+										"forB": true,
+										"label": "scinest_more_money_ignore_l",
+										"title": "scinest_more_money_ignore_t",
+										"text": "scinest_more_money_ignore",
+										"aiBase": 10
+									},
+									{
+										"forB": true,
+										"label": "scinest_more_money_agree_l",
+										"title": "scinest_more_money_dud_t",
+										"text": "scinest_more_money_dud",
+										"filter": {
+											"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+											"bMoney": 1200
+										},
+										"aiBase": 5,
+										"aiRepLossSensitivity": 10,
+										"money": -1200
+									}
+								]
+							},
+							{
+								"label": "scinest_more_money_agree_l",
+								"title": "scinest_duo_more_money_t",
+								"text": "scinest_duo_more_money",
+								"otherMoney": -1200,
+								"filter": {
+									"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+									"aMoney": 1200
+								},
+								"aiBase": 5,
+								"aiRepLossSensitivity": 10,
+								"options": [
+									{
+										"label": "scinest_more_money_ignore_l",
+										"title": "scinest_more_money_dud_t",
+										"text": "scinest_more_money_dud",
+										"filter": {
+											"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+										},
+										"aiBase": 10,
+										"aiGrievances": -5
+									},
+									{
+										"label": "scinest_more_money_agree_l",
+										"title": "scinest_more_money_dud_t",
+										"text": "scinest_more_money_dud",
+										"noticeTitle": "scinest_more_money_dud_t",
+										"noticeText": "scinest_more_money_dud",
+										"filter": {
+											"aWithNest": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "waspNest", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "moonDiskNest", "gargoyleNest1", "gargoyleNest2", "gargoyleNest3", "gargoyleNest4", "gargoyleNest5", "giantplant", "clockcubes", "anemoneNest"],
+											"bMoney": 1200
+										},
+										"aiBase": 10,
+										"aiRepLossSensitivity": 10,
+										"otherMoney": -1200
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "ruins_magic_bwins",
+		"alsoUseUpIncidents": ["ruins_magic_bwins", "ruins_magic", "ruins_science", "ruins_dud"],
+		"frequency": "HIGH",
+		"title": "ruins_start_t",
+		"text": "ruins_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+			"aMoney": 2000,
+			"bMoney": 400,
+			"aWithoutHero": "ascended_scholar",
+			"bWithoutHero": "ascended_scholar"
+		},
+		"hideOtherEmpire": true,
+		"mapPin": "aNest",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "fund_ruins_l",
+				"title": "fund_ruins_t",
+				"text": "fund_ruins",
+				"otherMoney": -400,
+				"filter": {
+					"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+					"aMoney": 400
+				},
+				"mapPin": "aNest",
+				"aiBase": 10,
+				"aiRepLossSensitivity": 10,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "ruins_solo_more_money_t",
+						"text": "ruins_solo_more_money",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"options": [
+							{
+								"forB": false,
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_more_money_ignore_t",
+								"text": "ruins_more_money_ignore",
+								"aiBase": 0
+							},
+							{
+								"forB": false,
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_more_money_magic_t",
+								"text": "ruins_more_money_magic",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 10,
+								"money": -1200,
+								"gainHeroFromTemplate": "ascended_scholar",
+								"hideOtherEmpire": true
+							}
+						]
+					},
+					{
+						"label": "fund_ruins_l",
+						"title": "also_fund_ruins_pay_t",
+						"text": "also_fund_ruins_pay",
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+							"bMoney": 400
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"aiGrievances": 10,
+						"aiRepLossSensitivity": 10,
+						"otherMoney": -400,
+						"options": [
+							{
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_duo_other_giveup_more_money_t",
+								"text": "ruins_duo_other_giveup_more_money",
+								"noticeTitle": "ruins_more_money_ignore_t",
+								"noticeText": "ruins_more_money_ignore",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+								},
+								"mapPin": "aNest",
+								"aiBase": 30,
+								"aiGrievances": -5,
+								"options": [
+									{
+										"forB": true,
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_ignore_t",
+										"text": "ruins_more_money_ignore",
+										"aiBase": 10
+									},
+									{
+										"forB": true,
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_more_money_magic_t",
+										"text": "ruins_more_money_magic",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"mapPin": "aNest",
+										"aiBase": 5,
+										"aiRepLossSensitivity": 10,
+										"money": -1200,
+										"gainHeroFromTemplate": "ascended_scholar",
+									}
+								]
+							},
+							{
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_duo_more_money_t",
+								"text": "ruins_duo_more_money",
+								"otherMoney": -1200,
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 5,
+								"aiRepLossSensitivity": 10,
+								"options": [
+									{
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_magic_t",
+										"text": "ruins_more_money_magic",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+										},
+										"aiBase": 10,
+										"aiGrievances": -5,
+										"gainHeroFromTemplate": "ascended_scholar",
+									},
+									{
+										"forB": true,
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_magic_fight_win_t",
+										"text": "ruins_magic_fight_win",
+										"noticeTitle": "ruins_magic_fight_lose_t",
+										"noticeText": "ruins_magic_fight_lose",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"aiBase": 10,
+										"aiRepLossSensitivity": 10,
+										"money": -1200,
+										"gainHeroFromTemplate": "ascended_scholar",
+										"removeOtherNest": true
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "ruins_magic",
+		"alsoUseUpIncidents": ["ruins_magic_bwins", "ruins_magic", "ruins_science", "ruins_dud"],
+		"frequency": "HIGH",
+		"title": "ruins_start_t",
+		"text": "ruins_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+			"aMoney": 2000,
+			"bMoney": 400,
+			"aWithoutHero": "ascended_scholar",
+			"bWithoutHero": "ascended_scholar"
+		},
+		"hideOtherEmpire": true,
+		"mapPin": "aNest",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "fund_ruins_l",
+				"title": "fund_ruins_t",
+				"text": "fund_ruins",
+				"otherMoney": -400,
+				"filter": {
+					"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+					"aMoney": 400
+				},
+				"mapPin": "aNest",
+				"aiBase": 10,
+				"aiRepLossSensitivity": 10,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "ruins_solo_more_money_t",
+						"text": "ruins_solo_more_money",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"options": [
+							{
+								"forB": false,
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_more_money_ignore_t",
+								"text": "ruins_more_money_ignore",
+								"aiBase": 0
+							},
+							{
+								"forB": false,
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_more_money_magic_t",
+								"text": "ruins_more_money_magic",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 10,
+								"money": -1200,
+								"gainHeroFromTemplate": "ascended_scholar",
+								"hideOtherEmpire": true
+							}
+						]
+					},
+					{
+						"label": "fund_ruins_l",
+						"title": "also_fund_ruins_pay_t",
+						"text": "also_fund_ruins_pay",
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+							"bMoney": 400
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"aiGrievances": 10,
+						"aiRepLossSensitivity": 10,
+						"otherMoney": -400,
+						"options": [
+							{
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_duo_other_giveup_more_money_t",
+								"text": "ruins_duo_other_giveup_more_money",
+								"noticeTitle": "ruins_more_money_ignore_t",
+								"noticeText": "ruins_more_money_ignore",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+								},
+								"mapPin": "aNest",
+								"aiBase": 30,
+								"aiGrievances": -5,
+								"options": [
+									{
+										"forB": true,
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_ignore_t",
+										"text": "ruins_more_money_ignore",
+										"aiBase": 10
+									},
+									{
+										"forB": true,
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_more_money_magic_t",
+										"text": "ruins_more_money_magic",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"mapPin": "aNest",
+										"aiBase": 5,
+										"aiRepLossSensitivity": 10,
+										"money": -1200,
+										"gainHeroFromTemplate": "ascended_scholar",
+									}
+								]
+							},
+							{
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_duo_more_money_t",
+								"text": "ruins_duo_more_money",
+								"otherMoney": -1200,
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 5,
+								"aiRepLossSensitivity": 10,
+								"options": [
+									{
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_magic_t",
+										"text": "ruins_more_money_magic",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+										},
+										"aiBase": 10,
+										"aiGrievances": -5,
+										"gainHeroFromTemplate": "ascended_scholar",
+									},
+									{
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_magic_fight_win_t",
+										"text": "ruins_magic_fight_win",
+										"noticeTitle": "ruins_magic_fight_lose_t",
+										"noticeText": "ruins_magic_fight_lose",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"aiBase": 10,
+										"aiRepLossSensitivity": 10,
+										"otherMoney": -1200,
+										"gainHeroFromTemplate": "ascended_scholar",
+										"removeMyNest": true
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "ruins_science",
+		"alsoUseUpIncidents": ["ruins_magic_bwins", "ruins_magic", "ruins_science", "ruins_dud"],
+		"frequency": "HIGH",
+		"title": "ruins_start_t",
+		"text": "ruins_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+			"aMoney": 2000,
+			"bMoney": 400
+		},
+		"hideOtherEmpire": true,
+		"mapPin": "aNest",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "fund_ruins_l",
+				"title": "fund_ruins_t",
+				"text": "fund_ruins",
+				"otherMoney": -400,
+				"filter": {
+					"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+					"aMoney": 400
+				},
+				"mapPin": "aNest",
+				"aiBase": 10,
+				"aiRepLossSensitivity": 10,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "ruins_solo_more_money_t",
+						"text": "ruins_solo_more_money",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"options": [
+							{
+								"forB": false,
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_more_money_ignore_t",
+								"text": "ruins_more_money_ignore",
+								"aiBase": 0
+							},
+							{
+								"forB": false,
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_more_money_science_t",
+								"text": "ruins_more_money_science",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 10,
+								"money": -1200,
+								"research": 2000,
+								"rep": 5,
+								"hideOtherEmpire": true
+							}
+						]
+					},
+					{
+						"label": "fund_ruins_l",
+						"title": "also_fund_ruins_pay_t",
+						"text": "also_fund_ruins_pay",
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+							"bMoney": 400
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"aiGrievances": 10,
+						"aiRepLossSensitivity": 10,
+						"otherMoney": -400,
+						"options": [
+							{
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_duo_other_giveup_more_money_t",
+								"text": "ruins_duo_other_giveup_more_money",
+								"noticeTitle": "ruins_more_money_ignore_t",
+								"noticeText": "ruins_more_money_ignore",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+								},
+								"mapPin": "aNest",
+								"aiBase": 30,
+								"aiGrievances": -5,
+								"options": [
+									{
+										"forB": true,
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_ignore_t",
+										"text": "ruins_more_money_ignore",
+										"aiBase": 10
+									},
+									{
+										"forB": true,
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_more_money_science_t",
+										"text": "ruins_more_money_science",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"mapPin": "aNest",
+										"aiBase": 5,
+										"aiRepLossSensitivity": 10,
+										"money": -1200,
+										"research": 2000,
+										"rep": 5
+									}
+								]
+							},
+							{
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_duo_more_money_t",
+								"text": "ruins_duo_more_money",
+								"otherMoney": -1200,
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"mapPin": "aNest",
+								"aiBase": 5,
+								"aiRepLossSensitivity": 10,
+								"options": [
+									{
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_science_t",
+										"text": "ruins_more_money_science",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+										},
+										"aiBase": 10,
+										"aiGrievances": -5,
+										"research": 2000,
+										"rep": 5
+									},
+									{
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_publish_coop_q_t",
+										"text": "ruins_publish_coop_q",
+										"mapPin": "aNest",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"aiBase": 10,
+										"aiRepLossSensitivity": 10,
+										"otherMoney": -1200,
+										"options": [
+											{
+												"label": "ruins_publish_do_coop_l",
+												"title": "ruins_publish_coop_q_t",
+												"text": "ruins_publish_coop_q",
+												"mapPin": "aNest",
+												"aiBase": 20,
+												"aiGrievances": -5,
+												"aiHonest": 0.5,
+												"options": [
+													{
+														"label": "ruins_publish_do_coop_l",
+														"title": "ruins_publish_both_coop_t",
+														"text": "ruins_publish_both_coop",
+														"noticeTitle": "ruins_publish_both_coop_t",
+														"noticeText": "ruins_publish_both_coop",
+														"tags": ["coop"],
+														"otherTags": ["coop"],
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": -5,
+														"aiHonest": 0.5,
+														"research": 3000,
+														"otherResearch": 3000,
+														"rep": 3,
+														"otherRep": 3
+													},
+													{
+														"label": "ruins_publish_defect_l",
+														"title": "ruins_publish_betrayed_t",
+														"text": "ruins_publish_betrayed",
+														"noticeTitle": "ruins_publish_betrayer_t",
+														"noticeText": "ruins_publish_betrayer_t",
+														"tags": ["betrayed"],
+														"otherTags": ["betrayal"],
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": 5,
+														"aiHonest": -0.5,
+														"research": 2000,
+														"otherResearch": 2000,
+														"otherRep": 5,
+														"grievances": 2
+													}
+												]
+											},
+											{
+												"label": "ruins_publish_defect_l",
+												"title": "ruins_publish_coop_q_t",
+												"text": "ruins_publish_coop_q",
+												"mapPin": "aNest",
+												"aiBase": 20,
+												"aiGrievances": 5,
+												"aiHonest": -0.5,
+												"options": [
+													{
+														"label": "ruins_publish_do_coop_l",
+														"title": "ruins_publish_betrayer_t",
+														"text": "ruins_publish_betrayer",
+														"noticeTitle": "ruins_publish_betrayed_t",
+														"noticeText": "ruins_publish_betrayed_t",
+														"tags": ["betrayal"],
+														"otherTags": ["betrayed"],
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": -5,
+														"aiHonest": 0.5,
+														"research": 2000,
+														"otherResearch": 2000,
+														"rep": 5,
+														"otherGrievances": 2
+													},
+													{
+														"label": "ruins_publish_defect_l",
+														"title": "ruins_publish_both_defect_t",
+														"text": "ruins_publish_both_defect",
+														"noticeTitle": "ruins_publish_both_defect_t",
+														"noticeText": "ruins_publish_both_defect",
+														"mapPin": "aNest",
+														"aiBase": 20,
+														"aiGrievances": 5,
+														"aiHonest": -0.5,
+														"research": 2000,
+														"otherResearch": 2000,
+														"rep": 2,
+														"otherRep": 2
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "ruins_dud",
+		"alsoUseUpIncidents": ["ruins_magic_bwins", "ruins_magic", "ruins_science", "ruins_dud"],
+		"frequency": "HIGH",
+		"title": "ruins_start_t",
+		"text": "ruins_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+			"aMoney": 2000,
+			"bMoney": 400
+		},
+		"hideOtherEmpire": true,
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "fund_ruins_l",
+				"title": "fund_ruins_t",
+				"text": "fund_ruins",
+				"otherMoney": -400,
+				"filter": {
+					"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+					"aMoney": 400
+				},
+				"aiBase": 10,
+				"aiRepLossSensitivity": 10,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "ruins_solo_more_money_t",
+						"text": "ruins_solo_more_money",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"]
+						},
+						"aiBase": 10,
+						"options": [
+							{
+								"forB": false,
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_more_money_ignore_t",
+								"text": "ruins_more_money_ignore",
+								"aiBase": 0
+							},
+							{
+								"forB": false,
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_more_money_dud_t",
+								"text": "ruins_more_money_dud",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"aiBase": 10,
+								"money": -1200,
+								"hideOtherEmpire": true
+							}
+						]
+					},
+					{
+						"label": "fund_ruins_l",
+						"title": "also_fund_ruins_pay_t",
+						"text": "also_fund_ruins_pay",
+						"filter": {
+							"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+							"bMoney": 400
+						},
+						"aiBase": 10,
+						"aiGrievances": 10,
+						"aiRepLossSensitivity": 10,
+						"otherMoney": -400,
+						"options": [
+							{
+								"label": "ruins_more_money_ignore_l",
+								"title": "ruins_duo_other_giveup_more_money_t",
+								"text": "ruins_duo_other_giveup_more_money",
+								"noticeTitle": "ruins_more_money_ignore_t",
+								"noticeText": "ruins_more_money_ignore",
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+								},
+								"aiBase": 30,
+								"aiGrievances": -5,
+								"options": [
+									{
+										"forB": true,
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_ignore_t",
+										"text": "ruins_more_money_ignore",
+										"aiBase": 10
+									},
+									{
+										"forB": true,
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_more_money_dud_t",
+										"text": "ruins_more_money_dud",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"aiBase": 5,
+										"aiRepLossSensitivity": 10,
+										"money": -1200
+									}
+								]
+							},
+							{
+								"label": "ruins_more_money_agree_l",
+								"title": "ruins_duo_more_money_t",
+								"text": "ruins_duo_more_money",
+								"otherMoney": -1200,
+								"filter": {
+									"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+									"aMoney": 1200
+								},
+								"aiBase": 5,
+								"aiRepLossSensitivity": 10,
+								"options": [
+									{
+										"label": "ruins_more_money_ignore_l",
+										"title": "ruins_more_money_dud_t",
+										"text": "ruins_more_money_dud",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+										},
+										"aiBase": 10,
+										"aiGrievances": -5
+									},
+									{
+										"label": "ruins_more_money_agree_l",
+										"title": "ruins_more_money_dud_t",
+										"text": "ruins_more_money_dud",
+										"noticeTitle": "ruins_more_money_dud_t",
+										"noticeText": "ruins_more_money_dud",
+										"filter": {
+											"aWithNest": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14"],
+											"bMoney": 1200
+										},
+										"aiBase": 10,
+										"aiRepLossSensitivity": 10,
+										"otherMoney": -1200
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "hijackers",
+		"frequency": "LOW",
+		"title": "hijackers_start_t",
+		"text": "hijackers_start",
+		"filter": {
+			"adjacent": true,
+			"aCity": true,
+			"aTown": true,
+			"aWithNest": ["pirates"],
+			"notRelationship": ["WAR"]
+		},
+		"options": [
+			{
+				"label": "hijackers_ignore_l",
+				"title": "hijackers_ignore_t",
+				"text": "hijackers_ignore",
+				"noticeTitle": "hijackers_ignore_t",
+				"noticeText": "hijackers_ignore_n",
+				"rep": -3,
+				"otherRep": -3,
+				"grievances": 5,
+				"aiGrievances": 8,
+				"aiJust": -0.25,
+				"aiBase": 10,
+				"aiRepLossSensitivity": -20,
+				"filter": { "notRelationship": ["WAR"] },
+			},
+			{
+				"label": "hijackers_pay_l",
+				"title": "hijackers_pay_t",
+				"text": "hijackers_pay",
+				"noticeTitle": "hijackers_pay_t",
+				"noticeText": "hijackers_pay_n",
+				"tags": ["kindnessReceived"],
+				"otherTags": ["kindness"],
+				"otherMoney": -1000,
+				"grievances": -3,
+				"filter": {
+					"aMoney": 1000,
+					"notRelationship": ["WAR"]
+				},
+				"aiBase": 10,
+				"aiJust": 0.5
+			},
+		]
+	},
+	{
+		"name": "airspace",
+		"frequency": "VERY_LOW",
+		"title": "airspace_start_t",
+		"text": "airspace_start",
+		"filter": {
+			"relationship": ["PEACE"],
+			"aTown": true,
+			"aCity": true,
+			"bTown": true,
+			"bCity": true,
+			"citiesAdjacent": true,
+		},
+		"mapPin": "bCity",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 40,
+				"aiRelativeStrength": -20,
+				"aiHonest": 0.5
+			},
+			{
+				"label": "airspace_do_l",
+				"title": "airspace_do_t",
+				"text": "airspace_do",
+				"aiBase": -40,
+				"aiAggressive": 0.5,
+				"aiRelativeStrength": 20,
+				"mapPin": "bCity",
+				"options": [
+					{
+						"label": "airspace_allow_l",
+						"title": "airspace_allow_t",
+						"text": "airspace_allow",
+						"noticeTitle": "airspace_allow_t",
+						"noticeText": "airspace_allow_n",
+						"otherRep": -3,
+						"aiBase": 60,
+						"aiRelativeStrength": -20,
+						"aiRepLossSensitivity": -20,
+						"aiAggressive": -0.5,
+						"mapPin": "bCity",
+					},
+					{
+						"label": "airspace_break_l",
+						"title": "airspace_break_t",
+						"text": "airspace_break",
+						"relationshipLevel": "WAR",
+						"warDeclarer": "other",
+						"aiAggressive": 0.25
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "prolix_inspections",
+		"frequency": "HIGH",
+		"title": "prolix_inspections_start_t",
+		"text": "prolix_inspections_start",
+		"filter": {
+			"relationship": ["NON_AGGRESSION_PACT", "DEFENSIVE_PACT"],
+			"aTown": true,
+			"aCity": true,
+			"aWithOtherFleet": true
+		},
+		"mapPin": "aCity",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 40,
+				"aiRelativeStrength": -20,
+				"aiHonest": 0.5
+			},
+			{
+				"label": "prolix_inspections_do_l",
+				"title": "prolix_inspections_do_t",
+				"text": "prolix_inspections_do",
+				"aiBase": -40,
+				"aiHonest": -0.5,
+				"aiRelativeStrength": 20,
+				"mapPin": "aCity",
+				"options": [
+					{
+						"label": "prolix_inspections_allow_l",
+						"title": "prolix_inspections_allow_t",
+						"text": "prolix_inspections_allow",
+						"noticeTitle": "prolix_inspections_allow_t",
+						"noticeText": "prolix_inspections_allow_n",
+						"mapPin": "aCity",
+						"otherRep": -3,
+						"aiBase": 40,
+						"aiRelativeStrength": -20,
+						"aiRepLossSensitivity": -20
+					},
+					{
+						"label": "prolix_inspections_break_l",
+						"title": "prolix_inspections_break_t",
+						"text": "prolix_inspections_break",
+						"relationshipLevel": "PEACE",
+						"aiBase": 10,
+						"aiAggressive": 1
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "hated_ambassador",
+		"title": "hated_ambassador_start_t",
+		"text": "hated_ambassador_start",
+		"filter": {
+			"adjacent": true,
+			"notRelationship": ["WAR", "TRUCE", "ALLIANCE"],
+			"aMinGrievances": 4
+		},
+		"options": [
+			{
+				"label": "hated_ambassador_ignore_l",
+				"title": "hated_ambassador_start_t",
+				"text": "hated_ambassador_ignore",
+				"aiBase": 10,
+				"aiJust": -0.5,
+				"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+				"options": [
+					{
+						"forB": true,
+						"label": "hated_ambassador_ignore2_l",
+						"title": "hated_ambassador_ignore2_t",
+						"text": "hated_ambassador_ignore2",
+						"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+						"rep": -2,
+						"aiBase": 50,
+						"aiJust": -0.3,
+						"aiAggressive": -1,
+						"aiRelativeStrength": -50
+					},
+					{
+						"label": "hated_ambassador_demand_apology_l",
+						"title": "hated_ambassador_demand_apology_t",
+						"text": "hated_ambassador_demand_apology",
+						"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+						"aiBase": 10,
+						"aiHonest": 1,
+						"options": [
+							{
+								"label": "hated_ambassador_no_apology_l",
+								"title": "hated_ambassador_no_apology_t",
+								"text": "hated_ambassador_no_apology",
+								"noticeTitle": "hated_ambassador_no_apology_t",
+								"noticeText": "hated_ambassador_no_apology_n",
+								"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+								"rep": -3,
+								"grievances": 5,
+								"aiRelativeStrength": 50,
+								"aiAggressive": 1,
+								"aiBase": -25
+							},
+							{
+								"label": "hated_ambassador_apology_l",
+								"title": "hated_ambassador_apology_t",
+								"text": "hated_ambassador_apology",
+								"noticeTitle": "hated_ambassador_apology_t",
+								"noticeText": "hated_ambassador_apology_n",
+								"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+								"rep": 2,
+								"otherRep": -2,
+								"aiJust": 0.5,
+								"aiHonest": 0.5,
+								"aiBase": 10
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "hated_ambassador_apology_l",
+				"title": "hated_ambassador_apology_t",
+				"text": "hated_ambassador_apology",
+				"noticeTitle": "hated_ambassador_apology_t",
+				"noticeText": "hated_ambassador_apology_n",
+				"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+				"rep": 1,
+				"otherRep": -1,
+				"aiAggressive": -0.5,
+				"aiJust": 1,
+				"aiBase": 40,
+				"aiRelativeStrength": -30,
+			},
+			{
+				"label": "hated_ambassador_encourage_l",
+				"title": "hated_ambassador_encourage_t",
+				"text": "hated_ambassador_encourage",
+				"noticeTitle": "hated_ambassador_encourage_t",
+				"noticeText": "hated_ambassador_encourage_n",
+				"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+				"aiAggressive": 0.5,
+				"aiHonest": -1,
+				"aiRelativeStrength": 20,
+				"aiBase": -30,
+				"options": [
+					{
+						"label": "hated_ambassador_ignore_death_l",
+						"title": "hated_ambassador_ignore_death_t",
+						"text": "hated_ambassador_ignore_death",
+						"noticeTitle": "hated_ambassador_ignore_death_n_t",
+						"noticeText": "hated_ambassador_ignore_death_n",
+						"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+						"otherRep": -5,
+						"otherGrievances": 5,
+						"aiJust": -0.5,
+						"aiHonest": -0.5,
+						"aiRelativeStrength": -50,
+						"aiBase": 90,
+						"aiRepLossSensitivity": -20
+					},
+					{
+						"label": "hated_ambassador_avenge_death_l",
+						"title": "hated_ambassador_avenge_death_t",
+						"text": "hated_ambassador_avenge_death",
+						"filter": { "notRelationship": ["WAR", "TRUCE", "ALLIANCE"] },
+						"relationshipLevel": "WAR",
+						"warDeclarer": "other",
+						"aiBase": 20,
+						"aiAggressive": 0.5
+					},
+				]
+			}
+		]
+	},
+	{
+		"name": "rumours",
+		"frequency": "VERY_LOW",
+		"title": "rumours_start_t",
+		"text": "rumours_start",
+		"filter": {
+			"adjacent": true,
+			"notRelationship": ["WAR"],
+		},
+		"options": [
+			{
+				"label": "rumours_ignore_l",
+				"title": "rumours_ignore_t",
+				"text": "rumours_ignore",
+				"hideOtherEmpire": true,
+				"rep": -3,
+				"aiBase": 10
+			},
+			{
+				"label": "rumours_enhance_l",
+				"title": "rumours_enhance_t",
+				"text": "rumours_enhance",
+				"noticeTitle": "rumours_enhance_t",
+				"noticeText": "rumours_enhance_n",
+				"rep": -6,
+				"grievances": 3,
+				"aiGrievances": 5,
+				"aiHonest": -1
+			},
+			{
+				"label": "rumours_quash_l",
+				"title": "rumours_quash_t",
+				"text": "rumours_quash",
+				"noticeTitle": "rumours_quash_t",
+				"noticeText": "rumours_quash_n",
+				"tags": ["receivedKindness"],
+				"otherTags": ["kindness"],
+				"grievances": -6,
+				"aiHonest": 0.5,
+				"aiGrievances": -10
+			},
+		]
+	},
+	{
+		"name": "famine",
+		"frequency": "LOW",
+		"title": "famine_start_t",
+		"text": "famine_start",
+		"filter": {
+			"adjacent": "true",
+			"aNotBonuses": ["AGE_OF_PLENTY"],
+			"notRelationship": ["WAR"],
+			"aMoney": 2000
+		},
+		"options": [
+			{
+				"forB": false,
+				"label": "famine_dontask_l",
+				"title": "famine_dontask_t",
+				"text": "famine_dontask",
+				"globalUnrest": true,
+				"unrest": 30,
+				"unrestTimeout": 67200,
+				"unrestReason": "famine_r",
+				"aiHonest": -1,
+				"aiGrievances": 5,
+				"hideOtherEmpire": true,
+			},
+			{
+				"label": "famine_ask_l",
+				"title": "famine_ask_t",
+				"text": "famine_ask",
+				"aiBase": 30,
+				"options": [
+					{
+						"label": "famine_refuse_l",
+						"title": "famine_refuse_t",
+						"text": "famine_refuse",
+						"noticeTitle": "famine_refuse_t",
+						"noticeText": "famine_refuse_n",
+						"rep": -2,
+						"otherRep": -2,
+						"grievances": 3,
+						"globalUnrest": true,
+						"unrest": 30,
+						"unrestTimeout": 67200,
+						"unrestReason": "famine_r",
+						"aiGrievances": 5,
+						"aiJust": -1,
+						"aiAggressive": 0.6,
+						"aiAboutToWin": -100,
+						"aiAlliance": -40
+					},
+					{
+						"label": "famine_accept_l",
+						"title": "famine_accept_t",
+						"text": "famine_accept",
+						"noticeTitle": "famine_accept_t",
+						"noticeText": "famine_accept_n",
+						"tags": ["receivedKindness"],
+						"otherTags": ["kindness"],
+						"rep": -2,
+						"otherRep": 6,
+						"grievances": -8,
+						"aiBase": 20,
+						"aiGrievances": -3,
+						"aiDefensivePact": 10,
+						"aiAlliance": "30",
+						"aiTruce": -30
+					},
+					{
+						"label": "famine_demand_money_l",
+						"title": "famine_demand_money_t",
+						"text": "famine_demand_money",
+						"aiBase": 20,
+						"aiJust": -1,
+						"aiHonest": 0.5,
+						"aiAggressive": -0.5,
+						"aiGrievances": 2,
+						"aiTruce": 60,
+						"aiNonAggressionPact": 30,
+						"aiDefensivePact": 10,
+						"options": [
+							{
+								"label": "famine_no_pay_l",
+								"title": "famine_no_pay_t",
+								"text": "famine_no_pay",
+								"noticeTitle": "famine_no_pay_n_t",
+								"noticeText": "famine_no_pay_n",
+								"otherGlobalUnrest": true,
+								"otherUnrest": 30,
+								"otherUnrestTimeout": 67200,
+								"otherUnrestReason": "famine_r",
+								"otherRep": -2,
+								"aiGrievances": 4
+							},
+							{
+								"label": "famine_pay_l",
+								"title": "famine_pay_t",
+								"text": "famine_pay",
+								"noticeTitle": "famine_pay_t",
+								"noticeText": "famine_pay_n",
+								"filter": {
+									"aMoney": 2000
+								},
+								"money": 2000,
+								"otherMoney": -2000,
+								"aiBase": 30,
+								"aiAlliance": -20
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "revolutionary_meeting",
+		"frequency": "VERY_LOW",
+		"title": "revolutionary_meeting_t",
+		"text": "revolutionary_meeting",
+		"filter": {
+			"bCity": true,
+			"adjacent": true,
+			"aNotBonuses": ["REVOLUTION"],
+			"bNotBonuses": ["REVOLUTION"],
+			"bWithSpyFromOther": true,
+			"bMaxRep": 59
+		},
+		"mapPin": "bCity",
+		"options": [
+			{
+				"label": "revolutionary_meeting_do_nothing_l",
+				"title": "revolutionary_meeting_do_nothing_t",
+				"text": "revolutionary_meeting_do_nothing",
+				"globalUnrest": true,
+				"unrest": 25,
+				"unrestTimeout": 67200,
+				"unrestReason": "revolutionaries_unrest_r",
+				"aiGrievances": 5,
+				"aiBase": 10,
+				"hideOtherEmpire": true,
+			},
+			{
+				"label": "revolutionary_meeting_warn_l",
+				"title": "revolutionary_meeting_warn_t",
+				"text": "revolutionary_meeting_warn",
+				"noticeTitle": "revolutionary_meeting_warn_t",
+				"noticeText": "revolutionary_meeting_warn_n",
+				"grievances": -5,
+				"aiHonest": 1,
+				"mapPin": "bCity",
+			}
+		]
+	},
+	{
+		"name": "spontaneous_cultists",
+		"alsoUseUpIncidents": ["encourage_cultists"],
+		"frequency": "LOW",
+		"title": "do_encourage_cultists_t",
+		"text": "do_encourage_cultists",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"aWithNest": ["cultists"],
+			"adjacent": true,
+		},
+		"options": [
+			{
+				"forB": false,
+				"label": "suppress_cultists_l",
+				"title": "cultist_unrest_t",
+				"text": "cultist_unrest",
+				"globalUnrest": true,
+				"unrest": 20,
+				"unrestTimeout": 67200,
+				"unrestReason": "cultist_unrest_r",
+				"hideOtherEmpire": true,
+				"aiAggressive": 0.5
+			},
+			{
+				"forB": false,
+				"label": "accuse_cultists_l",
+				"title": "accuse_cultists_t",
+				"text": "accuse_cultists",
+				"noticeTitle": "cultists_false_accused_n_t",
+				"noticeText": "cultists_false_accused_n",
+				"rep": -2,
+				"otherRep": -2,
+				"globalUnrest": true,
+				"unrest": 20,
+				"unrestTimeout": 67200,
+				"unrestReason": "cultist_unrest_r",
+				"aiHonest": -0.5,
+				"aiGrievances": 10
+			},
+			{
+				"forB": false,
+				"label": "investigate_cultists_l",
+				"title": "no_cultists_discovered_t",
+				"text": "no_cultists_discovered",
+				"globalUnrest": true,
+				"unrest": 30,
+				"unrestTimeout": 67200,
+				"unrestReason": "cultist_unrest_r",
+				"hideOtherEmpire": true,
+				"aiJust": 1
+			}
+		]
+	},
+	{
+		"name": "encourage_cultists",
+		"alsoUseUpIncidents": ["spontaneous_cultists"],
+		"frequency": "LOW",
+		"title": "encourage_cultists_start_t",
+		"text": "encourage_cultists_start",
+		"filter": {
+			"bTown": true,
+			"bCity": true,
+			"bWithNest": ["cultists"],
+			"adjacent": true,
+			"aMoney": 400
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10,
+			},
+			{
+				"label": "do_encourage_cultists_l",
+				"title": "do_encourage_cultists_t",
+				"text": "do_encourage_cultists",
+				"aiHonest": -1,
+				"aiGrievances": 4,
+				"otherMoney": -400,
+				"options": [
+					{
+						"forB": true,
+						"label": "suppress_cultists_l",
+						"title": "cultist_unrest_t",
+						"text": "cultist_unrest",
+						"noticeTitle": "cultist_unrest_t",
+						"noticeText": "cultist_unrest_n",
+						"globalUnrest": true,
+						"unrest": 20,
+						"unrestTimeout": 67200,
+						"unrestReason": "cultist_unrest_r",
+						"hideOtherEmpire": true,
+						"aiAggressive": 0.5
+					},
+					{
+						"forB": true,
+						"label": "accuse_cultists_l",
+						"title": "accuse_cultists_t",
+						"text": "accuse_cultists",
+						"noticeTitle": "accuse_cultists_t",
+						"noticeText": "accuse_cultists_n",
+						"rep": -2,
+						"otherRep": -2,
+						"globalUnrest": true,
+						"unrest": 20,
+						"unrestTimeout": 67200,
+						"unrestReason": "cultist_unrest_r",
+						"aiHonest": -0.5,
+						"aiGrievances": 10
+					},
+					{
+						"forB": true,
+						"label": "investigate_cultists_l",
+						"title": "cultists_discovered_t",
+						"text": "cultists_discovered",
+						"noticeTitle": "cultists_discovered_t",
+						"noticeText": "cultists_discovered_n",
+						"otherRep": -5,
+						"globalUnrest": true,
+						"unrest": 30,
+						"unrestTimeout": 67200,
+						"unrestReason": "cultist_unrest_r",
+						"aiJust": 1
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "coverup",
+		"frequency": "VERY_LOW",
+		"title": "coverup_start_t",
+		"text": "coverup_start",
+		"filter": {
+			"relationship": ["DEFENSIVE_PACT", "ALLIANCE"],
+		},
+		"options": [
+			{
+				"label": "coverup_coop_l",
+				"title": "coverup_start_t",
+				"text": "coverup_start",
+				"filter": {
+					"notRelationship": ["WAR"],
+				},
+				"aiHonest": 1,
+				"aiBase": 10,
+				"aiGrievances": -5,
+				"options": [
+					{
+						"label": "coverup_coop_l",
+						"title": "coverup_success_t",
+						"text": "coverup_success",
+						"noticeTitle": "coverup_success_t",
+						"noticeText": "coverup_success",
+						"tags": ["coop"],
+						"otherTags": ["coop"],
+						"aiHonest": 1,
+						"aiBase": 10,
+						"aiGrievances": -5,
+						"filter": {
+							"notRelationship": ["WAR"],
+						},
+					},
+					{
+						"label": "coverup_defect_l",
+						"title": "coverup_betrayed_t",
+						"text": "coverup_betrayed",
+						"noticeTitle": "coverup_betrayal_t",
+						"noticeText": "coverup_betrayal",
+						"tags": ["betrayed"],
+						"otherTags": ["betrayal"],
+						"filter": {
+							"notRelationship": ["WAR"],
+						},
+						"aiHonest": -1,
+						"aiBase": 10,
+						"aiGrievances": 5,
+						"rep": -5,
+						"grievances": 7
+					}
+				]
+			},
+			{
+				"label": "coverup_defect_l",
+				"title": "coverup_start_t",
+				"text": "coverup_start",
+				"filter": {
+					"notRelationship": ["WAR"],
+				},
+				"aiHonest": -1,
+				"aiBase": 10,
+				"aiGrievances": 5,
+				"options": [
+					{
+						"label": "coverup_coop_l",
+						"title": "coverup_betrayal_t",
+						"text": "coverup_betrayal",
+						"noticeTitle": "coverup_betrayed_t",
+						"noticeText": "coverup_betrayed",
+						"tags": ["betrayal"],
+						"otherTags": ["betrayed"],
+						"aiHonest": 1,
+						"aiBase": 10,
+						"aiGrievances": -5,
+						"filter": {
+							"notRelationship": ["WAR"],
+						},
+						"otherRep": -5,
+						"otherGrievances": 7
+					},
+					{
+						"label": "coverup_defect_l",
+						"title": "coverup_mutual_betrayal_t",
+						"text": "coverup_mutual_betrayal",
+						"noticeTitle": "coverup_mutual_betrayal_t",
+						"noticeText": "coverup_mutual_betrayal",
+						"filter": {
+							"notRelationship": ["WAR"],
+						},
+						"aiHonest": -1,
+						"aiBase": 10,
+						"aiGrievances": 5,
+						"rep": -2,
+						"otherRep": -2
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "carousing",
+		"frequency": "LOW",
+		"title": "carousing_start_t",
+		"text": "carousing_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"bTown": true,
+			"bCity": true,
+			"citiesAdjacent": true,
+			"relationship": ["NON_AGGRESSION_PACT", "DEFENSIVE_PACT", "ALLIANCE"],
+			"bWithFleet": true
+		},
+		"mapPin": "aCity",
+		"options": [
+			{
+				"forB": false,
+				"label": "carousing_ignore_l",
+				"title": "carousing_ignore_t",
+				"text": "carousing_ignore",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true
+				},
+				"aiBase": 10,
+				"aiAggressive": -1,
+				"aiGrievances": -4,
+				"globalUnrest": true,
+				"unrest": 15,
+				"unrestTimeout": 67200,
+				"unrestReason": "carousing_r",
+				"cityEconomicDamage": 1,
+				"mapPin": "aCity",
+			},
+			{
+				"label": "carousing_crackdown_l",
+				"title": "carousing_crackdown_t",
+				"text": "carousing_crackdown",
+				"noticeTitle": "carousing_crackdown_n_t",
+				"noticeText": "carousing_crackdown_n",
+				"aiAggressive": 1,
+				"aiGrievances": 5,
+				"filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true
+				},
+				"grievances": 4,
+				"globalUnrest": true,
+				"unrest": 15,
+				"unrestTimeout": 67200,
+				"unrestReason": "carousing_crackdown_r",
+				"mapPin": "aCity",
+			},
+			{
+				"label": "carousing_demand_l",
+				"title": "carousing_demand_t",
+				"text": "carousing_demand",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true
+				},
+				"aiBase": 40,
+				"aiHonest": 0.5,
+				"aiJust": 0.5,
+				"options": [
+					{
+						"label": "carousing_demand_ignore_l",
+						"title": "carousing_demand_ignore_t",
+						"text": "carousing_ignore",
+						"filter": {
+							"notRelationship": ["WAR"],
+							"aStillOwned": true,
+							"bStillOwned": true
+						},
+						"aiRelativeStrength": 30,
+						"aiJust": -0.5,
+						"aiAggressive": 0.5,
+						"globalUnrest": true,
+						"unrest": 15,
+						"unrestTimeout": 67200,
+						"unrestReason": "carousing_r",
+						"cityEconomicDamage": 1,
+						"mapPin": "aCity",
+					},
+					{
+						"label": "carousing_demand_accede_l",
+						"title": "carousing_demand_accede_t",
+						"text": "carousing_demand_accede",
+						"noticeTitle": "carousing_demand_accede_t",
+						"noticeText": "carousing_demand_accede_n",
+						"filter": {
+							"notRelationship": ["WAR"],
+							"aStillOwned": true,
+							"bStillOwned": true
+						},
+						"aiBase": 40,
+						"aiAboutToWin": -100,
+						"aiRelativeStrength": -30,
+						"aiJust": 0.5,
+						"aiAggressive": -1,
+						"otherRep": -2,
+						"grievances": -5,
+						"mapPin": "aCity",
+					},
+					{
+						"label": "carousing_demand_mock_l",
+						"title": "carousing_demand_mock_t",
+						"text": "carousing_demand_mock",
+						"noticeTitle": "carousing_demand_mock_t",
+						"noticeText": "carousing_demand_mock_n",
+						"filter": {
+							"notRelationship": ["WAR"],
+							"aStillOwned": true,
+							"bStillOwned": true
+						},
+						"aiAggressive": 1,
+						"aiJust": -0.5,
+						"aiGrievances": 5,
+						"aiRelativeStrength": 30,
+						"globalUnrest": true,
+						"unrest": 15,
+						"unrestTimeout": 67200,
+						"unrestReason": "carousing_r",
+						"cityEconomicDamage": 1,
+						"rep": -3,
+						"grievances": 5,
+						"mapPin": "aCity",
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "sci_auction",
+		"frequency": "HIGH",
+		"title": "sci_auction_start_t",
+		"text": "sci_auction_start",
+		"filter": {
+			"aTown": true,
+			"aCity": true,
+			"bTown": true,
+			"bCity": true,
+			"citiesAdjacent": true,
+			"notRelationship": ["WAR", "ALLIANCE"],
+			"aWithNest": ["scienceNestSquid"],
+			"aMoney": 500,
+			"aWithoutHero": "mad_scientist"
+		},
+		"mapPin": "aNest",
+		"hideOtherEmpire": true,
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10,
+				"filter": {
+					"aWithNest": ["scienceNestSquid"],
+				},
+			},
+			{
+				"label": "buy_sci_l",
+				"title": "buy_sci_t",
+				"text": "buy_sci",
+				"aiBase": 30,
+				"filter": {
+					"aWithNest": ["scienceNestSquid"],
+					"aMoney": 500,
+				},
+				"mapPin": "aNest",
+				"otherMoney": -500,
+				"options": [
+					{
+						"label": "ignore_sci_l",
+						"title": "sci_bought_t",
+						"text": "sci_bought",
+						"hideOtherEmpire": true,
+						"filter": {
+							"aWithNest": ["scienceNestSquid"],
+						},
+						"mapPin": "aNest",
+						"aiBase": 10,
+						"aiJust": 0.3,
+						"aiGrievances": -5,
+						"gainHeroFromTemplate": "mad_scientist",
+						"removeMyNest": true
+					},
+					{
+						"label": "counteroffer_1_sci_l",
+						"title": "counteroffer_1_sci_t",
+						"text": "counteroffer_1_sci",
+						"filter": {
+							"aWithNest": ["scienceNestSquid"],
+							"bMoney": 1000,
+						},
+						"mapPin": "aNest",
+						"aiBase": 30,
+						"otherMoney": -1000,
+						"options": [
+							{
+								"label": "refuse_sci_l",
+								"title": "sci_bought_t",
+								"text": "sci_bought",
+								"filter": {
+									"aWithNest": ["scienceNestSquid"],
+								},
+								"mapPin": "aNest",
+								"aiBase": 10,
+								"aiHonest": 0.5,
+								"aiGrievances": -5,
+								"gainHeroFromTemplate": "mad_scientist",
+								"removeOtherNest": true
+							},
+							{
+								"label": "counteroffer_2_sci_l",
+								"title": "counteroffer_2_sci_t",
+								"text": "counteroffer_2_sci",
+								"filter": {
+									"aWithNest": ["scienceNestSquid"],
+									"aMoney": 2000,
+								},
+								"mapPin": "aNest",
+								"aiBase": 30,
+								"otherMoney": -2000,
+								"options": [
+									{
+										"label": "refuse_sci_l",
+										"title": "sci_bought_t",
+										"text": "sci_bought",
+										"filter": {
+											"aWithNest": ["scienceNestSquid"],
+										},
+										"mapPin": "aNest",
+										"aiBase": 30,
+										"aiHonest": 0.5,
+										"aiGrievances": -5,
+										"gainHeroFromTemplate": "mad_scientist",
+										"removeMyNest": true
+									},
+									{
+										"label": "counteroffer_3_sci_l",
+										"title": "counteroffer_3_sci_t",
+										"text": "counteroffer_3_sci",
+										"filter": {
+											"aWithNest": ["scienceNestSquid"],
+											"bMoney": 4000,
+										},
+										"mapPin": "aNest",
+										"aiBase": 30,
+										"otherMoney": -4000,
+										"options": [
+											{
+												"label": "refuse_sci_l",
+												"title": "sci_bought_t",
+												"text": "sci_bought",
+												"filter": {
+													"aWithNest": ["scienceNestSquid"],
+												},
+												"mapPin": "aNest",
+												"aiBase": 60,
+												"aiHonest": 0.5,
+												"aiGrievances": -5,
+												"gainHeroFromTemplate": "mad_scientist",
+												"removeOtherNest": true
+											},
+											{
+												"forB": false,
+												"label": "counteroffer_4_sci_l",
+												"title": "enough_money_sci_t",
+												"text": "enough_money_sci",
+												"noticeTitle": "enough_money_sci_n_t",
+												"noticeText": "enough_money_sci_n",
+												"aiBase": 30,
+												"filter": {
+													"aWithNest": ["scienceNestSquid"],
+													"aMoney": 6000,
+												},
+												"mapPin": "aNest",
+												"money": -6000,
+												"gainHeroFromTemplate": "mad_scientist",
+												"removeMyNest": true
+											},
+											{
+												"label": "sci_auction_coop_l",
+												"title": "sci_auction_coop_t",
+												"text": "sci_auction_coop",
+												"filter": {
+													"aWithNest": ["scienceNestSquid"],
+												},
+												"mapPin": "aNest",
+												"aiBase": 30,
+												"aiJust": 0.5,
+												"aiGrievances": -5,
+												"options": [
+													{
+														"forB": true,
+														"label": "sci_auction_defect_l",
+														"title": "sci_auction_defect_t",
+														"text": "sci_auction_defect",
+														"noticeTitle": "sci_auction_defect_n_t",
+														"noticeText": "sci_auction_defect_n",
+														"tags": ["betrayal"],
+														"otherTags": ["betrayed"],
+														"filter": {
+															"aWithNest": ["scienceNestSquid"],
+														},
+														"mapPin": "aNest",
+														"aiBase": 30,
+														"aiHonest": -0.5,
+														"aiGrievances": 5,
+														"gainHeroFromTemplate": "mad_scientist",
+														"removeOtherNest": true
+													},
+													{
+														"label": "sci_auction_do_coop_l",
+														"title": "sci_auction_do_coop_t",
+														"text": "sci_auction_do_coop",
+														"noticeTitle": "sci_auction_do_coop_t",
+														"noticeText": "sci_auction_do_coop",
+														"tags": ["coop"],
+														"otherTags": ["coop"],
+														"filter": {
+															"aWithNest": ["scienceNestSquid"],
+														},
+														"mapPin": "aNest",
+														"aiBase": 30,
+														"aiJust": 1,
+														"aiGrievances": -5,
+														"removeMyNest": true,
+														"rep": 2,
+														"otherRep": 2,
+														"grievances": -4,
+														"otherGrievances": -4
+													}
+												]
+											}
+										]
+									},
+									{
+										"label": "sci_auction_coop_l",
+										"title": "sci_auction_coop_t",
+										"text": "sci_auction_coop",
+										"options": [
+											{
+												"forB": false,
+												"label": "sci_auction_defect_l",
+												"title": "sci_auction_defect_t",
+												"text": "sci_auction_defect",
+												"noticeTitle": "sci_auction_defect_n_t",
+												"noticeText": "sci_auction_defect_n",
+												"tags": ["betrayal"],
+												"otherTags": ["betrayed"],
+												"filter": {
+													"aWithNest": ["scienceNestSquid"],
+												},
+												"mapPin": "aNest",
+												"aiBase": 30,
+												"aiHonest": -0.5,
+												"aiGrievances": 5,
+												"gainHeroFromTemplate": "mad_scientist",
+												"removeMyNest": true
+											},
+											{
+												"label": "sci_auction_do_coop_l",
+												"title": "sci_auction_do_coop_t",
+												"text": "sci_auction_do_coop",
+												"noticeTitle": "sci_auction_do_coop_t",
+												"noticeText": "sci_auction_do_coop",
+												"tags": ["coop"],
+												"otherTags": ["coop"],
+												"filter": {
+													"aWithNest": ["scienceNestSquid"],
+												},
+												"mapPin": "aNest",
+												"aiBase": 30,
+												"aiJust": 1,
+												"aiGrievances": -5,
+												"removeOtherNest": true,
+												"rep": 2,
+												"otherRep": 2,
+												"grievances": -4,
+												"otherGrievances": -4
+											}
+										]
+									}
+								]
+							},
+							{
+								"label": "sci_auction_coop_l",
+								"title": "sci_auction_coop_t",
+								"text": "sci_auction_coop",
+								"options": [
+									{
+										"forB": true,
+										"label": "sci_auction_defect_l",
+										"title": "sci_auction_defect_t",
+										"text": "sci_auction_defect",
+										"noticeTitle": "sci_auction_defect_n_t",
+										"noticeText": "sci_auction_defect_n",
+										"tags": ["betrayal"],
+										"otherTags": ["betrayed"],
+										"filter": {
+											"aWithNest": ["scienceNestSquid"],
+										},
+										"mapPin": "aNest",
+										"aiBase": 30,
+										"aiHonest": -0.5,
+										"aiGrievances": 5,
+										"gainHeroFromTemplate": "mad_scientist",
+										"removeOtherNest": true
+									},
+									{
+										"label": "sci_auction_do_coop_l",
+										"title": "sci_auction_do_coop_t",
+										"text": "sci_auction_do_coop",
+										"noticeTitle": "sci_auction_do_coop_t",
+										"noticeText": "sci_auction_do_coop",
+										"tags": ["coop"],
+										"otherTags": ["coop"],
+										"filter": {
+											"aWithNest": ["scienceNestSquid"],
+										},
+										"mapPin": "aNest",
+										"aiBase": 30,
+										"aiJust": 1,
+										"aiGrievances": -5,
+										"removeMyNest": true,
+										"rep": 2,
+										"otherRep": 2,
+										"grievances": -4,
+										"otherGrievances": -4
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "reparations",
+		"frequency": "LOW",
+		"title": "reparations_start_t",
+		"text": "reparations_start",
+		"filter": {
+			"notRelationship": ["WAR", "TRUCE"],
+			"aMinGrievances": 5,
+			"bMoney": 1000
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10,
+			},
+			{
+				"label": "demand_reparations_l",
+				"title": "demand_reparations_t",
+				"text": "demand_reparations",
+				"aiBase": 30,
+				"aiAboutToWin": -100,
+				"filter": {
+					"notRelationship": ["WAR", "TRUCE"],
+				},
+				"options": [
+					{
+						"label": "refuse_reparations_l",
+						"title": "refuse_reparations_t",
+						"text": "refuse_reparations",
+						"aiBase": -20,
+						"aiRelativeStrength": 30,
+						"aiAggressive": 1,
+						"aiHonest": 0.25,
+						"filter": {
+							"notRelationship": ["WAR", "TRUCE"],
+						},
+					},
+					{
+						"label": "pay_reparations_l",
+						"title": "pay_reparations_t",
+						"text": "pay_reparations",
+						"noticeTitle": "pay_reparations_n_t",
+						"noticeText": "pay_reparations_n",
+						"money": 1000,
+						"otherMoney": -1000,
+						"grievances": -10,
+						"aiBase": 50,
+						"aiJust": 1,
+						"aiRelativeStrength": -30,
+						"filter": {
+							"notRelationship": ["WAR", "TRUCE"],
+							"bMoney": 1000
+						},
+					},
+					{
+						"label": "mock_reparations_l",
+						"title": "mock_reparations_t",
+						"text": "mock_reparations",
+						"noticeTitle": "mock_reparations_n_t",
+						"noticeText": "mock_reparations_n",
+						"rep": -3,
+						"grievances": 5,
+						"aiHonest": -0.5,
+						"aiJust": -1,
+						"aiAggressive": 0.5,
+						"aiBase": -80,
+						"aiRelativeStrength": 50,
+						"filter": {
+							"notRelationship": ["WAR", "TRUCE"],
+						},
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "spy_boost",
+		"alsoUseUpIncidents": ["spy_entrapment"],
+		"title": "spy_boost_t",
+		"text": "spy_boost",
+		"frequency": "LOW",
+		"filter": {
+			"bCity": true,
+			"bWithSpyFromOther": true,
+			"aMoney": 500,
+			"bWithMinInfiltrationFromOther": 20,
+			"bWithMaxInfiltrationFromOther": 40
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10
+			},
+			{
+				"forB": false,
+				"label": "do_spy_boost_l",
+				"title": "do_spy_boost_t",
+				"text": "do_spy_boost",
+				"filter": {
+					"bWithSpyFromOther": true,
+					"aMoney": 500
+				},
+				"money": -500,
+				"changeInfiltrationLevel": 30,
+				"aiBase": 60,
+				"aiHonest": -1,
+				"aiGrievances": 10
+			}
+		]
+	},
+	{
+		"name": "spy_entrapment",
+		"alsoUseUpIncidents": ["spy_boost"],
+		"title": "spy_entrapment_t",
+		"text": "spy_entrapment",
+		"frequency": "LOW",
+		"filter": {
+			"aCity": true,
+			"aWithSpyFromOther": true,
+			"aMoney": 300,
+			"bMoney": 500,
+			"aWithMinInfiltrationFromOther": 20,
+			"aWithMaxInfiltrationFromOther": 40
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10
+			},
+			{
+				"label": "entrap_spy_label",
+				"aiBase": 40,
+				"aiGrievances": 10,
+				"aiHonest": -1,
+				"title": "spy_boost_t",
+				"text": "spy_boost",
+				"otherMoney": -300,
+				"options": [
+					{
+						"label": "ignore_label",
+						"title": "entrap_spy_ignored_t",
+						"text": "entrap_spy_ignored",
+						"aiBase": 10
+					},
+					{
+						"forB": true,
+						"label": "do_spy_boost_l",
+						"title": "entrapped_spy_t",
+						"text": "entrapped_spy",
+						"noticeTitle": "entrapped_spy_n_t",
+						"noticeText": "entrapped_spy_n",
+						"money": -500,
+						"rep": -3,
+						"removeSpy": true,
+						"aiBase": 60,
+						"aiHonest": -1,
+						"aiGrievances": 10
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "spontaneous_riots",
+		"alsoUseUpIncidents": ["incite_riots"],
+		"frequency": "LOW",
+		"title": "has_riots_t",
+		"text": "has_riots",
+		"filter": {
+			"adjacent": true,
+			"bMaxRep": 39
+		},
+		"options": [
+			{
+				"forB": false,
+				"hideOtherEmpire": true,
+				"label": "disperse_riots_l",
+				"title": "disperse_riots_n_t",
+				"text": "disperse_riots_n",
+				"globalUnrest": true,
+				"unrest": 20,
+				"unrestTimeout": 67200,
+				"unrestReason": "riots_r",
+				"aiBase": 20
+			},
+			{
+				"label": "accuse_riots_l",
+				"title": "false_accuse_riots_t",
+				"text": "false_accuse_riots",
+				"noticeTitle": "accuse_riots_n_t",
+				"noticeText": "accuse_riots_n",
+				"otherRep": -2,
+				"rep": -3,
+				"otherGlobalUnrest": true,
+				"otherUnrest": 20,
+				"otherUnrestTimeout": 67200,
+				"otherUnrestReason": "riots_r",
+				"aiHonest": -0.5,
+				"aiGrievances": 5,
+				"aiAboutToWin": -100
+			},
+			{
+				"forB": false,
+				"hideOtherEmpire": true,
+				"label": "investigate_riots_l",
+				"title": "investigate_spontaneous_riots_t",
+				"text": "investigate_spontaneous_riots",
+				"globalUnrest": true,
+				"unrest": 30,
+				"unrestTimeout": 67200,
+				"unrestReason": "riots_r",
+				"aiJust": 1
+			},
+			{
+				"forB": false,
+				"hideOtherEmpire": true,
+				"label": "suppress_riots_l",
+				"title": "suppress_riots_n_t",
+				"text": "suppress_riots_n",
+				"rep": -4,
+				"aiBase": 30,
+				"aiAggressive": 1,
+				"aiAboutToWin": -100,
+				"aiRepLossSensitivity": -20
+			},
+		]
+	},
+	{
+		"name": "incite_riots",
+		"alsoUseUpIncidents": ["spontaneous_riots"],
+		"frequency": "LOW",
+		"title": "incite_riots_start_t",
+		"text": "incite_riots_start",
+		"filter": {
+			"adjacent": true,
+			"bMaxRep": 39,
+			"aMoney": 300
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 20
+			},
+			{
+				"label": "do_incite_riots_l",
+				"title": "has_riots_t",
+				"text": "has_riots",
+				"aiBase": 20,
+				"aiHonest": -1,
+				"aiGrievances": 10,
+				"filter": {
+					"aMoney": 300
+				},
+				"otherMoney": -300,
+				"options": [
+					{
+						"label": "disperse_riots_l",
+						"title": "disperse_riots_t",
+						"text": "disperse_riots",
+						"noticeTitle": "disperse_riots_n_t",
+						"noticeText": "disperse_riots_n",
+						"otherGlobalUnrest": true,
+						"otherUnrest": 20,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "riots_r",
+						"aiBase": 20
+					},
+					{
+						"label": "accuse_riots_l",
+						"title": "accuse_riots_t",
+						"text": "accuse_riots",
+						"noticeTitle": "accuse_riots_n_t",
+						"noticeText": "accuse_riots_n",
+						"otherRep": -2,
+						"rep": -3,
+						"otherGlobalUnrest": true,
+						"otherUnrest": 20,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "riots_r",
+						"aiHonest": -0.5,
+						"aiGrievances": 5,
+						"aiAboutToWin": -100
+					},
+					{
+						"label": "investigate_riots_l",
+						"title": "investigate_riots_t",
+						"text": "investigate_riots",
+						"noticeTitle": "investigate_riots_n_t",
+						"noticeText": "investigate_riots_n",
+						"otherGrievances": 5,
+						"rep": -5,
+						"otherGlobalUnrest": true,
+						"otherUnrest": 30,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "riots_r",
+						"aiJust": 1
+					},
+					{
+						"label": "suppress_riots_l",
+						"title": "suppress_riots_t",
+						"text": "suppress_riots",
+						"noticeTitle": "suppress_riots_n_t",
+						"noticeText": "suppress_riots_n",
+						"otherRep": -4,
+						"aiBase": 30,
+						"aiAggressive": 1,
+						"aiAboutToWin": -100,
+						"aiRepLossSensitivity": -20
+					},
+				]
+			}
+		]
+	},
+	{
+		"name": "merchant_defection",
+		"alsoUseUpIncidents": ["thief_merchant_defection"],
+		"frequency": "VERY_LOW",
+		"title": "merchant_def_start_t",
+		"text": "merchant_def_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"adjacent": true
+		},
+		"options": [
+			{
+				"label": "merchant_defection_return_l",
+				"title": "merchant_defection_return_t",
+				"text": "merchant_defection_return",
+				"grievances": -2,
+				"aiBase": -10,
+				"aiGrievances": -10,
+				"aiHonest": 1
+			},
+			{
+				"label": "merchant_defection_accept_l",
+				"title": "merchant_defection_accept_t",
+				"text": "merchant_defection_accept",
+				"noticeTitle": "merchant_defection_accept_n_t",
+				"noticeText": "merchant_defection_accept_n",
+				"grievances": 2,
+				"otherMoney": 1200,
+				"aiBase": 30
+			},
+		]
+	},
+	{
+		"name": "thief_merchant_defection",
+		"alsoUseUpIncidents": ["merchant_defection"],
+		"frequency": "LOW",
+		"title": "merchant_def_start_t",
+		"text": "merchant_def_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"adjacent": true,
+			"bMoney": 2400
+		},
+		"options": [
+			{
+				"label": "merchant_defection_return_l",
+				"title": "thief_merchant_defection_return_t",
+				"text": "thief_merchant_defection_return",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"bMoney": 2400
+				},
+				"grievances": -4,
+				"aiBase": -10,
+				"aiGrievances": -10,
+				"aiHonest": 1
+			},
+			{
+				"label": "merchant_defection_accept_l",
+				"title": "thief_merchant_defection_accept_t",
+				"text": "thief_merchant_defection_accept",
+				"noticeTitle": "merchant_defection_accept_n_t",
+				"noticeText": "thief_merchant_defection_accept_n",
+				"aiBase": 30,
+				"filter": {
+					"notRelationship": ["WAR"],
+					"bMoney": 2400
+				},
+				"money": -2400,
+				"otherMoney": 1200,
+				"options": [
+					{
+						"label": "thief_defection_let_go_l",
+						"filter": {
+							"notRelationship": ["WAR"]
+						},
+						"aiBase": 0,
+						"aiAggression": -1,
+						"aiRelativeStrength": -30,
+						"aiGrievances": -10
+					},
+					{
+						"label": "thief_defection_demand_return_l",
+						"title": "thief_defection_demand_return_t",
+						"text": "thief_defection_demand_return",
+						"aiBase": 30,
+						"aiGrievances": -5,
+						"aiJust": 0.5,
+						"filter": {
+							"notRelationship": ["WAR"]
+						},
+						"options": [
+							{
+								"label": "thief_defection_refuse_return_l",
+								"title": "thief_defection_refuse_return_t",
+								"text": "thief_defection_refuse_return",
+								"noticeTitle": "thief_defection_refuse_return_t",
+								"noticeText": "thief_defection_refuse_return_n",
+								"filter": {
+									"notRelationship": ["WAR"]
+								},
+								"grievances": 5,
+								"aiJust": -1,
+								"aiHonest": -1,
+								"aiAggressive": 1,
+								"aiGrievances": 5
+							},
+							{
+								"label": "thief_defection_do_return_l",
+								"title": "thief_defection_do_return_t",
+								"text": "thief_defection_do_return",
+								"noticeTitle": "thief_defection_do_return_t",
+								"noticeText": "thief_defection_do_return_n",
+								"filter": {
+									"notRelationship": ["WAR"]
+								},
+								"grievances": -4,
+								"money": 900,
+								"aiBase": 50,
+								"aiRelativeStrength": -30
+							}
+						]
+					},
+					{
+						"label": "thief_defection_demand_return_and_money_l",
+						"title": "thief_defection_demand_return_t",
+						"text": "thief_defection_demand_return_and_money",
+						"aiRelativeStrength": 30,
+						"aiAggressive": 0.5,
+						"aiGrievances": 0.5,
+						"filter": {
+							"notRelationship": ["WAR"]
+						},
+						"options": [
+							{
+								"label": "thief_defection_refuse_return_l",
+								"title": "thief_defection_refuse_return_t",
+								"text": "thief_defection_refuse_return",
+								"noticeTitle": "thief_defection_refuse_return_t",
+								"noticeText": "thief_defection_refuse_return_n",
+								"filter": {
+									"notRelationship": ["WAR"]
+								},
+								"grievances": 5,
+								"aiBase": -10,
+								"aiJust": -1,
+								"aiHonest": -1,
+								"aiAggressive": 1,
+								"aiGrievances": 5
+							},
+							{
+								"label": "thief_defection_do_return_thief_only_l",
+								"title": "thief_defection_do_return_thief_only_t",
+								"text": "thief_defection_do_return_thief_only",
+								"noticeTitle": "thief_defection_do_return_thief_only_t",
+								"noticeText": "thief_defection_do_return_thief_only_n",
+								"filter": {
+									"notRelationship": ["WAR"]
+								},
+								"grievances": 3,
+								"money": 900,
+								"aiBase": 50,
+								"aiRelativeStrength": -30,
+								"aiHonest": -0.5
+							},
+							{
+								"label": "thief_defection_do_return_thief_and_money_l",
+								"title": "thief_defection_do_return_thief_and_money_t",
+								"text": "thief_defection_do_return_thief_and_money",
+								"noticeTitle": "thief_defection_do_return_thief_and_money_t",
+								"noticeText": "thief_defection_do_return_thief_and_money_n",
+								"filter": {
+									"notRelationship": ["WAR"],
+									"aMoney": 1200
+								},
+								"grievances": -6,
+								"otherMoney": -1200,
+								"money": 2000,
+								"aiBase": 140,
+								"aiRelativeStrength": -100
+							}
+						]
+					}
+				]
+			},
+		]
+	},
+	{
+		"name": "border_dispute",
+		"frequency": "LOW",
+		"title": "border_dispute_t",
+		"text": "border_dispute",
+		"filter": {
+			"relationship": ["PEACE", "NON_AGGRESSION_PACT"],
+			"aTown": true,
+			"bTown": true,
+			"citiesAdjacent": true
+		},
+		"mapPin": "aCity",
+		"options": [
+			{
+				"label": "border_dispute_concede_l",
+				"title": "border_dispute_concede_t",
+				"text": "border_dispute_concede",
+				"noticeTitle": "border_dispute_concede_n_t",
+				"noticeText": "border_dispute_concede_n",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true
+				},
+				"mapPin": "bCity",
+				"aiBase": 60,
+				"aiRelativeStrength": -30,
+				"aiAggressive": -1,
+				"cityIncomeChangePercent": 50,
+				"otherCityIncomeChangePercent": -50
+			},
+			{
+				"label": "border_dispute_challenge_l",
+				"title": "border_dispute_challenge_t",
+				"text": "border_dispute_challenge",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"bStillOwned": true
+				},
+				"mapPin": "bCity",
+				"aiBase": 50,
+				"aiAggressive": 1,
+				"options": [
+					{
+						"label": "border_dispute_concede_l",
+						"title": "border_dispute_concede_t",
+						"text": "border_dispute_concede",
+						"noticeTitle": "border_dispute_concede_n_t",
+						"noticeText": "border_dispute_concede_n",
+						"filter": {
+							"notRelationship": ["WAR"],
+							"aStillOwned": true,
+							"bStillOwned": true
+						},
+						"mapPin": "aCity",
+						"aiBase": 60,
+						"aiRelativeStrength": -30,
+						"aiAggressive": -1,
+						"cityIncomeChangePercent": 50,
+						"otherCityIncomeChangePercent": -50
+					},
+					{
+						"label": "border_dispute_threaten_war_l",
+						"title": "border_dispute_threaten_war_t",
+						"text": "border_dispute_threaten_war",
+						"filter": {
+							"notRelationship": ["WAR"],
+							"aStillOwned": true,
+							"bStillOwned": true
+						},
+						"aiRelativeStrength": 30,
+						"aiAggressive": 1,
+						"mapPin": "aCity",
+						"options": [
+							{
+								"label": "border_dispute_concede_war_l",
+								"title": "border_dispute_concede_war_t",
+								"text": "border_dispute_concede",
+								"noticeTitle": "border_dispute_concede_war_n_t",
+								"noticeText": "border_dispute_concede_war_n",
+								"filter": {
+									"notRelationship": ["WAR"],
+									"aStillOwned": true,
+									"bStillOwned": true
+								},
+								"mapPin": "bCity",
+								"aiBase": 130,
+								"aiRelativeStrength": -50,
+								"aiAggressive": -0.5,
+								"aiRepLossSensitivity": -10,
+								"otherRep": -4,
+								"cityIncomeChangePercent": 50,
+								"otherCityIncomeChangePercent": -50
+							},
+							{
+								"label": "border_dispute_threaten_war_back_l",
+								"title": "border_dispute_threaten_war_back_t",
+								"text": "border_dispute_threaten_war_back",
+								"filter": {
+									"notRelationship": ["WAR"],
+									"aStillOwned": true,
+									"bStillOwned": true
+								},
+								"mapPin": "bCity",
+								"aiBase": 20,
+								"aiRelativeStrength": 30,
+								"aiAggressive": 1,
+								"options": [
+									{
+										"label": "border_dispute_concede_war_l",
+										"title": "border_dispute_concede_war_t",
+										"text": "border_dispute_concede",
+										"noticeTitle": "border_dispute_concede_war_n_t",
+										"noticeText": "border_dispute_concede_war_n",
+										"filter": {
+											"notRelationship": ["WAR"],
+											"aStillOwned": true,
+											"bStillOwned": true
+										},
+										"mapPin": "aCity",
+										"aiBase": 130,
+										"aiRelativeStrength": -50,
+										"aiAggressive": -0.5,
+										"aiRepLossSensitivity": -10,
+										"otherRep": -4,
+										"cityIncomeChangePercent": 50,
+										"otherCityIncomeChangePercent": -50
+									},
+									{
+										"label": "border_dispute_declare_war_l",
+										"title": "border_dispute_declare_war_t",
+										"text": "border_dispute_declare_war",
+										"noticeTitle": "border_dispute_declare_war_n_t",
+										"noticeText": "border_dispute_declare_war_n",
+										"filter": {
+											"notRelationship": ["WAR"],
+											"aStillOwned": true,
+											"bStillOwned": true
+										},
+										"mapPin": "aCity",
+										"aiBase": 10,
+										"aiRelativeStrength": 30,
+										"aiAggressive": 1,
+										"aiHonest": 0.5,
+										"relationshipLevel": "WAR",
+										"warDeclarer": "other"
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "diplomatic_incident",
+		"frequency": "LOW",
+		"title": "diplomatic_incident_t",
+		"text": "diplomatic_incident",
+		"filter": {
+			"notRelationship": ["WAR", "TRUCE"],
+			"adjacent": true
+		},
+		"options": [
+			{
+				"forB": false,
+				"label": "diplomatic_incident_ignore_l",
+				"title": "diplomatic_incident_ignore_t",
+				"text": "diplomatic_incident_ignore",
+				"rep": -3,
+				"aiBase": 10,
+				"aiJust": -0.5,
+				"aiAggressive": -0.5,
+				"aiRepLossSensitivity": -10
+			},
+			{
+				"label": "diplomatic_incident_demand_apology_l",
+				"title": "diplomatic_incident_demand_apology_t",
+				"text": "diplomatic_incident_demand_apology",
+				"aiBase": 30,
+				"aiRepLossSensitivity": 10,
+				"aiAboutToWin": -50,
+				"options": [
+					{
+						"label": "diplomatic_incident_no_apology_l",
+						"title": "diplomatic_incident_no_apology_t",
+						"text": "diplomatic_incident_no_apology",
+						"rep": -1,
+						"grievances": 5,
+						"aiBase": 30,
+						"aiAggressive": 1,
+						"aiGrievances": 10,
+						"aiJust": -0.5
+					},
+					{
+						"label": "diplomatic_incident_do_apology_l",
+						"title": "diplomatic_incident_do_apology_t",
+						"text": "diplomatic_incident_do_apology",
+						"rep": 2,
+						"otherRep": -2,
+						"aiBase": 90,
+						"aiHonest": 0.5,
+						"aiRelativeStrength": -30,
+						"aiAboutToWin": -100,
+						"aiRepLossSensitivity": -10,
+					}
+				]
+			},
+			{
+				"label": "diplomatic_incident_complain_l",
+				"title": "diplomatic_incident_complain_t",
+				"text": "diplomatic_incident_complain",
+				"noticeTitle": "diplomatic_incident_complain_n_t",
+				"noticeText": "diplomatic_incident_complain_n",
+				"aiRelativeStrength": 30,
+				"otherGrievances": 4,
+			}
+		]
+	},
+	{
+		"name": "unequal_pact",
+		"frequency": "HIGH",
+		"title": "unequal_pact_t",
+		"text": "unequal_pact",
+		"filter": {
+			"relationship": ["DEFENSIVE_PACT"],
+			"abMinRelativeStrength": 4,
+			"minRelationshipLevelAge": 67200
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10,
+				"aiJust": 1,
+				"aiAggressive": -1,
+				"filter": {
+					"relationship": ["DEFENSIVE_PACT"],
+				},
+			},
+			{
+				"label": "unequal_pact_break_l",
+				"title": "unequal_pact_break_t",
+				"text": "unequal_pact_break",
+				"noticeTitle": "unequal_pact_break_n_t",
+				"noticeText": "unequal_pact_break_n",
+				"aiBase": 20,
+				"aiHonest": 0.5,
+				"grievances": 4,
+				"relationshipLevel": "NON_AGGRESSION_PACT",
+				"filter": {
+					"relationship": ["DEFENSIVE_PACT"],
+				},
+			},
+			{
+				"label": "unequal_pact_demand_homage_l",
+				"title": "unequal_pact_demand_homage_t",
+				"text": "unequal_pact_demand_homage",
+				"aiAggressive": 0.5,
+				"aiHonest": 0.5,
+				"aiBase": 40,
+				"aiAboutToWin": 200,
+				"filter": {
+					"relationship": ["DEFENSIVE_PACT"],
+				},
+				"options": [
+					{
+						"label": "unequal_pact_refuse_homage_l",
+						"title": "unequal_pact_refuse_homage_t",
+						"text": "unequal_pact_refuse_homage",
+						"aiBase": 5,
+						"aiRepLossSensitivity": 15,
+						"filter": {
+							"relationship": ["DEFENSIVE_PACT"],
+						},
+						"options": [
+							{
+								"label": "unequal_pact_let_it_go_l",
+								"title": "unequal_pact_let_it_go_t",
+								"text": "unequal_pact_let_it_go",
+								"aiBase": 20,
+								"aiAggressive": -1,
+								"aiJust": 0.5,
+								"aiHonest": -0.5,
+								"filter": {
+									"relationship": ["DEFENSIVE_PACT"],
+								},
+							},
+							{
+								"label": "unequal_pact_break_l",
+								"title": "unequal_pact_break_t",
+								"text": "unequal_pact_break",
+								"noticeTitle": "unequal_pact_break_n_t",
+								"noticeText": "unequal_pact_break_n",
+								"filter": {
+									"relationship": ["DEFENSIVE_PACT"],
+								},
+								"aiBase": 40,
+								"aiGrievances": 5,
+								"grievances": 4,
+								"relationshipLevel": "NON_AGGRESSION_PACT"
+							},
+						]
+					},
+					{
+						"label": "unequal_pact_give_homage_l",
+						"title": "unequal_pact_give_homage_t",
+						"text": "unequal_pact_give_homage",
+						"noticeTitle": "unequal_pact_give_homage_n_t",
+						"noticeText": "unequal_pact_give_homage_n",
+						"aiBase": 50,
+						"aiAggressive": -0.5,
+						"aiJust": -0.5,
+						"filter": {
+							"relationship": ["DEFENSIVE_PACT"],
+						},
+						"rep": 4,
+						"otherRep": -5
+					}
+				]
+			},
+			{
+				"label": "unequal_pact_demand_tribute_l",
+				"title": "unequal_pact_demand_tribute_t",
+				"text": "unequal_pact_demand_tribute",
+				"aiBase": 50,
+				"aiJust": -1,
+				"filter": {
+					"relationship": ["DEFENSIVE_PACT"],
+					"noTribute": true
+				},
+				"options": [
+					{
+						"label": "unequal_pact_refuse_tribute_l",
+						"title": "unequal_pact_refuse_tribute_t",
+						"text": "unequal_pact_refuse_tribute",
+						"filter": {
+							"relationship": ["DEFENSIVE_PACT"],
+						},
+						"aiRelativeStrength": 30,
+						"aiJust": 0.5,
+						"aiAggressive": -0.5,
+						"options": [
+							{
+								"label": "unequal_pact_let_it_go_l",
+								"title": "unequal_pact_let_it_go_t",
+								"text": "unequal_pact_let_it_go",
+								"aiBase": 20,
+								"aiAggressive": -1,
+								"aiJust": 0.5,
+								"aiHonest": -0.5,
+								"filter": {
+									"relationship": ["DEFENSIVE_PACT"],
+								},
+							},
+							{
+								"label": "unequal_pact_break_l",
+								"title": "unequal_pact_break_t",
+								"text": "unequal_pact_break",
+								"noticeTitle": "unequal_pact_break_n_t",
+								"noticeText": "unequal_pact_break_n",
+								"aiBase": 40,
+								"aiGrievances": 5,
+								"filter": {
+									"relationship": ["DEFENSIVE_PACT"],
+								},
+								"grievances": 4,
+								"relationshipLevel": "NON_AGGRESSION_PACT"
+							},
+						]
+					},
+					{
+						"label": "unequal_pact_give_tribute_l",
+						"title": "unequal_pact_give_tribute_t",
+						"text": "unequal_pact_give_tribute",
+						"noticeTitle": "unequal_pact_give_tribute_n_t",
+						"noticeText": "unequal_pact_give_tribute_n",
+						"aiBase": 30,
+						"aiGrievances": -5,
+						"filter": {
+							"relationship": ["DEFENSIVE_PACT"],
+							"noTribute": true
+						},
+						"tributeBToA": true
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "nationalist_novelist",
+		"frequency": "LOW",
+		"title": "nationalist_novelist_t",
+		"text": "nationalist_novelist",
+		"filter": {
+			"notRelationship": ["ALLIANCE"],
+			"adjacent": true
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 20,
+				"aiAggressive": -1
+			},
+			{
+				"label": "print_novels_l",
+				"title": "print_novels_t",
+				"text": "print_novels",
+				"noticeTitle": "print_novels_n_t",
+				"noticeText": "print_novels_n",
+				"aiBase": 20,
+				"aiGrievances": 5,
+				"aiJust": -0.5,
+				"grievances": 4,
+				"rep": -3,
+				"otherMoney": -200,
+				"otherGlobalUnrest": true,
+				"otherUnrest": -10,
+				"otherUnrestTimeout": 134400,
+				"otherUnrestReason": "print_novels_n_t",
+			}
+		]
+	},
+	{
+		"name": "war_movement",
+		"title": "war_movement_start_t",
+		"text": "war_movement_start",
+		"filter": {
+			"relationship": ["PEACE", "NON_AGGRESSION_PACT"],
+			"minRelationshipLevelAge": 134400,
+			"aMinGrievances": 8,
+			"abMinRelativeStrength": 0.85
+		},
+		"options": [
+			{
+				"forB": false,
+				"label": "suppress_war_movement_l",
+				"title": "suppress_war_movement_t",
+				"text": "suppress_war_movement",
+				"filter": {
+					"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+				},
+				"aiBase": 80,
+				"aiRelativeStrength": -50,
+				"aiAggressive": -0.5,
+				"aiJust": -0.5,
+				"aiAboutToWin": 80,
+				"globalUnrest": true,
+				"unrest": 20,
+				"unrestTimeout": 67200,
+				"unrestReason": "war_movement_suppressed_r"
+			},
+			{
+				"label": "accept_war_movement_l",
+				"title": "accept_war_movement_t",
+				"text": "accept_war_movement",
+				"noticeTitle": "accept_war_movement_n_t",
+				"noticeText": "accept_war_movement_n",
+				"filter": {
+					"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+				},
+				"aiGrievances": 5,
+				"aiAggressive": 1,
+				"grievances": 8,
+				"otherGlobalUnrest": true,
+				"otherUnrest": -20,
+				"otherUnrestTimeout": 67200,
+				"otherUnrestReason": "war_movement_accepted_r",
+				"relationshipLevel": "WAR",
+				"warDeclarer": "other"
+			},
+			{
+				"label": "war_send_delegation_l",
+				"title": "war_send_delegation_t",
+				"text": "war_send_delegation",
+				"filter": {
+					"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+				},
+				"aiBase": 50,
+				"aiAggressive": -0.5,
+				"aiHonest": 1,
+				"otherMoney": -200,
+				"options": [
+					{
+						"label": "war_dismiss_delegation_l",
+						"title": "war_dismiss_delegation_t",
+						"text": "war_dismiss_delegation",
+						"filter": {
+							"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+						},
+						"aiBase": 0,
+						"aiAggressive": 0.5,
+						"aiRelativeStrength": 50,
+						"rep": -3,
+						"grievances": 3,
+						"options": [
+							{
+								"forB": false,
+								"label": "suppress_war_movement_l",
+								"title": "suppress_war_movement_t",
+								"text": "suppress_war_movement",
+								"filter": {
+									"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+								},
+								"aiBase": 5,
+								"aiAggressive": -1,
+								"globalUnrest": true,
+								"unrest": 30,
+								"unrestTimeout": 67200,
+								"unrestReason": "war_movement_suppressed_r"
+							},
+							{
+								"label": "accept_war_movement_l",
+								"title": "accept_war_movement_t",
+								"text": "accept_war_movement",
+								"noticeTitle": "accept_war_movement_n_t",
+								"noticeText": "accept_war_movement_n",
+								"filter": {
+									"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+								},
+								"aiBase": -20,
+								"aiRelativeStrength": 50,
+								"grievances": 8,
+								"otherGlobalUnrest": true,
+								"otherUnrest": -15,
+								"otherUnrestTimeout": 134400,
+								"otherUnrestReason": "war_movement_accepted_r",
+								"relationshipLevel": "WAR",
+								"warDeclarer": "other"
+							},
+						]
+					},
+					{
+						"label": "war_accept_delegation_l",
+						"title": "war_accept_delegation_t",
+						"text": "war_accept_delegation",
+						"filter": {
+							"relationship": ["PEACE", "NON_AGGRESSION_PACT"]
+						},
+						"aiBase": 30,
+						"aiHonest": 0.5,
+						"aiJust": 1,
+						"aiAggressive": -0.5,
+						"grievances": -6
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "peace_movement",
+		"title": "peace_movement_start_t",
+		"text": "peace_movement_start",
+		"filter": {
+			"relationship": ["WAR"],
+			"minRelationshipLevelAge": 268800,
+			"abMinRelativeStrength": 0.5,
+			"abMaxRelativeStrength": 2,
+			"aMaxGrievances": 5
+		},
+		"options": [
+			{
+				"forB": false,
+				"label": "suppress_peace_movement_l",
+				"title": "suppress_peace_movement_t",
+				"text": "suppress_peace_movement",
+				"aiAggressive": 1,
+				"aiRelativeStrength": 30,
+				"globalUnrest": true,
+				"unrest": 20,
+				"unrestTimeout": 67200,
+				"unrestReason": "peace_movement_suppressed_r",
+				"filter": {
+			        "relationship": ["WAR"],
+		        }
+			},
+			{
+				"label": "promote_peace_movement_l",
+				"title": "peace_talks_t",
+				"text": "peace_talks",
+				"aiBase": 30,
+				"aiJust": 0.5,
+				"aiRelativeStrength": -30,
+				"filter": {
+			        "relationship": ["WAR"],
+		        },
+				"options": [
+					{
+						"label": "reject_peace_talks_l",
+						"title": "reject_peace_talks_t",
+						"text": "reject_peace_talks",
+						"noticeTitle": "reject_peace_talks_t",
+						"noticeText": "reject_peace_talks_n",
+						"aiAggressive": 1,
+						"aiRelativeStrength": 30,
+						"aiGrievances": -4,
+						"otherGlobalUnrest": true,
+						"otherUnrest": 10,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "peace_talks_rejected_r",
+						"filter": {
+			                "relationship": ["WAR"],
+		                }
+					},
+					{
+						"label": "accept_peace_talks_l",
+						"title": "accept_peace_talks_t",
+						"text": "accept_peace_talks",
+						"noticeTitle": "accept_peace_talks_t",
+						"noticeText": "accept_peace_talks",
+						"aiBase": 50,
+						"aiJust": 0.5,
+						"aiRelativeStrength": -30,
+						"globalUnrest": true,
+						"unrest": -5,
+						"unrestTimeout": 134400,
+						"unrestReason": "peace_movement_embraced_r",
+						"otherGlobalUnrest": true,
+						"otherUnrest": -10,
+						"otherUnrestTimeout": 134400,
+						"otherUnrestReason": "peace_movement_embraced_r",
+						"relationshipLevel": "TRUCE",
+						"filter": {
+			                "relationship": ["WAR"],
+		                }
+					},
+					{
+						"label": "abuse_peace_talks_l",
+						"title": "peace_talks_sabotaged_t",
+						"text": "peace_talks_sabotaged",
+						"noticeTitle": "peace_talks_sabotaged_by_you_t",
+						"noticeText": "peace_talks_sabotaged_by_you",
+						"tags": ["betrayed"],
+						"otherTags": ["betrayal"],
+						"aiHonest": -1,
+						"aiRelativeStrength": 30,
+						"rep": -4,
+						"grievances": 4,
+						"otherGlobalUnrest": true,
+						"otherUnrest": 20,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "peace_talks_sabotaged_r",
+						"filter": {
+			                "relationship": ["WAR"],
+		                }
+					}
+				]
+			},
+			{
+				"label": "abuse_peace_talks_l",
+				"title": "peace_talks_t",
+				"text": "peace_talks",
+				"aiHonest": -1,
+				"aiRelativeStrength": 30,
+				"filter": {
+			        "relationship": ["WAR"],
+		        },
+				"options": [
+					{
+						"label": "reject_peace_talks_l",
+						"title": "reject_peace_talks_t",
+						"text": "reject_peace_talks",
+						"aiAggressive": 1,
+						"aiRelativeStrength": 30,
+						"aiGrievances": -4,
+						"otherGlobalUnrest": true,
+						"otherUnrest": 10,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "peace_talks_rejected_r",
+						"filter": {
+			                "relationship": ["WAR"],
+		                }
+					},
+					{
+						"label": "accept_peace_talks_l",
+						"title": "peace_talks_sabotaged_by_you_t",
+						"text": "peace_talks_sabotaged_by_you",
+						"noticeTitle": "peace_talks_sabotaged_t",
+						"noticeText": "peace_talks_sabotaged",
+						"tags": ["betrayal"],
+						"otherTags": ["betrayed"],
+						"aiBase": 50,
+						"aiJust": 0.5,
+						"aiRelativeStrength": -30,
+						"globalUnrest": true,
+						"unrest": 20,
+						"unrestTimeout": 67200,
+						"unrestReason": "peace_talks_sabotaged_r",
+						"otherRep": -4,
+						"otherGrievances": 4,
+						"filter": {
+			                "relationship": ["WAR"],
+		                }
+					},
+					{
+						"label": "abuse_peace_talks_l",
+						"title": "peace_talks_collapse_t",
+						"text": "peace_talks_collapse",
+						"noticeTitle": "peace_talks_collapse_t",
+						"noticeText": "peace_talks_collapse",
+						"aiHonest": -1,
+						"aiRelativeStrength": 30,
+						"globalUnrest": true,
+						"unrest": 10,
+						"unrestTimeout": 67200,
+						"unrestReason": "peace_talks_collapsed_r",
+						"otherGlobalUnrest": true,
+						"otherUnrest": 5,
+						"otherUnrestTimeout": 67200,
+						"otherUnrestReason": "peace_talks_collapsed_r",
+						"filter": {
+			                "relationship": ["WAR"],
+		                }
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "blackmail",
+		"frequency": "LOW",
+		"title": "blackmail_start_t",
+		"text": "blackmail_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"bMoney": 1000
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10
+			},
+			{
+				"label": "blackmail_l",
+				"title": "blackmail_t",
+				"text": "blackmail",
+				"aiBase": 50,
+				"aiHonest": -1,
+				"options": [
+					{
+						"label": "blackmail_dont_pay_l",
+						"title": "blackmail_dont_pay_t",
+						"text": "blackmail_dont_pay",
+						"aiBase": 10,
+						"aiAggressive": 0.5,
+						"aiJust": 0.5,
+						"options": [
+							{
+								"label": "blackmail_let_it_go_l",
+								"title": "blackmail_let_it_go_t",
+								"text": "blackmail_let_it_go",
+								"aiBase": 20,
+								"aiGrievances": -5,
+								"aiAggressive": -0.8
+							},
+							{
+								"label": "blackmail_enforce_l",
+								"title": "blackmail_enforce_t",
+								"text": "blackmail_enforce",
+								"noticeTitle": "blackmail_enforce_t",
+								"noticeText": "blackmail_reveal_notice",
+								"rep": -5,
+								"grievances": 3,
+								"aiBase": 60,
+								"aiAlliance": -40
+							}
+						]
+					},
+					{
+						"label": "blackmail_pay_l",
+						"title": "blackmail_pay_t",
+						"text": "blackmail_pay",
+						"money": 1000,
+						"otherMoney": -1000,
+						"aiBase": 50,
+						"aiAboutToWin": 200,
+						"aiGrievances": -8
+					}
+				]
+			},
+			{
+				"label": "blackmail_enforce_l",
+				"title": "blackmail_reveal_t",
+				"text": "blackmail_reveal",
+				"noticeTitle": "blackmail_enforce_t",
+				"noticeText": "blackmail_reveal_notice",
+				"rep": -5,
+				"grievances": 3,
+				"aiBase": 20,
+				"aiGrievances": 5,
+				"aiJust": 0.5
+			}
+		]
+	},
+	{
+		"name": "cash_for_return",
+		"title": "cash_for_return_t",
+		"text": "cash_for_return",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"aTown": true,
+			"aOriginallyBelongsToOther": true,
+			"aWithoutFleet": true,
+			"aMinTerritories": 3,
+			"bMinRep": 40,
+			"aMaxRep": 59
+		},
+		"mapPin": "aCity",
+		"options": [
+			{
+				"forB": false,
+				"label": "reject_cash_for_return_l",
+				"title": "reject_cash_for_return_t",
+				"text": "reject_cash_for_return",
+				"aiBase": 20,
+				"unrest": 30,
+				"unrestTimeout": 134400,
+				"unrestReason": "cash_for_return_rejected"
+			},
+			{
+				"label": "accept_cash_for_return_l",
+				"title": "town_sold_returned_t",
+				"text": "town_sold_returned",
+				"noticeTitle": "town_sold_t",
+				"noticeText": "town_sold",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"aStillOwned": true,
+					"aMinTerritories": 2
+				},
+				"gainCity": true,
+				"otherMoney": 2000,
+				"grievances": -8,
+				"aiBase": 0,
+				"aiJust": 1,
+				"aiGrievances": -10,
+				"aiAggressive": -0.5,
+				"aiAboutToWin": 50,
+				"mapPin": "aCity",
+			}
+		]
+	},
+	{
+		"name": "underground_press",
+		"alsoUseUpIncidents": ["fake_underground_press"],
+		"title": "underground_press_start_t",
+		"text": "underground_press_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"adjacent": true,
+			"aBonuses": [ "FREE_PRESS" ],
+			"bNotBonuses": [ "FREE_PRESS", "SMALL_UNDERGROUND_PRESS", "LARGE_UNDERGROUND_PRESS" ],
+			"aMoney": 300
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10
+			},
+			{
+				"label": "do_underground_press_l",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"adjacent": true,
+					"aBonuses": [ "FREE_PRESS" ],
+					"bNotBonuses": [ "FREE_PRESS", "SMALL_UNDERGROUND_PRESS", "LARGE_UNDERGROUND_PRESS" ],
+					"aMoney": 300
+				},
+				"title": "underground_press_t",
+				"text": "underground_press",
+				"otherMoney": -300,
+				"aiBase": 10,
+				"aiHonest": -0.5,
+				"aiJust": 0.5,
+				"aiAboutToWin": -100,
+				"aiGrievances": 10,
+				"options": [
+					{
+						"label": "underground_press_crackdown_l",
+						"title": "underground_press_crackdown_t",
+						"text": "underground_press_crackdown",
+						"noticeTitle": "underground_press_crackdown_notice_t",
+						"noticeText": "underground_press_crackdown_notice",
+						"otherBonus": "SMALL_UNDERGROUND_PRESS",
+						"aiBase": 30,
+						"aiAggressive": -1
+					},
+					{
+						"label": "underground_press_crackdown_accuse_l",
+						"title": "underground_press_crackdown_accuse_t",
+						"text": "underground_press_crackdown_accuse",
+						"noticeTitle": "underground_press_crackdown_accuse_notice_t",
+						"noticeText": "underground_press_crackdown_accuse_notice",
+						"otherBonus": "SMALL_UNDERGROUND_PRESS",
+						"rep": -3,
+						"otherRep": -2,
+						"aiBase": 40,
+						"aiAlliance": -30,
+						"aiGrievances": 8,
+						"aiHonest": -0.5,
+						"aiAboutToWin": -100
+					},
+					{
+						"label": "underground_press_crackdown_discover_l",
+						"title": "underground_press_crackdown_discover_t",
+						"text": "underground_press_crackdown_discover",
+						"noticeTitle": "underground_press_crackdown_discover_notice_t",
+						"noticeText": "underground_press_crackdown_discover_notice",
+						"otherBonus": "LARGE_UNDERGROUND_PRESS",
+						"rep": -5,
+						"otherGrievances": 5,
+						"aiBase": 30,
+						"aiJust": 1
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "fake_underground_press",
+		"alsoUseUpIncidents": ["underground_press"],
+        "frequency": "VERY_LOW",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"adjacent": true,
+			"aNotBonuses": [ "FREE_PRESS", "SMALL_UNDERGROUND_PRESS", "LARGE_UNDERGROUND_PRESS" ],
+		},
+		"title": "underground_press_t",
+		"text": "underground_press",
+		"options": [
+			{
+				"forB": false,
+				"label": "underground_press_crackdown_l",
+				"title": "underground_press_crackdown_notice_t",
+				"text": "underground_press_crackdown_notice",
+				"bonus": "SMALL_UNDERGROUND_PRESS",
+				"aiBase": 30,
+				"aiAggressive": -1
+			},
+			{
+				"label": "underground_press_crackdown_accuse_l",
+				"title": "underground_press_crackdown_false_accuse_notice_t",
+				"text": "underground_press_crackdown_false_accuse_notice",
+				"noticeTitle": "underground_press_crackdown_accuse_notice_t",
+				"noticeText": "underground_press_crackdown_accuse_notice",
+				"otherBonus": "SMALL_UNDERGROUND_PRESS",
+				"rep": -3,
+				"otherRep": -2,
+				"aiBase": 40,
+				"aiAlliance": -30,
+				"aiGrievances": 8,
+				"aiHonest": -0.5,
+				"aiAboutToWin": -100
+			},
+			{
+				"forB": false,
+				"label": "underground_press_crackdown_discover_l",
+				"title": "underground_press_crackdown_discover_none_t",
+				"text": "underground_press_crackdown_discover_none",
+				"bonus": "LARGE_UNDERGROUND_PRESS",
+				"hideOtherEmpire": true,
+				"aiBase": 30,
+				"aiJust": 1
+			}
+		]
+	},
+	{
+		"name": "town_returns",
+		"title": "town_returns_start_t",
+		"text": "town_returns_start",
+		"mapPin": "bCity",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"bTown": true,
+			"bWithoutFleet": true,
+			"bOriginallyBelongsToOther": true,
+			"bMinTerritories": 4,
+			"aMinRep": 50,
+			"bMaxRep": 50,
+			"bMinUnrest": 10
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 10
+			},
+			{
+				"label": "accept_town_return_l",
+				"title": "town_returned_t",
+				"text": "town_returned",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"bStillOwned": true,
+					"bMinTerritories": 2
+				},
+				"mapPin": "bCity",
+				"aiBase": -30,
+				"aiRelativeStrength": 50,
+				"aiJust": 0.5,
+				"loseCity": true,
+				"grievances": 10,
+				"options": [
+					{
+						"label": "town_return_accept_l",
+						"title": "town_return_accept_t",
+						"text": "town_return_accept",
+						"aiBase": 20,
+						"aiJust": 1,
+						"aiAggressive": -1
+					},
+					{
+						"label": "town_return_demand_compensation_l",
+						"title": "town_return_demand_compensation_t",
+						"text": "town_return_demand_compensation",
+						"aiBase": 60,
+						"aiRelativeStrength": -30,
+						"aiAggressive": -0.5,
+						"aiHonest": 0.5,
+						"filter": {
+							"aMoney": 3000
+						},
+						"options": [
+							{
+								"label": "town_return_no_compensation_l",
+								"title": "town_return_no_compensation_t",
+								"text": "town_return_no_compensation",
+								"aiAggressive": 1,
+								"aiHonest": -0.5,
+								"aiRelativeStrength": 30,
+								"options": [
+									{
+										"label": "town_return_accept_l",
+										"title": "town_return_accepted_t",
+										"text": "town_return_accepted",
+										"aiBase": 20,
+										"aiJust": 0.5,
+										"aiAggressive": -1
+									},
+									{
+										"label": "town_return_complain_l",
+										"title": "town_return_complain_t",
+										"text": "town_return_complain",
+										"rep": -4,
+										"aiBase": 20,
+										"aiAggressive": -1
+									},
+									{
+										"label": "town_return_war_l",
+										"title": "town_return_war_t",
+										"text": "town_return_war",
+										"relationshipLevel": "WAR",
+										"warDeclarer": "other",
+										"aiBase": 0,
+										"aiRelativeStrength": 50,
+										"aiAggressive": 1,
+									}
+								]
+							},
+							{
+								"label": "town_return_give_compensation_l",
+								"title": "town_return_give_compensation_t",
+								"text": "town_return_give_compensation",
+								"aiBase": 20,
+								"aiJust": 0.5,
+								"filter": {
+									"aMoney": 3000
+								},
+								"money": 3000,
+								"otherMoney": -3000
+							}
+						]
+					},
+					{
+						"label": "town_return_complain_l",
+						"title": "town_return_complain_t",
+						"text": "town_return_complain",
+						"rep": -4,
+						"aiBase": 30,
+						"aiAggressive": -1,
+						"aiHonest": -0.5,
+						"aiJust": -0.5
+					},
+					{
+						"label": "town_return_war_l",
+						"title": "town_return_war_t",
+						"text": "town_return_war",
+						"relationshipLevel": "WAR",
+						"warDeclarer": "other",
+						"aiBase": -10,
+						"aiRelativeStrength": 50,
+						"aiAggressive": 1,
+						"aiJust": -0.5
+					}
+				]
+			},
+		]
+	},
+	{
+		"name": "surprise_attack",
+		"alsoUseUpIncidents": ["surprise_attack_fail"],
+		"frequency": "HIGH",
+		"title": "surprise_attack_start_t",
+		"text": "surprise_attack_start",
+		"mapPin": "bCity",
+		"filter": {
+			"relationship": ["NON_AGGRESSION_PACT"],
+			"bTown": true,
+			"bWithoutFleet": true,
+			"bWithOtherFleet": true,
+			"bMinTerritories": 4,
+			"aMinRep": 25
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "surprise_attack_l",
+				"title": "surprise_attacked_t",
+				"text": "surprise_attacked",
+				"filter": {
+					"relationship": ["NON_AGGRESSION_PACT"],
+					"bStillOwned": true,
+					"bWithoutFleet": true,
+					"bWithOtherFleet": true,
+					"bMinTerritories": 2
+				},
+				"mapPin": "bCity",
+				"aiBase": -30,
+				"aiAggressive": 0.5,
+				"aiRelativeStrength": 50,
+				"aiJust": -0.5,
+				"aiHonest": -0.5,
+				"aiAboutToWin": -100,
+				"loseCity": true,
+				"otherRep": -20,
+				"grievances": 20,
+				"relationshipLevel": "WAR",
+				"warDeclarer": "other",
+				"noticeTitle": "surprise_attack_success_t",
+				"noticeText": "surprise_attack_success"
+			},
+		]
+	},
+	{
+		"name": "surprise_attack_fail",
+		"alsoUseUpIncidents": ["surprise_attack"],
+		"frequency": "HIGH",
+		"title": "surprise_attack_start_t",
+		"text": "surprise_attack_start",
+		"mapPin": "bCity",
+		"filter": {
+			"relationship": ["NON_AGGRESSION_PACT"],
+			"bTown": true,
+			"bWithoutFleet": true,
+			"bWithOtherFleet": true,
+			"bMinTerritories": 4,
+			"aMinRep": 25
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiBase": 5
+			},
+			{
+				"label": "surprise_attack_l",
+				"title": "surprise_attack_failed_t",
+				"text": "surprise_attack_failed",
+				"noticeTitle": "your_surprise_attack_failed_t",
+				"noticeText": "your_surprise_attack_failed",
+				"filter": {
+					"relationship": ["NON_AGGRESSION_PACT"],
+					"bStillOwned": true,
+					"bWithoutFleet": true,
+					"bWithOtherFleet": true,
+					"bMinTerritories": 2
+				},
+				"mapPin": "bCity",
+				"aiBase": -30,
+				"aiAggressive": 0.5,
+				"aiRelativeStrength": 50,
+				"aiJust": -0.5,
+				"aiHonest": -0.5,
+				"aiAboutToWin": -100,
+				"otherRep": -10,
+				"grievances": 10,
+				"fleeOtherFleetAtCity": true,
+				"options": [
+					{
+						"label": "plot_let_it_go_l",
+						"title": "plot_let_it_go_t",
+						"text": "plot_let_it_go",
+						"aiBase": 50,
+						"aiRelativeStrength": -50,
+						"aiAggressive": -1,
+						"aiJust": -1,
+						"mapPin": "bCity",
+					},
+					{
+						"label": "plot_cancel_pact_l",
+						"title": "plot_cancel_pact_t",
+						"text": "plot_cancel_pact",
+						"relationshipLevel": "PEACE",
+						"aiJust": 1,
+						"aiBase": 30,
+						"mapPin": "bCity",
+					},
+					{
+						"label": "plot_declare_war_l",
+						"title": "plot_declare_war_t",
+						"text": "plot_declare_war",
+						"relationshipLevel": "WAR",
+						"warDeclarer": "other",
+						"aiBase": -20,
+						"aiRelativeStrength": 50,
+						"aiAggressive": 0.5,
+						"mapPin": "bCity",
+					},
+				]
+			},
+		]
+	},
+	{
+		"name": "trade_war",
+		"title": "trade_war_start_t",
+		"text": "trade_war_start",
+		"frequency": "LOW",
+		"filter": {
+			"tradeTreaty": true,
+			"aNotBonuses": ["PUSHY_MERCHANTS"],
+			"bNotBonuses": ["PUSHY_MERCHANTS"],
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+			},
+			{
+				"label": "make_merchants_apologise_l",
+				"title": "merchants_apologise_t",
+				"text": "merchants_apologise",
+				"grievances": -3,
+				"aiBase": 10,
+				"aiJust": 0.5,
+				"aiHonest": 0.5,
+				"aiAboutToWin": 100,
+				"filter": {
+					"tradeTreaty": true,
+					"aNotBonuses": ["PUSHY_MERCHANTS"],
+					"bNotBonuses": ["PUSHY_MERCHANTS"],
+				}
+			},
+			{
+				"label": "push_trade_inequality_l",
+				"title": "pushy_merchants_t",
+				"text": "pushy_merchants",
+				"aiJust": -1,
+				"aiRelativeStrength": 30,
+				"grievances": 4,
+				"filter": {
+					"tradeTreaty": true,
+					"aNotBonuses": ["PUSHY_MERCHANTS"],
+					"bNotBonuses": ["PUSHY_MERCHANTS"],
+				},
+				"options": [
+					{
+						"label": "allow_pushy_merchants_l",
+						"title": "pushy_merchants_allowed_t",
+						"text": "pushy_merchants_allowed",
+						"aiAggressive": -1,
+						"aiBase": 50,
+						"aiRelativeStrength": -20,
+						"aiAboutToWin": -100,
+						"filter": {
+							"tradeTreaty": true,
+							"aNotBonuses": ["PUSHY_MERCHANTS"],
+							"bNotBonuses": ["PUSHY_MERCHANTS"],
+						},
+						"bonus": "PUSHY_MERCHANTS",
+						"otherRep": -3
+					},
+					{
+						"label": "break_pushy_trade_treaty_l",
+						"title": "pushy_trade_treaty_broken_t",
+						"text": "pushy_trade_treaty_broken",
+						"aiJust": 1,
+						"aiBase": 30,
+						"filter": {
+							"tradeTreaty": true,
+							"aNotBonuses": ["PUSHY_MERCHANTS"],
+							"bNotBonuses": ["PUSHY_MERCHANTS"],
+						},
+						"cancelTradeTreaty": true,
+						"rep": -2
+					},
+					{
+						"label": "confiscate_trade_goods_l",
+						"title": "trade_goods_confiscated_t",
+						"text": "trade_goods_confiscated",
+						"aiBase": -30,
+						"aiAggressive": 1,
+						"aiRelativeStrength": 60,
+						"aiAboutToWin": -100,
+						"filter": {
+							"tradeTreaty": true,
+							"aNotBonuses": ["PUSHY_MERCHANTS"],
+							"bNotBonuses": ["PUSHY_MERCHANTS"],
+						},
+						"money": -1000,
+						"otherMoney": 1000,
+						"grievances": 5,
+						"options": [
+							{
+								"label": "allow_confiscations_l",
+								"filter": {
+									"tradeTreaty": true,
+								},
+								"title": "allowed_confiscations_t",
+								"text": "allowed_confiscations",
+								"aiAggressive": -1,
+								"aiBase": 50,
+								"aiRelativeStrength": -20,
+								"otherRep": -2
+							},
+							{
+								"label": "break_confiscations_treaty_l",
+								"filter": {
+									"tradeTreaty": true,
+								},
+								"title": "broken_confiscations_treaty_t",
+								"text": "broken_confiscations_treaty",
+								"aiJust": 1,
+								"aiBase": 30,
+								"cancelTradeTreaty": true
+							},
+							{
+								"label": "war_confiscations_treaty_l",
+								"filter": {
+									"tradeTreaty": true,
+								},
+								"title": "war_confiscations_treaty_t",
+								"text": "war_confiscations_treaty",
+								"aiBase": -30,
+								"aiAggressive": 1,
+								"aiRelativeStrength": 60,
+								"aiAlliance": -300,
+								"relationshipLevel": "WAR",
+								"warDeclarer": "other"
+							},
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "fake_scientist_defector",
+		"alsoUseUpIncidents": ["scientist_defector"],
+		"frequency": "LOW",
+		"title": "fake_scientist_defector_start_t",
+		"text": "fake_scientist_defector_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"noResearchTreaty": true,
+			"aTechsForB": 2,
+			"bTechsForA": 2
+		},
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiHonest": 1,
+				"aiAboutToWin": 100
+			},
+			{
+				"label": "do_send_fake_scientist_l",
+				"title": "scientist_defector_t",
+				"text": "scientist_defector",
+				"filter": {
+					"notRelationship": ["WAR"],
+					"noResearchTreaty": true,
+					"aHasTechsForB": true,
+					"bHasTechsForA": true
+				},
+				"aiBase": 30,
+				"options": [
+					{
+						"label": "do_return_scientist_defector_l",
+						"title": "fake_scientist_defector_returned_t",
+						"text": "fake_scientist_defector_returned",
+						"aiBase": 30,
+						"aiHonest": 1,
+						"aiAlliance": 30,
+						"aiRelativeStrength": -20,
+						"aiGrievances": -3,
+						"grievances": -3
+					},
+					{
+						"label": "do_accept_scientist_defector_l",
+						"title": "fake_scientist_defector_accepted_t",
+						"text": "fake_scientist_defector_accepted",
+						"aiBase": 30,
+						"techBoost": true,
+						"noticeTitle": "fake_scientist_defector_revealed_t",
+						"noticeText": "fake_scientist_defector_revealed"
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "scientist_defector",
+		"alsoUseUpIncidents": ["fake_scientist_defector"],
+		"frequency": "LOW",
+		"title": "scientist_defector_t",
+		"text": "scientist_defector",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"noResearchTreaty": true,
+			"bTechsForA": 2
+		},
+		"options": [
+			{
+				"label": "do_return_scientist_defector_l",
+				"title": "scientist_defector_returned_t",
+				"text": "scientist_defector_returned",
+				"aiBase": 30,
+				"aiHonest": 1,
+				"aiAlliance": 30,
+				"aiRelativeStrength": -20,
+				"aiGrievances": -3,
+				"grievances": -3
+			},
+			{
+				"label": "do_accept_scientist_defector_l",
+				"title": "scientist_defector_defected_t",
+				"text": "scientist_defector_defected",
+				"aiBase": 30,
+				"options": [{
+					"label": "OK",
+					"title": "scientist_defector_accepted_t",
+					"text": "scientist_defector_accepted",
+					"techBoost": true
+				}]
+			}
+		]
+	},
+	{
+		"name": "fund_pirates",
+		"alsoUseUpIncidents": ["fund_pirates_decoy"],
+		"frequency": "LOW",
+		"title": "fund_pirates_start_t",
+		"text": "fund_pirates_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"bCity": true,
+			"bTown": true,
+			"bWithNest": ["pirates"],
+			"aMoney": 500
+		},
+		"mapPin": "bNest",
+		"options": [
+			{
+				"label": "ignore_label",
+				"aiHonest": 1,
+				"aiAboutToWin": 100
+			},
+			{
+				"label": "do_fund_pirates_l",
+				"filter": {
+					"bStillOwned": true,
+					"bWithNest": ["pirates"],
+					"aMoney": 500
+				},
+				"aiBase": 30,
+				"aiGrievances": 5,
+				"aiOtherAboutToWin": 100,
+				"aiAlliance": -40,
+				"mapPin": "bNest",
+				"title": "pirates_funded_t",
+				"text": "pirates_funded",
+				"otherMoney": -500,
+				"options": [
+					{
+						"label": "fund_pirates_crackdown_l",
+						"filter": {
+							"bStillOwned": true,
+							"bWithNest": ["pirates"],
+						},
+						"aiBase": 40,
+						"title": "fund_pirates_crackdown_t",
+						"text": "fund_pirates_crackdown",
+						"mapPin": "bNest",
+						"options": [{
+							"label": "OK",
+							"title": "fund_pirates_crackdown_done_t",
+							"text": "fund_pirates_crackdown_done",
+							"hideOtherEmpire": true,
+							"upgradeMyNest": true,
+						}]
+					},
+					{
+						"label": "fund_pirates_accuse_l",
+						"filter": {
+							"bStillOwned": true,
+							"bWithNest": ["pirates"],
+						},
+						"aiBase": 30,
+						"aiAggressive": 1,
+						"aiAlliance": -30,
+						"aiOtherAboutToWin": 100,
+						"aiAboutToWin": -100,
+						"title": "fund_pirates_accuse_t",
+						"text": "fund_pirates_accuse",
+						"mapPin": "bNest",
+						"rep": -3,
+						"options": [{
+							"label": "OK",
+							"title": "fund_pirates_accuse_done_t",
+							"text": "fund_pirates_accuse_done",
+							"rep": -2,
+							"upgradeMyNest": true
+						}]
+					},
+					{
+						"label": "fund_pirates_discover_l",
+						"filter": {
+							"bStillOwned": true,
+							"bWithNest": ["pirates"],
+						},
+						"aiBase": 30,
+						"aiJust": 1.5,
+						"aiOtherAboutToWin": 100,
+						"title": "fund_pirates_discover_t",
+						"text": "fund_pirates_discover",
+						"mapPin": "bNest",
+						"rep": -5,
+						"options": [{
+							"label": "OK",
+							"title": "fund_pirates_discover_done_t",
+							"text": "fund_pirates_discover_done",
+							"grievances": 5,
+							"instantlyUpgradeMyNest": true
+						}]
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "fund_pirates_decoy",
+		"alsoUseUpIncidents": ["fund_pirates"],
+		"frequency": "LOW",
+		"title": "pirates_funded_t",
+		"text": "pirates_funded",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"aCity": true,
+			"aTown": true,
+			"aWithNest": ["pirates"]
+		},
+		"mapPin": "aNest",
+		"options": [
+			{
+				"forB": false,
+				"label": "fund_pirates_crackdown_l",
+				"filter": {
+					"aStillOwned": true,
+					"aWithNest": ["pirates"],
+				},
+				"aiBase": 40,
+				"title": "fund_pirates_crackdown_done_t",
+				"text": "fund_pirates_crackdown_done",
+				"mapPin": "aNest",
+				"hideOtherEmpire": true,
+				"upgradeMyNest": true,
+			},
+			{
+				"label": "fund_pirates_accuse_l",
+				"filter": {
+					"aStillOwned": true,
+					"aWithNest": ["pirates"],
+				},
+				"aiBase": 30,
+				"aiAggressive": 1,
+				"aiAlliance": -30,
+				"aiOtherAboutToWin": 100,
+				"aiAboutToWin": -100,
+				"title": "fund_pirates_accuse_wrong_t",
+				"text": "fund_pirates_accuse_wrong",
+				"mapPin": "aNest",
+				"rep": -3,
+				"options": [{
+					"label": "OK",
+					"title": "fund_pirates_accuse_done_t",
+					"text": "fund_pirates_accuse_done",
+					"rep": -2,
+					"upgradeMyNest": true
+				}]
+			},
+			{
+				"forB": false,
+				"label": "fund_pirates_discover_l",
+				"filter": {
+					"aStillOwned": true,
+					"aWithNest": ["pirates"],
+				},
+				"aiBase": 30,
+				"aiJust": 1.5,
+				"aiOtherAboutToWin": 100,
+				"title": "fund_pirates_discover_done_none_t",
+				"text": "fund_pirates_discover_done_none",
+				"mapPin": "aNest",
+				"hideOtherEmpire": true,
+				"instantlyUpgradeMyNest": true
+			}
+		]
+	},
+	{
+		"name": "pirate_removal_coop",
+		"title": "pirate_removal_coop_start_t",
+		"text": "pirate_removal_coop_start",
+		"filter": {
+			"notRelationship": ["WAR"],
+			"aCity": true,
+			"aTown": true,
+			"bCity": true,
+			"bTown": true,
+			"citiesAdjacent": true,
+			"aWithNest": ["pirates"]
+		},
+		"mapPin": "aNest",
+		"options": [
+			{
+				"label": "ignore_label"
+			},
+			{
+				"label": "pirate_removal_label",
+				"filter": {
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"aWithNest": ["pirates"]
+				},
+				"mapPin": "aNest",
+				"aiBase": 30,
+				"aiAlliance": 30,
+				"aiHonest": 0.7,
+				"title": "pirate_removal_coop_offer_t",
+				"text": "pirate_removal_coop_offer",
+				"options": [
+					{
+						"label": "ignore_label",
+						"filter": {
+							"aStillOwned": true,
+							"bStillOwned": true,
+							"aWithNest": ["pirates"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 0,
+						"aiHonest": 0.5,
+						"aiGrievances": 10,
+						"title": "pirate_removal_refused_t",
+						"text": "pirate_removal_refused",
+					},
+					{
+						"label": "pirate_removal_coop_label",
+						"filter": {
+							"aStillOwned": true,
+							"bStillOwned": true,
+							"aWithNest": ["pirates"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 30,
+						"aiOtherAboutToWin": -50,
+						"aiAboutToWin": 30,
+						"aiJust": 0.25,
+						"title": "pirate_removal_success_t",
+						"text": "pirate_removal_success",
+						"noticeTitle": "pirate_removal_success_t",
+						"noticeText": "pirate_removal_success",
+						"tags": ["coop"],
+						"otherTags": ["coop"],
+						"removeMyNest": true,
+						"rep": 2,
+						"otherRep": 2
+					},
+					{
+						"label": "pirate_removal_defect_label",
+						"filter": {
+							"aStillOwned": true,
+							"bStillOwned": true,
+							"aWithNest": ["pirates"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 0,
+						"aiRelativeStrength": 30,
+						"aiHonest": -0.5,
+						"aiGrievances": 5,
+						"title": "pirate_removal_betrayed_t",
+						"text": "pirate_removal_betrayed",
+						"noticeTitle": "pirate_removal_fakeout_t",
+						"noticeText": "pirate_removal_fakeout",
+						"tags": ["betrayed"],
+						"otherTags": ["betrayal"],
+						"money": -500,
+						"rep": -2,
+						"grievances": 4
+					}
+				]
+			},
+			{
+				"label": "pirate_removal_fakeout_label",
+				"filter": {
+					"aStillOwned": true,
+					"bStillOwned": true,
+					"aWithNest": ["pirates"]
+				},
+				"mapPin": "aNest",
+				"aiBase": 20,
+				"aiHonest": -0.7,
+				"aiGrievances": 10,
+				"title": "pirate_removal_coop_offer_t",
+				"text": "pirate_removal_coop_offer",
+				"options": [
+					{
+						"label": "ignore_label",
+						"filter": {
+							"aStillOwned": true,
+							"bStillOwned": true,
+							"aWithNest": ["pirates"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 0,
+						"aiHonest": 0.5,
+						"aiGrievances": 10,
+						"title": "pirate_removal_fakeout_refused_t",
+						"text": "pirate_removal_fakeout_refused",
+					},
+					{
+						"label": "pirate_removal_coop_label",
+						"filter": {
+							"aStillOwned": true,
+							"bStillOwned": true,
+							"aWithNest": ["pirates"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 30,
+						"aiOtherAboutToWin": -50,
+						"aiAboutToWin": 30,
+						"aiJust": 0.25,
+						"title": "pirate_removal_fakeout_t",
+						"text": "pirate_removal_fakeout",
+						"noticeTitle": "pirate_removal_was_fakeout_t",
+						"noticeText": "pirate_removal_was_fakeout",
+						"tags": ["betrayal"],
+						"otherTags": ["betrayed"],
+						"otherMoney": -500,
+						"otherRep": -2,
+						"otherGrievances": 4
+					},
+					{
+						"label": "pirate_removal_defect_label",
+						"filter": {
+							"aStillOwned": true,
+							"bStillOwned": true,
+							"aWithNest": ["pirates"]
+						},
+						"mapPin": "aNest",
+						"aiBase": 30,
+						"aiRelativeStrength": 30,
+						"aiHonest": -0.5,
+						"aiGrievances": 5,
+						"title": "pirate_removal_both_fakeout_t",
+						"text": "pirate_removal_both_fakeout",
+						"noticeTitle": "pirate_removal_both_fakeout_t",
+						"noticeText": "pirate_removal_both_fakeout",
+					},
+				]
+			}
+		]
+	}
+]

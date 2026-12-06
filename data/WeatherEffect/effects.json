@@ -1,0 +1,386 @@
+[
+    {
+        "name": "none",
+        "groundImpactParticle": "ground_soil",
+        "numGroundImpactParticles": 3
+    },
+    {
+        "name": "dawn",
+        "shootToRightJitterMult": 2,
+        "wind": -0.003,
+        "groundImpactParticle": "ground_soil",
+        "numGroundImpactParticles": 3,
+        "icon": { "src": "ui", "x": 16, "y": 26, "flipped": true },
+        "numStars": 2500
+    },
+    {
+        "name": "dusk",
+        "shootToLeftJitterMult": 2,
+        "wind": 0.003,
+        "groundImpactParticle": "ground_soil",
+        "numGroundImpactParticles": 3,
+        "icon": { "src": "ui", "x": 16, "y": 26 },
+        "numStars": 2500
+    },
+    {
+        "name": "night",
+        "shootJitterMult": 2,
+        "wind": -0.005,
+        "groundImpactParticle": "ground_soil",
+        "numGroundImpactParticles": 3,
+        "icon": { "src": "ui", "x": 20, "y": 26 },
+        "numStars": 5000
+    },
+    {
+        "name": "rain",
+        "wind": -0.002,
+        "precipitationSpawnZones": [
+        	{
+        		"x": -4800,
+        		"y": -3500,
+        		"w": 10800,
+        		"h": 0,
+        		"drops": 800,
+        		"clr": { "r": 192, "g": 192, "b": 192, "a": 128 },
+        		"dropW": 0.1,
+        		"dropL": 30,
+        		"minXSpeed": 0.0,
+        		"maxXSpeed": 0.0,
+        		"minYSpeed": 0.9,
+        		"maxYSpeed": 1.2
+        	}
+        ],
+        "fireExtinguishChance": 0.004,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 6,
+        "icon": { "src": "ui", "x": 18, "y": 26 },
+        "backgroundLoop": {
+        	"layers": [
+        		{
+        			"variations": ["rain0" ],
+        			"volume": 0.3
+        		},
+        	]
+        },
+    },
+    {
+        "name": "fog",
+        "wind": 0,
+        "fogClr": { "r": 200, "g": 200, "b": 200, "a": 40 },
+        "weakFogClr": { "r": 200, "g": 200, "b": 200, "a": 40 },
+        "fogLevel": 400,
+        "weakFogLevel": 412,
+        "fogJitterMult": 3,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 3,
+        "icon": { "src": "ui", "x": 21, "y": 26 }
+    },
+    {
+        "name": "dawn_fog",
+        "shootToRightJitterMult": 2,
+        "wind": -0.003,
+        "fogClr": { "r": 200, "g": 200, "b": 200, "a": 40 },
+        "weakFogClr": { "r": 200, "g": 200, "b": 200, "a": 40 },
+        "fogLevel": 400,
+        "weakFogLevel": 412,
+        "fogJitterMult": 3,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 3,
+        "icon": { "src": "ui", "x": 16, "y": 26, "flipped": true },
+        "icon2": { "src": "ui", "x": 21, "y": 26 },
+        "numStars": 1000
+    },
+    {
+        "name": "overcast",
+        "wind": 0.003,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 3,
+    },
+    {
+        "name": "storm",
+        "shootJitterMult": 1.5,
+        "wind": -0.01,
+        "lightningChance": 0.00001,
+		"occasionalSoundChance": 0.00012,
+        "fireExtinguishChance": 0.006,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 6,
+        "icon": { "src": "ui", "x": 22, "y": 26 },
+        "icon2": { "src": "ui", "x": 18, "y": 26 },
+        "precipitationSpawnZones": [
+        	{
+        		"x": -4800,
+        		"y": -3500,
+        		"w": 10600,
+        		"h": 0,
+        		"drops": 1000,
+        		"clr": { "r": 192, "g": 192, "b": 192, "a": 128 },
+        		"dropW": 0.1,
+        		"dropL": 30,
+        		"minXSpeed": -0.9,
+        		"maxXSpeed": -0.5,
+        		"minYSpeed": 1.6,
+        		"maxYSpeed": 1.8
+        	}
+        ],
+        "occasionalSound": {
+        	"layers": [
+        		{
+        			"variations": ["thunder0", "thunder1", "thunder2", "thunder3", "thunder4", "thunder5", "thunder6" ],
+        			"volume": 2.8
+        		}
+        	]
+        },
+        "backgroundLoop": {
+        	"layers": [
+        		{
+        			"variations": ["background_1_12000" ],
+        			"volume": 4
+        		},
+        		{
+        			"variations": ["rain0" ],
+        			"volume": 0.6
+        		}
+        	]
+        },
+    },
+    {
+        "name": "stormy_night",
+		"deriveFrom": "storm",
+        "shootJitterMult": 2,
+        "icon": { "src": "ui", "x": 22, "y": 26 },
+        "icon2": { "src": "ui", "x": 20, "y": 26 },
+        "precipitationSpawnZones": [
+        	{
+        		"x": -4800,
+        		"y": -3500,
+        		"w": 10600,
+        		"h": 0,
+        		"drops": 1000,
+        		"clr": { "r": 148, "g": 148, "b": 148, "a": 128 },
+        		"dropW": 0.1,
+        		"dropL": 30,
+        		"minXSpeed": -0.9,
+        		"maxXSpeed": -0.5,
+        		"minYSpeed": 1.6,
+        		"maxYSpeed": 1.8
+        	}
+        ],
+        "numStars": 2500
+    },
+    {
+        "name": "hailstorm",
+        "shootJitterMult": 1.5,
+        "wind": -0.01,
+        "fireExtinguishChance": 0.01,
+        "lightningChance": 0.000005,
+		"occasionalSoundChance": 0.00006,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 6,
+        "icon": { "src": "ui", "x": 22, "y": 26 },
+        "icon2": { "src": "ui", "x": 18, "y": 26 },
+        "precipitationSpawnZones": [
+        	{
+        		"x": -4400,
+        		"y": -3500,
+        		"w": 9800,
+        		"h": 0,
+        		"drops": 100,
+        		"clr": { "r": 154, "g": 168, "b": 172, "a": 255 },
+        		"dropW": 6,
+        		"dropL": 6,
+        		"minXSpeed": -1.2,
+        		"maxXSpeed": -0.3,
+        		"minYSpeed": 1.8,
+        		"maxYSpeed": 2.0
+        	}
+        ],
+        "occasionalSound": {
+        	"layers": [
+        		{
+        			"variations": ["thunder0", "thunder1", "thunder2", "thunder3", "thunder4", "thunder5", "thunder6" ],
+        			"volume": 2.4
+        		}
+        	]
+        },
+        "backgroundLoop": {
+        	"layers": [
+        		{
+        			"variations": ["background_1_12000" ],
+        			"volume": 2
+        		}
+        	]
+        },
+    },
+    {
+        "name": "snow",
+        "wind": 0.002,
+        "landscapeVisualVariant": "snow",
+        "precipitationSpawnZones": [
+        	{
+        		"x": -5400,
+        		"y": -3500,
+        		"w": 10000,
+        		"h": 0,
+        		"drops": 1000,
+        		"clr": { "r": 255, "g": 255, "b": 255, "a": 255 },
+        		"dropW": 4,
+        		"dropL": 4,
+        		"minXSpeed": 0.05,
+        		"maxXSpeed": 0.1,
+        		"minYSpeed": 0.2,
+        		"maxYSpeed": 0.3,
+        		"sticksAs": "stuck_snow"
+        	}
+        ],
+		"particleDripSpeed": 0.0,
+        "fireExtinguishChance": 0.001,
+        "groundImpactParticle": "ground_snow",
+        "numGroundImpactParticles": 4,
+        "icon": { "src": "ui", "x": 19, "y": 26 }
+    },
+    {
+        "name": "snowed",
+        "wind": 0,
+        "landscapeVisualVariant": "snow",
+        "groundImpactParticle": "ground_snow",
+        "numGroundImpactParticles": 4,
+    },
+    {
+        "name": "snowy_night",
+        "landscapeVisualVariant": "snow",
+        "precipitationSpawnZones": [
+        	{
+        		"x": -5400,
+        		"y": -3500,
+        		"w": 10000,
+        		"h": 0,
+        		"drops": 1000,
+        		"clr": { "r": 154, "g": 168, "b": 172, "a": 255 },
+        		"dropW": 4,
+        		"dropL": 4,
+        		"minXSpeed": 0.05,
+        		"maxXSpeed": 0.1,
+        		"minYSpeed": 0.2,
+        		"maxYSpeed": 0.3,
+        		"sticksAs": "stuck_snow"
+        	}
+        ],
+		"particleDripSpeed": 0.0,
+        "shootJitterMult": 2,
+        "wind": 0,
+        "groundImpactParticle": "ground_snow",
+        "numGroundImpactParticles": 4,
+        "icon": { "src": "ui", "x": 20, "y": 26 },
+        "icon2": { "src": "ui", "x": 19, "y": 26 },
+        "numStars": 1000
+    },
+    {
+        "name": "snowed_dawn",
+        "landscapeVisualVariant": "snow",
+        "shootToRightJitterMult": 2,
+        "wind": -0.003,
+        "groundImpactParticle": "ground_snow",
+        "numGroundImpactParticles": 4,
+        "icon": { "src": "ui", "x": 16, "y": 26, "flipped": true },
+        "numStars": 1000
+    },
+    {
+        "name": "snowed_dusk",
+        "landscapeVisualVariant": "snow",
+        "shootToLeftJitterMult": 2,
+        "wind": 0.003,
+        "groundImpactParticle": "ground_snow",
+        "numGroundImpactParticles": 4,
+        "icon": { "src": "ui", "x": 16, "y": 26 },
+        "numStars": 1000
+    },
+    {
+        "name": "snowstorm",
+        "landscapeVisualVariant": "snow",
+        "shootJitterMult": 1.5,
+        "wind": -0.005,
+        "fireExtinguishChance": 0.002,
+        "groundImpactParticle": "ground_snow",
+        "numGroundImpactParticles": 6,
+        "icon": { "src": "ui", "x": 19, "y": 26 },
+        "precipitationSpawnZones": [
+        	{
+        		"x": -3600,
+        		"y": -3500,
+        		"w": 9600,
+        		"h": 0,
+        		"drops": 1000,
+        		"clr": { "r": 255, "g": 255, "b": 255, "a": 255 },
+        		"dropW": 4,
+        		"dropL": 4,
+        		"minXSpeed": -0.4,
+        		"maxXSpeed": -0.8,
+        		"minYSpeed": 0.2,
+        		"maxYSpeed": 0.3,
+        		"sticksAs": "stuck_snow"
+        	},
+        	{
+        		"x": 4800,
+        		"y": -2400,
+        		"w": 0,
+        		"h": 2750,
+        		"drops": 400,
+        		"clr": { "r": 255, "g": 255, "b": 255, "a": 255 },
+        		"dropW": 4,
+        		"dropL": 4,
+        		"minXSpeed": -0.4,
+        		"maxXSpeed": -0.8,
+        		"minYSpeed": 0.2,
+        		"maxYSpeed": 0.3,
+        		"sticksAs": "stuck_snow"
+        	},
+        ],
+		"particleDripSpeed": 0.0,
+        "backgroundLoop": {
+        	"layers": [
+        		{
+        			"variations": ["background_1_12000" ],
+        			"volume": 2
+        		}
+        	]
+        },
+    },
+    {
+        "name": "sandstorm",
+        "shootJitterMult": 1.25,
+        "wind": 0.01,
+        "groundImpactParticle": "ground_mud",
+        "numGroundImpactParticles": 6,
+        "icon": { "src": "ui", "x": 21, "y": 26 },
+        "precipitationSpawnZones": [
+        	{
+        		"x": -4900,
+        		"y": 80,
+        		"w": 0,
+        		"h": 550,
+        		"drops": 400,
+        		"clr": { "r": 205, "g": 133, "b": 75, "a": 150 },
+        		"dropW": 128,
+        		"dropL": 128,
+        		"minXSpeed": 0.4,
+        		"maxXSpeed": 1.6,
+        		"minYSpeed": 0.0,
+        		"maxYSpeed": 0.01
+        	},
+        ],
+        "fogClr": { "r": 214, "g": 151, "b": 86, "a": 160 },
+        "weakFogClr":  { "r": 214, "g": 151, "b": 86, "a": 160 },
+        "fogLevel": 540,
+        "weakFogLevel": 580,
+        "fogJitterMult": 3,
+        "backgroundLoop": {
+        	"layers": [
+        		{
+        			"variations": ["background_1_12000" ],
+        			"volume": 3
+        		}
+        	]
+        },
+    },
+]

@@ -1,0 +1,11 @@
+RUNNING YOUR OWN AIRSHIPS MULTIPLAYER SERVER
+
+Last edited: Mar 26, 2017
+
+If the Airships multiplayer server is unavailable, you can also set up and run your own. Note that you can always create multiplayer matches by using the "LAN" option and connecting directly to another player's IP. But if that is not possible due to NAT, or if you'd like the lobby system that the multiplayer server provides, here is how to set it up:
+
+* You will need Java installed on your machine for this.
+* Find the game's JAR file. On Windows and Linux, this is in the install directory as game.jar. On Mac OS X, you have to inspect the contents of the application package and find Airships.jar.
+* From the command line, invoke the following command: java -Xmx64m -cp Airships.jar com.zarkonnen.airships.Server
+
+This will start up an Airships server. You then need to tell any copies of Airships that should connect to that server where to find it. To do that, edit launch_settings.json and set customMultiplayerServerAddress to the IP address (IPv4 or IPv6) of the server.

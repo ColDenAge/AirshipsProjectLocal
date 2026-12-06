@@ -1,0 +1,53 @@
+[
+    {
+        "name": "GENTLE",
+        "sort": 10,
+        "timeTaken": {
+            "base": 56000,
+            "multipliers": {
+                "HATED": 2,
+                "HATED_desc": "takeover_GENTLE_HATED",
+                "DISLIKED": 1.5,
+                "DISLIKED_desc": "takeover_GENTLE_DISLIKED",
+                "LIKED": 0.5,
+                "LIKED_desc": "takeover_GENTLE_LIKED",
+                "LOVED": 0.25,
+                "LOVED_desc": "takeover_GENTLE_LOVED",
+                "CHARMERS": 0.25,
+                "CHARMERS_desc": "takeover_GENTLE_CHARMERS"
+            }
+        },
+        "incomeMultiplier": 1,
+        "economicDamage": 1,
+        "reputationChange": 0,
+        "unrestPeriod": 67200,
+        "unrest": 5
+    },
+    {
+        "name": "BRUTAL",
+        "sort": 20,
+        "timeTaken": 5600,
+        "incomeMultiplier": 1,
+        "economicDamage": 2,
+        "reputationChange": -2,
+        "unrestPeriod": {
+            "base": 67200,
+            "SCYTHE": 0
+        },
+        "unrest": 15
+    },
+    {
+        "name": "PILLAGE",
+        "sort": 30,
+        "timeTaken": 11200,
+        "incomeMultiplier": {
+            "base": 4,
+            "PILLAGERS": 8,
+            "PILLAGERS_desc": "takeover_PILLAGE_PILLAGERS"
+        },
+        "economicDamage": 3,
+        "reputationChange": -4,
+        "unrestPeriod": 67200,
+        "unrest": 20
+    }
+]

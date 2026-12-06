@@ -1,0 +1,498 @@
+[
+    {
+        "name": "beingBoarded",
+        "eventInfoPrefix": "boardedBy",
+        "messageImages": ["marine-normal-148.jpg", "marine-normal-148.jpg"],
+        "observingCrewType": "marine",
+        "observerInSameShip": true,
+        "minZoom": 1
+    },
+    {
+        "name": "capturedShip",
+        "eventInfoPrefix": "enemyShipCaptured",
+        "messageImages": ["marine-pleased-148.jpg", "marine-pleased-148.jpg"],
+        "observingCrewType": "marine",
+        "observerInSameShip": true,
+        "minZoom": 0.8
+    },
+    {
+        "name": "myShipCaptured",
+        "eventInfoPrefix": "myShipCaptured",
+        "messageImages": ["marine-injured-148.jpg", "marine-injured-148.jpg"],
+        "minZoom": 0.6
+    },
+    {
+        "name": "victory",
+        "eventInfoPrefix": "victory",
+        "messageImages": ["captain-victorious-148.jpg", "captain-victorious-148.jpg", "captain-victorious-148.jpg"],
+        "maxZoom": 2
+    },
+    {
+        "name": "defeat",
+        "eventInfoPrefix": "defeat",
+        "messageImages": ["captain-defeated-148.jpg", "captain-defeated-148.jpg", "captain-defeated-148.jpg"],
+        "maxZoom": 2
+    },
+    {
+        "name": "enemyBelowFog",
+        "eventInfoPrefix": "enemyBelowFog",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"],
+        "maxZoom": 2
+    },
+    {
+        "name": "enemyLookingIntoSun",
+        "eventInfoPrefix": "enemyLookingIntoSun",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"],
+        "maxZoom": 2
+    },
+    {
+        "name": "shootIntoLight",
+        "eventInfoPrefix": "shootIntoLight",
+        "messageImages": ["sailor-normal-148.jpg", "sailor-normal-148.jpg", "sailor-normal-148.jpg"],
+        "minZoom": 1
+    },
+    {
+        "name": "imminentShipCrashNoFuel",
+        "eventInfoPrefix": "imminentShipCrashNoFuel",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"],
+        "maxZoom": 2
+    },
+    {
+        "name": "dodgableShotTorpedo",
+        "eventInfoPrefix": "dodgableShot AERIAL_TORPEDO",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg", "sailor-normal-148.jpg", "sailor-normal-148.jpg"],
+        "maxZoom": 2
+    },
+    {
+        "name": "sailorSnatched",
+        "eventInfoPrefix": "grabbedBy",
+        "victimCrewType": "sailor",
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg"],
+        "minZoom": 1
+    },
+    {
+        "name": "crewEatenBySquid",
+        "eventInfoPrefix": "eatenBy SQUID",
+        "observingCrewType": "sailor",
+        "maxDistance": 1000,
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg"],
+        "minZoom": 1
+    },
+    {
+        "name": "crewEatenByFleshcracker",
+        "eventInfoPrefix": "eatenBy FLESHCRACKER",
+        "observingCrewType": "sailor",
+        "maxDistance": 800,
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg"],
+        "minZoom": 0.5
+    },
+	{
+        "name": "crewEatenByMechSquid",
+        "eventInfoPrefix": "eatenBy MECH_SQUID",
+        "observingCrewType": "sailor",
+        "maxDistance": 800,
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg"],
+        "minZoom": 0.5
+    },
+    {
+        "name": "crewKilledByWolfSpider",
+        "eventInfoPrefix": "killedBy wolf_spider",
+        "observingCrewType": "sailor",
+        "observerInSameShip": true,
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg"],
+        "minZoom": 1.5
+    },
+    {
+        "name": "crewKilledByBlackWidow",
+        "eventInfoPrefix": "killedBy black_widow_spider",
+        "observingCrewType": "sailor",
+        "observerInSameShip": true,
+        "messageImages": ["sailor-terrified-148.jpg", "captain-normal-148.jpg"],
+        "minZoom": 1.5
+    },
+    {
+        "name": "squidReaction",
+        "eventInfoPrefix": "enemyHas SQUID",
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg"]
+    },
+    {
+        "name": "fleshcrackerReaction",
+        "eventInfoPrefix": "enemyHas FLESHCRACKER",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+	{
+        "name": "mechSquidReaction",
+        "eventInfoPrefix": "enemyHas MECH_SQUID",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "wolfSpiderReaction",
+        "eventInfoPrefix": "enemyHas WOLF_SPIDER_ABDOMEN",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "blackWidowReaction",
+        "eventInfoPrefix": "enemyHas BLACK_WIDOW_ABDOMEN",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "dragonReaction",
+        "eventInfoPrefix": "enemyHas DRAGON",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "dragonRiderReaction",
+        "eventInfoPrefix": "enemyHas DRAGON_RIDER",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg"],
+        "minZoom": 1
+    },
+    {
+        "name": "piratesReaction",
+        "eventInfoPrefix": "enemyHas PIRATE_QUARTERS",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "moonDiskReaction",
+        "eventInfoPrefix": "enemyHas MOON_DISK",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "gargoylesReaction1",
+        "eventInfoPrefix": "enemyHas STAINED_GLASS_WINDOW_6A",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "gargoylesReaction2",
+        "eventInfoPrefix": "enemyHas STAINED_GLASS_WINDOW_6B",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "gargoylesReaction3",
+        "eventInfoPrefix": "enemyHas STAINED_GLASS_WINDOW_7A",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "gargoylesReaction4",
+        "eventInfoPrefix": "enemyHas STAINED_GLASS_WINDOW_7B",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "gargoylesReaction5",
+        "eventInfoPrefix": "enemyHas STAINED_GLASS_WINDOW_8A",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "plantReaction",
+        "eventInfoPrefix": "enemyHas GIANT_PLANT",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "manyExplosionsMyShip",
+        "eventInfoPrefix": "manyExplosionsMyShip",
+        "observingCrewType": "sailor",
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "captain-defeated-148.jpg"],
+        "minZoom": 1
+    },
+    {
+        "name": "manyExplosionsEnemyShip",
+        "eventInfoPrefix": "manyExplosionsEnemyShip",
+        "observingCrewType": "marine",
+        "maxDistance": 1000,
+        "messageImages": ["marine-pleased-148.jpg", "marine-pleased-148.jpg"],
+        "minZoom": 1
+    },
+    {
+        "name": "myFlagshipDestroyed",
+        "eventInfoPrefix": "myFlagshipDestroyed",
+        "messageImages": ["captain-defeated-148.jpg", "captain-defeated-148.jpg"]
+    },
+    {
+        "name": "enemyFlagshipDestroyed",
+        "eventInfoPrefix": "enemyFlagshipDestroyed",
+        "messageImages": ["captain-normal-148.jpg", "captain-victorious-148.jpg"]
+    },
+    {
+        "name": "myShipDestroyedSpectacularly",
+        "eventInfoPrefix": "myShipDestroyedSpectacularly",
+        "observingCrewType": "sailor",
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-normal-148.jpg"],
+        "minZoom": 0.7
+    },
+    {
+        "name": "enemyShipDestroyedSpectacularly",
+        "eventInfoPrefix": "enemyShipDestroyedSpectacularly",
+        "messageImages": ["captain-victorious-148.jpg", "captain-victorious-148.jpg"],
+        "minZoom": 0.7
+    },
+    {
+        "name": "toughFighting",
+        "eventInfoPrefix": "toughFighting",
+        "observingCrewType": "marine",
+        "observerInSameShip": true,
+        "messageImages": ["marine-injured-148.jpg", "marine-normal-148.jpg"],
+        "minZoom": 1.5
+    },
+    {
+        "name": "aboutToCrash",
+        "eventInfoPrefix": "aboutToCrash",
+        "messageImages": ["sailor-screaming-148.jpg", "captain-normal-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "aboutToRam",
+        "eventInfoPrefix": "aboutToRam",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg"],
+        "minZoom": 0.5
+    },
+    {
+        "name": "aboutToCollide",
+        "eventInfoPrefix": "aboutToCollide",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg"],
+        "minZoom": 0.7
+    },
+    {
+        "name": "mySideMuchStronger",
+        "eventInfoPrefix": "mySideMuchStronger",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "mySideMuchWeaker",
+        "eventInfoPrefix": "mySideMuchWeaker",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "explosionAMMO",
+        "eventInfoPrefix": "explode AMMO",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.3
+    },
+    {
+        "name": "explosionBOMB_BAY",
+        "eventInfoPrefix": "explode BOMB_BAY",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "explosionCANNON",
+        "eventInfoPrefix": "explode CANNON",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "explosionFLIPPED_CANNON",
+        "eventInfoPrefix": "explode FLIPPED_CANNON",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "explosionROCKETS",
+        "eventInfoPrefix": "explode ROCKETS",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "explosionFLIPPED_ROCKETS",
+        "eventInfoPrefix": "explode FLIPPED_ROCKETS",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "explosionSMALL_AMMO",
+        "eventInfoPrefix": "explode SMALL_AMMO",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "explosionAERIAL_TORPEDO",
+        "eventInfoPrefix": "explode AERIAL_TORPEDO",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.5
+    },
+    {
+        "name": "explosionFLIPPED_AERIAL_TORPEDO",
+        "eventInfoPrefix": "explode FLIPPED_AERIAL_TORPEDO",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.5
+    },
+    {
+        "name": "explosionHV_CANNON",
+        "eventInfoPrefix": "explode HV_CANNON",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.5
+    },
+    {
+        "name": "explosionFLIPPED_HV_CANNON",
+        "eventInfoPrefix": "explode FLIPPED_HV_CANNON",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.5
+    },
+    {
+        "name": "explosionPRESSURISED_SUSPENDIUM_DUST_TANK",
+        "eventInfoPrefix": "explode PRESSURISED_SUSPENDIUM_DUST_TANK",
+        "observingCrewType": "sailor",
+        "maxDistance": 100,
+        "observerInSameShip": true,
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"],
+        "minZoom": 0.8
+    },
+    {
+        "name": "biplaneIntercept",
+        "eventInfoPrefix": "outsideCrewWeaponFired biplane",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "triplaneIntercepted",
+        "eventInfoPrefix": "attackedByOutsideCrew triplane",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "biplaneIntercepted",
+        "eventInfoPrefix": "attackedByOutsideCrew biplane",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "bomberIntercepted",
+        "eventInfoPrefix": "attackedByOutsideCrew bomber",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "torpedoBomberIntercepted",
+        "eventInfoPrefix": "attackedByOutsideCrew torpedo_bomber",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "triplaneAttacking",
+        "eventInfoPrefix": "outsideCrewWeaponFiredVsShip triplane",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "bomberAttacking",
+        "eventInfoPrefix": "outsideCrewWeaponFiredVsShip bomber",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "torpedoBomberAttacking",
+        "eventInfoPrefix": "outsideCrewWeaponFiredVsShip torpedo_bomber",
+        "messageImages": ["pilot-normal-148.jpg", "pilot-normal-148.jpg"]
+    },
+    {
+        "name": "triplaneCrashing",
+        "eventInfoPrefix": "outsideCrewCrashing triplane",
+        "messageImages": ["pilot-crashing-148.jpg", "pilot-crashing-148.jpg"]
+    },
+    {
+        "name": "biplaneCrashing",
+        "eventInfoPrefix": "outsideCrewCrashing biplane",
+        "messageImages": ["pilot-crashing-148.jpg", "pilot-crashing-148.jpg"]
+    },
+    {
+        "name": "bomberCrashing",
+        "eventInfoPrefix": "outsideCrewCrashing bomber",
+        "messageImages": ["pilot-crashing-148.jpg", "pilot-crashing-148.jpg"]
+    },
+    {
+        "name": "torpedoBomberCrashing",
+        "eventInfoPrefix": "outsideCrewCrashing torpedo_bomber",
+        "messageImages": ["pilot-crashing-148.jpg", "pilot-crashing-148.jpg"]
+    },
+    {
+        "name": "plinkedVsDragon",
+        "eventInfoPrefix": "plinked DRAGON_SKIN",
+        "messageImages": ["sailor-normal-148.jpg", "sailor-screaming-148.jpg", "sailor-screaming-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsWhiteDragon",
+        "eventInfoPrefix": "plinked WHITE_DRAGON_SKIN",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsGreyDragon",
+        "eventInfoPrefix": "plinked GREY_DRAGON_SKIN",
+        "messageImages": ["sailor-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsGreenDragon",
+        "eventInfoPrefix": "plinked GREEN_DRAGON_SKIN",
+        "messageImages": ["sailor-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsBlackDragon",
+        "eventInfoPrefix": "plinked BLACKDRAGON_SKIN",
+        "messageImages": ["sailor-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsHeavySteel",
+        "eventInfoPrefix": "plinked HV_STEEL",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsDragonhide",
+        "eventInfoPrefix": "plinked DRAGONHIDE",
+        "messageImages": ["sailor-normal-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsMoonDisk",
+        "eventInfoPrefix": "plinked MOON_DISK",
+        "messageImages": ["sailor-screaming-148.jpg", "sailor-screaming-148.jpg"]
+    },
+    {
+        "name": "plinkedVsBeehive",
+        "eventInfoPrefix": "plinked BEESWAX",
+        "messageImages": ["captain-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsWaspNest",
+        "eventInfoPrefix": "plinked CLOCKWORK_BRASS",
+        "messageImages": ["sailor-normal-148.jpg"]
+    },
+    {
+        "name": "shellwalkerReaction",
+        "eventInfoPrefix": "enemyHas SHELLWALKER",
+        "messageImages": ["sailor-terrified-148.jpg", "sailor-terrified-148.jpg", "captain-normal-148.jpg"]
+    },
+    {
+        "name": "plinkedVsShellwalker",
+        "eventInfoPrefix": "plinked SHELLWALKER",
+        "messageImages": ["sailor-normal-148.jpg"]
+    },
+    {
+        "name": "anemoneReaction",
+        "eventInfoPrefix": "enemyHas GIANT_LAND_ANEMONE",
+        "messageImages": ["captain-normal-148.jpg", "captain-normal-148.jpg", "sailor-terrified-148.jpg"]
+    },
+]

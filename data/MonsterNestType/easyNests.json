@@ -1,0 +1,421 @@
+[
+    {
+        "name": "scienceGoodie",
+        "easyStartingNest": true,
+        "img": "books.jpg",
+        "spawnWeight": 10,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 560, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 560, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 560, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 560, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 656, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 688, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 656, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 688, "y": 320, "w": 32, "h": 32 },
+        "baseConstructions": ["Scholar Tower"],
+        "additionalConstructions": [],
+        "rewards": [
+            {
+                "name": "scienceGoodieScience",
+                "research": 500
+            },
+            {
+                "name": "scienceGoodieMetallurgy",
+                "tech": "METALLURGY",
+            },
+            {
+                "name": "scienceGoodieOptics",
+                "tech": "OPTICS",
+            },
+            {
+                "name": "scienceGoodieBoom",
+                "tech": "ADVANCED_EXPLOSIVES",
+            },
+            {
+                "name": "scienceGoodieAcid",
+                "bonus": "ACID"
+            }
+        ],
+    },
+	
+	{
+        "name": "scavengerGoodie",
+        "img": "deserters",
+        "easyStartingNest": true,
+        "spawnWeight": 10,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 688, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 720, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 688, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 720, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Scavenger Base"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "rewards": [
+            {
+                "name": "scavengerGoodieCash",
+                "money": 500
+            },
+            {
+                "name": "scavengerGoodieTank",
+                "specialConstruction": "nests/Light Tank"
+            },
+            {
+                "name": "scavengerGatling",
+                "tech": "MACHINING"
+            },
+        ],
+    },
+    {
+        "name": "bandits",
+        "img": "deserters",
+        "easyStartingNest": true,
+        "upgradeTo": "brigands",
+        "msUntilUpgrade": 500000,
+        "msForUpgrade": 112000,
+        "heraldicStyle": "brigand",
+        "spawnWeight": 20,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 368, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 336, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 368, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 336, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Bandit Hut"],
+        "additionalConstructions": [],
+        "incomeModifier": -5,
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "banditsDefeated",
+                "money": 400,
+                "rep": 3,
+				"supplies": 10
+            }
+        ],
+    },
+    
+    {
+        "name": "deserters",
+        "easyStartingNest": true,
+        "heraldicStyle": "brigand",
+        "spawnWeight": 15,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 624, "y": 400, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 608, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 624, "y": 400, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 608, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 720, "y": 352, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 720, "y": 352, "w": 32, "h": 32 },
+        "baseConstructions": ["Light Tank"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "desertersDefeated",
+                "money": 200,
+                "rep": 3,
+				"supplies": 20
+            }
+        ],
+    },
+    
+    {
+        "name": "heretics",
+        "img": "temple",
+        "easyStartingNest": true,
+        "heraldicStyle": "heretic",
+        "upgradeTo": "cultists",
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": 10,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Heretic Tower"],
+        "additionalConstructions": [],
+        "rewards": [
+            {
+                "name": "hereticsDefeated",
+                "money": 300,
+				"supplies": 10,
+				"rep": 3
+            }
+        ],
+    },
+    
+    {
+        "name": "smallGargoyleNest1",
+        "img": "gargoyleNest",
+        "easyStartingNest": true,
+        "upgradeTo": "gargoyleNest1",
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": 2,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["FewGargoyles1"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "smallGargoylesResearch",
+                "research": 200,
+                "rep": 1
+            },
+            {
+                "name": "smallGargoylesLoot",
+                "rep": 1,
+                "money": 300
+            },
+            {
+                "name": "smallGargoylesAcid",
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "smallGargoyleNest2",
+        "easyStartingNest": true,
+        "img": "gargoyleNest",
+        "upgradeTo": "gargoyleNest2",
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": 2,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["FewGargoyles2"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "smallGargoylesResearch",
+                "research": 200,
+                "rep": 1
+            },
+            {
+                "name": "smallGargoylesLoot",
+                "rep": 1,
+                "money": 300
+            },
+            {
+                "name": "smallGargoylesAcid",
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "smallGargoyleNest3",
+        "easyStartingNest": true,
+        "img": "gargoyleNest",
+        "upgradeTo": "gargoyleNest3",
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": 4,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["FewGargoyles3"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargTowerLoot",
+                "rep": 1,
+                "money": 800
+            }
+        ]
+    },
+    {
+        "name": "smallGargoyleNest4",
+        "easyStartingNest": true,
+        "img": "gargoyleNest",
+        "upgradeTo": "gargoyleNest4",
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": 1,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["FewGargoyles4"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "smallGargoylesResearch",
+                "research": 200,
+                "rep": 1
+            },
+            {
+                "name": "smallGargoylesLoot",
+                "rep": 1,
+                "money": 300
+            },
+            {
+                "name": "smallGargoylesAcid",
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "smallGargoyleNest5",
+        "easyStartingNest": true,
+        "img": "gargoyleNest",
+        "upgradeTo": "gargoyleNest5",
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": 5,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["FewGargoyles5"],
+        "additionalConstructions": [],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargFactoryLoot",
+                "rep": 1,
+                "money": 300
+            },
+            {
+                "name": "gargFactoryMetallurgy",
+                "rep": 1,
+                "tech": "METALLURGY",
+            },
+            {
+                "name": "gargFactoryLandships",
+                "rep": 1,
+                "tech": "LANDSHIPS",
+            },
+            {
+                "name": "gargFactoryHulls",
+                "rep": 1,
+                "tech": "HEAVY_WOODEN_ARMOUR",
+            },
+        ]
+    },
+    
+    {
+        "name": "crashedBeehive",
+        "easyStartingNest": true,
+        "img": "beehive",
+        "spawnWeight": 6,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Crashed Beehive"],
+        "additionalConstructions": ["Crashed Beehive"],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "crashedBeehiveCleared",
+                "money": 1000,
+            },
+            {
+                "name": "crashedBeehiveScience",
+                "research": 400,
+            }
+        ]
+    },
+    {
+        "name": "crashedWaspNest",
+        "easyStartingNest": true,
+        "img": "waspNest",
+        "spawnWeight": 6,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Crashed Wasp Nest"],
+        "additionalConstructions": ["Crashed Wasp Nest"],
+        "incomeModifier": -5,
+        "rewards": [
+            {
+                "name": "crashedWaspNestClearedMainspring",
+                "money": 1000,
+            },
+            {
+                "name": "crashedWaspNestScience",
+                "research": 400,
+            }
+        ]
+    },
+]

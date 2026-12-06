@@ -1,0 +1,59 @@
+[
+    {
+        "name": "GUARDIAN_8_12_SLOPE",
+		"collisionDamageReceivedMult": 0.1,
+        "categories": [],
+        "required": "MONSTERS",
+        "availableFor": ["LANDSHIP"],
+        "external": true,
+        "destroyEntireShipOnDestruction": true,
+        "destructionParticle": "stone_blocks",
+		"destructionParticleDensity": 2,
+        "destroyedHP": 0,
+        "w": 8,
+        "h": 2,
+        "appearance": {
+            "src": "monsters8",
+            "x": 56,
+            "y": 62,
+            "w": 8,
+            "h": 2
+        },
+        "externalAppearances": [
+            {
+                "x": -2,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 37,
+                    "w": 12,
+                    "h": 2
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": -2,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 37,
+                    "w": 12,
+                    "h": 2
+                }
+            }
+        ],
+        "hp": 10000,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 4000,
+        "cost": 1000,
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "hasGenericDestructionFragments": false,
+        "armourType": "NONE",
+        "canOccupy": []
+    }
+]

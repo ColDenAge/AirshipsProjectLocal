@@ -1,0 +1,60 @@
+[
+    {
+        "name": "GUARDIAN_HEAD_SPHERE",
+		"collisionDamageReceivedMult": 0.1,
+        "categories": [],
+        "required": "MONSTERS",
+        "availableFor": ["LANDSHIP"],
+        "external": true,
+        "destroyedHP": 0,
+        "destroyEntireShipOnDestruction": true,
+        "destructionParticle": "stone_blocks",
+		"destructionParticleDensity": 2,
+        "w": 6,
+        "h": 12,
+        "appearance": {
+            "src": "monsters8",
+            "x": 52,
+            "y": 52,
+            "w": 6,
+            "h": 12
+        },
+        "externalAppearances": [
+            {
+                "x": -3,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 40,
+                    "w": 12,
+                    "h": 12
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": -3,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 40,
+                    "w": 12,
+                    "h": 12
+                }
+            }
+        ],
+        "hp": 20000,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 4000,
+        "cost": 1000,
+        "topOnly": true,
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "hasGenericDestructionFragments": false,
+        "armourType": "NONE",
+        "canOccupy": []
+    }
+]

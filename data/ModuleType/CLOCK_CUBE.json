@@ -1,0 +1,301 @@
+[
+    {
+        "name": "CLOCK_CUBE_TENTACLE",
+        "categories": [],
+		"required_": "MONSTERS",
+        "w": 6,
+        "h": 6,
+        "preventsBoarding": true,
+        "tentacleDeathSpasms": true,
+        "createsExceptionalCombatEventAfterMs": 3000,
+		"fragmentsSpeedMult": 2.0,
+		"fragmentsDensity": 1.0,
+        "appearance": {
+            "src": "monsters9",
+			"x": 36,
+			"y": 1,
+			"w": 6,
+			"h": 6
+        },
+        "externalAppearances": [
+            {
+                "x": -1,
+                "y": -1,
+				"appearance": {
+				    "src": "monsters9",
+					"interval": 192,
+					"frames": [
+						{
+							"x": 35,
+							"y": 0,
+							"w": 8,
+							"h": 8
+						},
+						{
+							"x": 43,
+							"y": 0,
+							"w": 8,
+							"h": 8
+						},
+						{
+							"x": 51,
+							"y": 0,
+							"w": 8,
+							"h": 8
+						},
+						{
+							"x": 51,
+							"y": 8,
+							"w": 8,
+							"h": 8
+						}
+					]
+				},
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": -1,
+                "y": -1,
+                "appearance": {
+                    "src": "monsters9",
+					"x": 43,
+					"y": 8,
+					"w": 8,
+					"h": 8
+				}
+			}
+        ],
+        "externalDrawPriority": true,
+        "external": true,
+        "armourType": "MED_STEEL_HIDDEN",
+		"hitParticle": "damaged_spark",
+        "hasGenericDestructionFragments": true,
+        "hp": 5000,
+
+        "destroyedHP": 0,
+        "destructionLength": 10,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 5000,
+        "lift": 20000,
+        "propulsion": 0.09,
+        "cost": 3000,
+		"maintenanceCost": 10,
+        "command": 1,
+        "extraCommandPointsRequired": 1200,
+		"canOccupy": [],
+        "countsAsActiveCrew": true,
+        "lights": [ {
+			"r": 0, "g": 200, "b": 160,
+			"radius": 90,
+			"x": 3.78125, "y": 1.75,
+			"outside": true
+		} ],
+		"damagedLights": [],
+		"emitters": [],
+		"damagedEmitters": [
+            {
+                "x": 1.5,
+                "y": 2,
+                "type": "smoke",
+                "emitProbability": 0.0003
+            },
+            {
+                "x": 4,
+                "y": 0,
+                "type": "smoke",
+                "emitProbability": 0.0003
+            },
+            {
+                "x": 4.3,
+                "y": 5.2,
+                "type": "smoke",
+                "emitProbability": 0.0003
+            },
+            {
+                "x": 0.85,
+                "y": 6.5,
+                "type": "smoke",
+                "emitProbability": 0.0003
+            },
+            {
+                "x": 3.5,
+                "y": 4.3,
+                "type": "smoke",
+                "emitProbability": 0.0003
+            },
+            {
+                "x": 3.78125,
+                "y": 1.9375,
+                "type": "small_susp_chamber_spark",
+                "emitProbability": 0.0001
+            },
+        ],
+        "tentacles": [
+            {
+                "numSegments": 30,
+                "baseAngle": 0,
+                "baseXOffset": 6,
+                "baseYOffset": 3,
+                "baseStiffness": 0.7,
+                "tipStiffness": 0.4,
+                "baseLength": 16,
+                "tipLength": 6,
+                "baseWidth": 12,
+                "tipWidth": 3,
+                "speed": 0.5,
+                "snatchesCrew": false,
+                "mouthXOffset": 6,
+                "mouthYOffset": 3,
+                "attacksHull": true,
+				"attackPenDmg": 40,
+				"attackBlastDmg": 20,
+                "wavesAround": true,
+                "suckerDirection": false,
+                "segmentImg": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "segmentImgVerticallyFlipped": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "imgLength": 14,
+                "minNextTargetPause": 300,
+                "maxNextTargetPause": 1200,
+				"snatchSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"attackSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				}
+            }
+        ]
+    },
+    {
+        "name": "CLOCK_CUBE_SAW",
+        "deriveFrom": "CLOCK_CUBE_TENTACLE",
+        "tentacles": [],
+		"isWeapon": true,
+		"blastDmg": 35,
+		"reload": 200,
+		"clip": 0,
+		"inaccuracy": 0.001,
+		"optimumRange": 75, "maxRange": 125,
+		"fireArc": { "direction": "forwards", "degrees": 120 },
+		"muzzleCenterX": 6,
+		"muzzleCenterY": 3,
+		"muzzleLength": 0,
+		"hitParticle": "damaged_spark",
+		"muzzleFlash": false,
+		"fragmentsFireMult": 1.5,
+		"soundEvery": 5,
+		"fireSound": { "layers": [ {
+			"variations": [ "saw0" ],
+			"volume": 1.7,
+			"pitch": {
+				"min": 0.9, "max": 1.1,
+				"distance": [
+					0, 1.2,
+					3000, 0.5
+				]
+			}
+		} ] },
+		"weaponAppearance": {
+			"barrelAnimation": {
+				"interval": 20, "msPerShot": 200,
+				"loop": true, "finishLoopCycle": false,
+				"frames": [
+					{ "src": "monsters9", "x": 405, "y": 584, "w": 246, "h": 52 },
+					{ "src": "monsters9", "x": 405, "y": 648, "w": 246, "h": 52 },
+					{ "src": "monsters9", "x": 405, "y": 712, "w": 246, "h": 52 }
+				]
+			},
+			"barrelX": -27, "barrelY": 22,
+			"exhaust": {
+				"type": "damaged_spark",
+				"p": 1,
+				"backOffset": -32, "randomOffset": 16,
+				"angleRange": 2.5,
+				"speedMin": 2.5, "speedMax": 3
+			},
+			"impactParticle": "fragment"
+		},
+    },
+    {
+        "name": "CLOCK_CUBE_BEAM",
+        "deriveFrom": "CLOCK_CUBE_TENTACLE",
+        "tentacles": [],
+        "extraCommandPointsRequired": 2300,
+        "isWeapon": true,
+        "reload": 4000,
+        "clip": 0,
+        "shotSpeed": 1,
+        "inaccuracy": 0.0004,
+        "blastDmg": 0,
+        "penDmg": 12,
+        "numShots": 24,
+        "recoilForce": 0,
+        "fireArc": { "direction": "forwards", "degrees": 40 },
+        "muzzleCenterX": 6,
+        "muzzleCenterY": 3,
+        "muzzleLength": 1.25,
+        "optimumRange": 900,
+        "fireSound": {
+            "layers": [
+                {
+                    "variations": [ "raygun" ],
+                    "volume": 1.2,
+                    "pitch": {
+                        "min": 0.5,
+                        "max": 0.5,
+                        "distance": [
+                            0, 1.2,
+                            3000, 0.7
+                        ]
+                    }
+                }
+			]
+		},
+		"weaponAppearance": {
+            "barrel": { "src": "monsters9", "x": 496, "y": 546, "w": 64, "h": 32 },
+            "barrelX": 64,
+            "barrelY": 32
+        },
+        "beamSpec": {
+            "fadeInTime": 100,
+            "steadyTime": 400,
+            "fadeOutTime": 300,
+            "moveDistance": 200,
+            "lightClr": { "r": 20, "g": 180, "b": 40 },
+            "lightRadius": 90,
+            "emitBloomClr": { "r": 20, "g": 180, "b": 40 },
+            "emitBloomRadius": 40,
+            "hitParticle": "susp_hit_spark",
+            "hitParticleProbability": 1,
+            "subBeams": [
+                {
+                    "clr": { "r": 20, "g": 180, "b": 40, "a": 150 },
+                    "width": 8,
+                    "texture": { "src": "spritesheet", "x": 384, "y": 960, "w": 96, "h": 16 },
+                    "textureSpeed": 1
+                },
+                {
+                    "clr": { "r": 50, "g": 180, "b": 180, "a": 200 },
+                    "width": 2,
+                    "flickerAmount": 0.7,
+                    "prevFlickerProportion": 0.7,
+                    "texture": { "src": "spritesheet", "x": 384, "y": 960, "w": 96, "h": 16 },
+                    "textureSpeed": 0.9
+                }
+            ]
+        }
+    }
+]

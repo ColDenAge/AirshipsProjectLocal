@@ -1,0 +1,372 @@
+ [
+	{
+		"name": "TRUNK_BLOCK",
+		"sort": -440,
+		"opaque": false,
+		"removeCost": 3,
+		"addCost": 0,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.5,
+		"hp": 20,
+		"armour": 5,
+		"weight": 150,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "splinter",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["trunkcrack0"],
+					"volume": {
+						"min": 1,
+						"max": 1.2
+					},
+					"pitch": {
+						"min": 0.5,
+						"max": 0.7
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 0, "y": 17 },
+					{ "x": 1, "y": 17 },
+					{ "x": 2, "y": 17 },
+					{ "x": 3, "y": 17 },
+					{ "x": 4, "y": 17 },
+					{ "x": 5, "y": 17 },
+					{ "x": 6, "y": 17 },
+					{ "x": 7, "y": 17 },
+					{ "x": 0, "y": 17, "flipped": true  },
+					{ "x": 1, "y": 17, "flipped": true  },
+					{ "x": 2, "y": 17, "flipped": true  },
+					{ "x": 3, "y": 17, "flipped": true  },
+					{ "x": 4, "y": 17, "flipped": true  },
+					{ "x": 5, "y": 17, "flipped": true  },
+					{ "x": 6, "y": 17, "flipped": true  },
+					{ "x": 7, "y": 17, "flipped": true  }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 0, "y": 17 },
+					{ "x": 1, "y": 17 },
+					{ "x": 2, "y": 17 },
+					{ "x": 3, "y": 17 },
+					{ "x": 4, "y": 17 },
+					{ "x": 5, "y": 17 },
+					{ "x": 6, "y": 17 },
+					{ "x": 7, "y": 17 },
+					{ "x": 0, "y": 17, "flipped": true  },
+					{ "x": 1, "y": 17, "flipped": true  },
+					{ "x": 2, "y": 17, "flipped": true  },
+					{ "x": 3, "y": 17, "flipped": true  },
+					{ "x": 4, "y": 17, "flipped": true  },
+					{ "x": 5, "y": 17, "flipped": true  },
+					{ "x": 6, "y": 17, "flipped": true  },
+					{ "x": 7, "y": 17, "flipped": true  }
+				]
+			},
+		},
+	},
+	{
+		"name": "TRUNKBRANCH",
+		"sort": -430,
+		"opaque": false,
+		"removeCost": 3,
+		"addCost": 0,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.5,
+		"hp": 20,
+		"armour": 5,
+		"weight": 150,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "splinter",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["trunkcrack0"],
+					"volume": {
+						"min": 1,
+						"max": 1.2
+					},
+					"pitch": {
+						"min": 0.5,
+						"max": 0.7
+					}
+				},
+				{
+					"variations": ["branchcrack0", "branchcrack1", "branchcrack2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.6,
+						"max": 0.8
+					}
+				},
+				{
+					"variations": ["leaves0", "leaves1", "leaves2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 0, "y": 17 },
+					{ "x": 1, "y": 17 },
+					{ "x": 2, "y": 17 },
+					{ "x": 3, "y": 17 },
+					{ "x": 4, "y": 17 },
+					{ "x": 5, "y": 17 },
+					{ "x": 6, "y": 17 },
+					{ "x": 7, "y": 17 },
+					{ "x": 0, "y": 17, "flipped": true  },
+					{ "x": 1, "y": 17, "flipped": true  },
+					{ "x": 2, "y": 17, "flipped": true  },
+					{ "x": 3, "y": 17, "flipped": true  },
+					{ "x": 4, "y": 17, "flipped": true  },
+					{ "x": 5, "y": 17, "flipped": true  },
+					{ "x": 6, "y": 17, "flipped": true  },
+					{ "x": 7, "y": 17, "flipped": true  }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 0, "y": 17 },
+					{ "x": 1, "y": 17 },
+					{ "x": 2, "y": 17 },
+					{ "x": 3, "y": 17 },
+					{ "x": 4, "y": 17 },
+					{ "x": 5, "y": 17 },
+					{ "x": 6, "y": 17 },
+					{ "x": 7, "y": 17 },
+					{ "x": 0, "y": 17, "flipped": true  },
+					{ "x": 1, "y": 17, "flipped": true  },
+					{ "x": 2, "y": 17, "flipped": true  },
+					{ "x": 3, "y": 17, "flipped": true  },
+					{ "x": 4, "y": 17, "flipped": true  },
+					{ "x": 5, "y": 17, "flipped": true  },
+					{ "x": 6, "y": 17, "flipped": true  },
+					{ "x": 7, "y": 17, "flipped": true  }
+				]
+			},
+		},
+		"externalApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 0, "y": 3 },
+						{ "x": 1, "y": 3 },
+						{ "x": 2, "y": 3 },
+						{ "x": 3, "y": 3 },
+						{ "x": 0, "y": 3, "flipped": true },
+						{ "x": 1, "y": 3, "flipped": true },
+						{ "x": 2, "y": 3, "flipped": true },
+						{ "x": 3, "y": 3, "flipped": true }
+						]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 0, "y": 3 },
+						{ "x": 1, "y": 3 },
+						{ "x": 2, "y": 3 },
+						{ "x": 3, "y": 3 },
+						{ "x": 0, "y": 3, "flipped": true },
+						{ "x": 1, "y": 3, "flipped": true },
+						{ "x": 2, "y": 3, "flipped": true },
+						{ "x": 3, "y": 3, "flipped": true }
+					]
+				}
+			},
+		},
+		"particleEmitter": {
+			"type": "falling_leaf",
+			"emitProbability": 0.0002
+		},
+		"snowParticleEmitter": {
+			"type": "falling_snow",
+			"emitProbability": 0.0002
+		}
+	},
+	{
+		"name": "BRANCH",
+		"sort": -420,
+		"opaque": false,
+		"removeCost": 2,
+		"addCost": 0,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.2,
+		"hp": 5,
+		"armour": 1,
+		"weight": 20,
+		"landFormationRemoveStopper": false,
+		"destroyParticle": "leaf",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["branchcrack0", "branchcrack1", "branchcrack2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.6,
+						"max": 0.8
+					}
+				},
+				{
+					"variations": ["leaves0", "leaves1", "leaves2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 0, "y": 3 },
+					{ "x": 1, "y": 3 },
+					{ "x": 2, "y": 3 },
+					{ "x": 3, "y": 3 },
+					{ "x": 0, "y": 3, "flipped": true },
+					{ "x": 1, "y": 3, "flipped": true },
+					{ "x": 2, "y": 3, "flipped": true },
+					{ "x": 3, "y": 3, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 0, "y": 3 },
+					{ "x": 1, "y": 3 },
+					{ "x": 2, "y": 3 },
+					{ "x": 3, "y": 3 },
+					{ "x": 0, "y": 3, "flipped": true },
+					{ "x": 1, "y": 3, "flipped": true },
+					{ "x": 2, "y": 3, "flipped": true },
+					{ "x": 3, "y": 3, "flipped": true }
+				]
+			},
+		},
+		"particleEmitter": {
+			"type": "falling_leaf",
+			"emitProbability": 0.0002
+		},
+		"snowParticleEmitter": {
+			"type": "falling_snow",
+			"emitProbability": 0.0002
+		}
+	},
+	{
+		"name": "LEAF",
+		"sort": -410,
+		"opaque": false,
+		"removeCost": 1,
+		"addCost": 0,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.1,
+		"hp": 1,
+		"armour": 0,
+		"weight": 5,
+		"landFormationRemoveStopper": false,
+		"destroyParticle": "leaf",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["branchcrack0", "branchcrack1", "branchcrack2"],
+					"volume": {
+						"min": 0.7,
+						"max": 0.9
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["leaves0", "leaves1", "leaves2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 4, "y": 3 },
+					{ "x": 5, "y": 3 },
+					{ "x": 6, "y": 3 },
+					{ "x": 7, "y": 3 },
+					{ "x": 4, "y": 3, "flipped": true },
+					{ "x": 5, "y": 3, "flipped": true },
+					{ "x": 6, "y": 3, "flipped": true },
+					{ "x": 7, "y": 3, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 4, "y": 3 },
+					{ "x": 5, "y": 3 },
+					{ "x": 6, "y": 3 },
+					{ "x": 7, "y": 3 },
+					{ "x": 4, "y": 3, "flipped": true },
+					{ "x": 5, "y": 3, "flipped": true },
+					{ "x": 6, "y": 3, "flipped": true },
+					{ "x": 7, "y": 3, "flipped": true }
+				]
+			},
+		},
+		"particleEmitter": {
+			"type": "falling_leaf",
+			"emitProbability": 0.0002
+		},
+		"snowParticleEmitter": {
+			"type": "falling_snow",
+			"emitProbability": 0.0002
+		}
+	}
+]

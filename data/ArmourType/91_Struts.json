@@ -1,0 +1,141 @@
+[
+	{
+		"name": "NONE",
+		"sort": 999, "variants": [ "STRUT_X", "STRUT_N", "STRUT_NF", "STRUT_FRAME", "STRUT_STEEL" ],
+		"cost": 0, "hp": 0, "weight": 0, "blastDmgAbsorb": 0, "penDmgAbsorb": 0,
+		"enterable": true, "damagedApps": []
+	},
+	{
+		"name": "STRUT_X", "deriveFrom": "NONE",
+		"placeSound": "place_wood", "placePitch": 1.5,
+		"hp": 4,
+		"windowApp": { "src": "armours", "x": 0, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 0, "y": 61 },
+			{ "src": "armours", "x": 0, "y": 62 },
+			{ "src": "armours", "x": 0, "y": 62 },
+			{ "src": "armours", "x": 0, "y": 62 },
+			{ "src": "armours", "x": 0, "y": 63 }
+		],
+		"smallHitSound": { "layers": [ {
+			"variations": [ "hit_wood_1", "hit_wood_2", "hit_wood_3", "hit_wood_4" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.1, "max": 1.2 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "hit_wood_1", "hit_wood_2", "hit_wood_3", "hit_wood_4" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 1, "max": 1.1 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_wood_1", "hit_wood_2", "hit_wood_3", "hit_wood_4" ],
+			"volume": { "min": 1.2, "max": 2 }, "pitch": { "min": 0.95, "max": 1 }
+		} ] }
+	},
+	{
+		"name": "STRUT_N", "deriveFrom": "STRUT_X",
+		"windowApp": { "src": "armours", "x": 1, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 1, "y": 61 },
+			{ "src": "armours", "x": 1, "y": 62 },
+			{ "src": "armours", "x": 1, "y": 62 },
+			{ "src": "armours", "x": 1, "y": 62 },
+			{ "src": "armours", "x": 1, "y": 63 } ]
+	},
+	{
+		"name": "STRUT_NF", "deriveFrom": "STRUT_X",
+		"windowApp": { "src": "armours", "x": 2, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 2, "y": 61 },
+			{ "src": "armours", "x": 2, "y": 62 },
+			{ "src": "armours", "x": 2, "y": 62 },
+			{ "src": "armours", "x": 2, "y": 62 },
+			{ "src": "armours", "x": 2, "y": 63 } ]
+	},
+	{
+		"name": "STRUT_FRAME", "deriveFrom": "STRUT_X",
+		"windowApp": { "src": "armours", "x": 3, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 3, "y": 61 },
+			{ "src": "armours", "x": 3, "y": 62 },
+			{ "src": "armours", "x": 3, "y": 62 },
+			{ "src": "armours", "x": 3, "y": 62 },
+			{ "src": "armours", "x": 3, "y": 63 } ]
+	},
+	{
+		"name": "STRUT_STEEL", "deriveFrom": "STRUT_X",
+		"placeSound": "place_metal", "placePitch": 1.33,
+		"windowApp": { "src": "armours", "x": 20, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 20, "y": 61 },
+			{ "src": "armours", "x": 20, "y": 62 },
+			{ "src": "armours", "x": 20, "y": 62 },
+			{ "src": "armours", "x": 20, "y": 62 },
+			{ "src": "armours", "x": 20, "y": 63 }
+		],
+		"smallHitSound": { "layers": [ {
+			"variations": [ "hit_metal_solid_1", "hit_metal_solid_2", "hit_metal_solid_3", "hit_metal_solid_4" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.1, "max": 1.2 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "hit_metal_solid_1", "hit_metal_solid_2", "hit_metal_solid_3", "hit_metal_solid_4" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 1, "max": 1.1 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_metal_solid_1", "hit_metal_solid_2", "hit_metal_solid_3", "hit_metal_solid_4" ],
+			"volume": { "min": 1.2, "max": 2 }, "pitch": { "min": 0.95, "max": 1 }
+		} ] }
+	},
+	{
+		"name": "STRUT_IRON", "deriveFrom": "STRUT_STEEL", "enterable": false, "hidden": true,
+		"placePitch": 1.35,
+		"windowApp": { "src": "armours", "x": 21, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 21, "y": 61 },
+			{ "src": "armours", "x": 21, "y": 62 },
+			{ "src": "armours", "x": 21, "y": 62 },
+			{ "src": "armours", "x": 21, "y": 62 },
+			{ "src": "armours", "x": 21, "y": 63 } ]
+	},
+	{
+		"name": "STRUT_MED", "deriveFrom": "STRUT_X", "hidden": true,
+		"windowApp": { "src": "armours", "x": 22, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 22, "y": 61 },
+			{ "src": "armours", "x": 22, "y": 62 },
+			{ "src": "armours", "x": 22, "y": 62 },
+			{ "src": "armours", "x": 22, "y": 62 },
+			{ "src": "armours", "x": 22, "y": 63 } ]
+	},
+	{
+		"name": "STRUT_RED", "deriveFrom": "STRUT_X", "enterable": false, "hidden": true,
+		"windowApp": { "src": "armours", "x": 23, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 23, "y": 61 },
+			{ "src": "armours", "x": 23, "y": 62 },
+			{ "src": "armours", "x": 23, "y": 62 },
+			{ "src": "armours", "x": 23, "y": 62 },
+			{ "src": "armours", "x": 23, "y": 63 } ]
+	},
+	{
+		"name": "PREFAB_FRAME_GRATE", "deriveFrom": "BRICK_WALL", "sort": 998, "hidden": true,
+		"cost": 0, "weight": 0, "blastDmgAbsorb": 0, "penDmgAbsorb": 0,
+		"hp": 4,
+		"placePitch": 1.37,
+		"windowApp": { "src": "armours", "x": 18, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 18, "y": 61 },
+			{ "src": "armours", "x": 18, "y": 62 },
+			{ "src": "armours", "x": 18, "y": 62 },
+			{ "src": "armours", "x": 18, "y": 62 },
+			{ "src": "armours", "x": 18, "y": 63 } ]
+	},
+	{
+		"name": "PREFAB_FRAME", "deriveFrom": "PREFAB_FRAME_GRATE", "enterable": true, "hidden": true,
+		"windowApp": { "src": "armours", "x": 16, "y": 60 },
+		"damagedApps": [
+			{ "src": "armours", "x": 16, "y": 61 },
+			{ "src": "armours", "x": 16, "y": 62 },
+			{ "src": "armours", "x": 16, "y": 62 },
+			{ "src": "armours", "x": 16, "y": 62 },
+			{ "src": "armours", "x": 16, "y": 63 } ]
+	}
+]

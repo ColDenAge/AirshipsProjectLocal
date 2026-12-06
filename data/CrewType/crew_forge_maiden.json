@@ -1,0 +1,360 @@
+[
+    {
+        "name": "marine_forge_maiden",
+        "doesWork": true,
+        "doesGuard": true,
+        "canBoard": true,
+        "penDmg": 4,
+        "barrelX": 10,
+        "barrelY": 5,
+        "shotSpeed": 0.7,
+        "inaccuracy": 0.05,
+        "weaponReload": { "base": 2400, "DANGEROUS_FIGHTERS": 1600 },
+        "crewEffectiveness": 0.5,
+        "goingUpSpeedMult": 0.9,
+        "insideSpeed": 0.7,
+        "maxHP": 8,
+        "minWorkingHP": 3,
+        "animLook": "marine",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 6,
+            "y": 14
+        },
+        "recolorOriginalA": { "r": 135, "g": 160, "b": 96 },
+        "recolorReplacementA": "COA_COLOUR",
+        "supplyCost": 0.4,
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "blood_spray_internal",
+        "bloodParticleExternal": "blood_spray",
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["rifle0", "rifle1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "aimTime": 500
+    },
+    {
+        "name": "grenadier_forge_maiden",
+        "shipWeaponsDodge": 20,
+        "doesWork": true,
+        "canBoard": true,
+        "penDmg": 6,
+        "barrelX": 10,
+        "barrelY": 5,
+        "shotSpeed": 0.7,
+        "inaccuracy": 0.03,
+        "weaponReload": { "base": 900, "DANGEROUS_FIGHTERS": 600 },
+        "crewEffectiveness": 0.4,
+        "goingUpSpeedMult": 1.0,
+        "hasHook": true,
+        "hookImg": {"src": "spritesheet", "x": 112, "y": 304, "w": 8, "h": 7},
+        "hookRopeWidth": 0.7,
+        "maxHP": 10,
+        "insideSpeed": 0.7,
+        "minWorkingHP": 3,
+        "animLook": "grenadier",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 6,
+            "y": 15
+        },
+        "recolorOriginalA": { "r": 200, "g": 184, "b": 79 },
+        "recolorReplacementA": "COA_METAL",
+        "recolorOriginalB": { "r": 112, "g": 155, "b": 204 },
+        "recolorReplacementB": "COA_COLOUR",
+        "supplyCost": 0.6,
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "blood_spray_internal",
+        "bloodParticleExternal": "blood_spray",
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "hookLaunchSnd": {
+            "layers": [
+                {
+                    "variations": ["throw0", "throw1", "throw2"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "hookHitSnd": {
+            "layers": [
+                {
+                    "variations": ["hookimpact0"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.7,
+                        "max": 1.3
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["rifle0", "rifle1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "aimTime": 600
+    },
+    {
+        "name": "crackGrenadier_forge_maiden",
+        "deriveFrom": "grenadier_forge_maiden",
+        "maxHP": 16
+    },
+    {
+        "name": "air_dragoon_forge_maiden",
+        "doesWork": true,
+        "canBoard": true,
+        "shotDamageMin": 1,
+        "shotDamageRange": 5,
+        "weaponReload": { "base": 750, "DANGEROUS_FIGHTERS": 500 },
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.7,
+        "insideSpeed": 0.42,
+        "canFly": true,
+        "airXMinSpeed": 0.01,
+        "airXTopSpeed": 0.1,
+        "airUpTopSpeed": 0.05,
+        "airDownTopSpeed": 0.2,
+        "airXAcceleration": 0.0002,
+        "airUpAcceleration": 0.0001,
+        "airDownAcceleration": 0.0003,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": -0.01,
+        "launchMaxXSpeed": 0.01,
+        "launchMinYSpeed": -0.01,
+        "launchMaxYSpeed": 0.01,
+        "launchLength": 1000,
+        "popOutDelayMin": 100,
+        "popOutDelayRange": 200,
+        "maxHP": 13,
+        "minWorkingHP": 3,
+        "animLook": "air_dragoon",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 12,
+            "y": 15
+        },
+        "recolorOriginalA": { "r": 217, "g": 213, "b": 203 },
+        "recolorReplacementA": "COA_2",
+        "recolorOriginalB": { "r": 112, "g": 115, "b": 204 },
+        "recolorReplacementB": "COA_1",
+        "supplyCost": 0.7,
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "blood_spray_internal",
+        "bloodParticleExternal": "blood_spray",
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["rifle0", "rifle1"],
+                    "volume": {
+                        "min": 0.9,
+                        "max": 1.1
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "aimTime": 600
+    },
+    {
+        "name": "waspkiller_marine_forge_maiden",
+        "doesWork": true,
+        "doesGuard": true,
+        "canBoard": true,
+        "penDmg": 3,
+        "barrelX": 10,
+        "barrelY": 5,
+        "shotSpeed": 0.7,
+        "inaccuracy": 0.08,
+        "weaponReload": 225,
+        "crewEffectiveness": 0.2,
+        "jumpStrength": 0,
+        "assumedJumpDist": 9,
+        "reloadSlowdown": 0,
+        "goingUpSpeedMult": 0.4,
+        "insideSpeed": 0.455,
+        "maxHP": 29,
+        "moduleDestructionSurvivalChance": 1,
+        "minWorkingHP": 1,
+        "animLook": "waspkiller",
+        "simpleLook": {
+            "src": "spritesheet",
+            "x": 60,
+            "y": 57
+        },
+        "recolorOriginalA": { "r": 176, "g": 72, "b": 40 },
+        "recolorReplacementA": "COA_COLOUR",
+        "supplyCost": 1,
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticle": "blood_spray_internal",
+        "bloodParticleExternal": "blood_spray",
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": { "layers": [ {
+			"variations": [ "gatling0", "gatling1", "gatling2", "gatling3", "gatling4", "gatling5", "gatling6", "gatling7", "gatling8" ],
+			"volume": 0.8,
+			"pitch": {
+				"min": 0.9, "max": 1.1,
+				"distance": [
+					0, 1.2,
+					3000, 0.7
+				]
+			}
+		} ] },
+        "attackParticle": "muzzle_small",
+        "aimTime": 0
+    },
+]

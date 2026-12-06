@@ -1,0 +1,735 @@
+{
+    "aircraftMode": "NORMAL",
+    "assignJobsMs": 300,
+    "boardExitTargetCache": -1,
+    "boarderCanDoPathingIndex": 0,
+    "boarders": [],
+    "braking": 0,
+    "canDoPathingIndex": 0,
+    "captured": false,
+    "carrying": [],
+    "chunkSubIDCounter": 1,
+    "combatStats": [],
+    "commandPoints": 14560,
+    "constructionBonuses": [
+        "ACID",
+        "ACOLYTE_RECRUITMENT",
+        "AERODYNAMICS",
+        "AIR_DRAGOONS",
+        "AUTOMATED_SUPPLY_SYSTEMS",
+        "BIPLANES",
+        "BOMBERS",
+        "BOMBS",
+        "BUZZSAW",
+        "CANNONS",
+        "COMMAND_CENTRES",
+        "COMPUTERS",
+        "DECK_GUNS",
+        "DRAGONHIDE",
+        "EARLY_DETECTION",
+        "FIRE_EXTINGUISHERS",
+        "FLAK_CANNONS",
+        "FLAMETHROWERS",
+        "FLIGHT_CENTRES",
+        "FLIGHT_HANGARS",
+        "GATLING_GUNS",
+        "GERM_THEORY",
+        "GRAPPLING_HOOKS",
+        "GRENADIER_CONDITIONING",
+        "GUIDANCE_SYSTEMS",
+        "HARPOONS",
+        "HEAVY_CANNON",
+        "HEAVY_STEEL_ARMOUR",
+        "HEAVY_TURRETS",
+        "HEAVY_WOODEN_ARMOUR",
+        "HIGH_PRESSURE_SUSPENDIUM",
+        "HUSSARS",
+        "IMPERIAL_CANNON",
+        "IMPROVED_LOGISTICS",
+        "INCREASED_CANNON_DAMAGE",
+        "INCREASED_SAW_DAMAGE",
+        "KRAKEN_AWAKENING",
+        "LARGE_SUSPENDIUM_CHAMBERS",
+        "LEGS",
+        "MARINES",
+        "MASSIVE_STONE_WALLS",
+        "MECH_SPIDERS",
+        "MECH_TENTACLES",
+        "MEDIUM_STEEL_ARMOUR",
+        "MOON_FRAGMENTS",
+        "OBSERVATION_DOMES",
+        "PROPELLERS",
+        "QUARTERMASTERS",
+        "RIFLES",
+        "ROCKETS",
+        "SECRETS_OF_DEATH",
+        "SHELL_ARMOUR",
+        "SPIDER_LEGS",
+        "SPONSONS",
+        "SUSPENDIUM_CANNON",
+        "SUSPENDIUM_CHAMBERS",
+        "TELESCOPES",
+        "TORPEDOES",
+        "TORPEDO_PLANES",
+        "TRACKS",
+        "TRAINED_MUSKETEERS",
+        "TRIPLANES",
+        "TURRETS",
+        "VACCINATION",
+        "WORM_EYE_CULT"
+    ],
+    "crew": [
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 9,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 35,
+            "tile": 35,
+            "timeSinceLaunch": 0,
+            "type": "clockwork_wasp",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 9,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 36,
+            "tile": 36,
+            "timeSinceLaunch": 0,
+            "type": "clockwork_wasp",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 9,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 37,
+            "tile": 37,
+            "timeSinceLaunch": 0,
+            "type": "clockwork_wasp",
+            "weaponReload": 0
+        }
+    ],
+    "currentBonuses": [
+        "ACID",
+        "ACOLYTE_RECRUITMENT",
+        "AERODYNAMICS",
+        "AIR_DRAGOONS",
+        "AUTOMATED_SUPPLY_SYSTEMS",
+        "BIPLANES",
+        "BOMBERS",
+        "BOMBS",
+        "BUZZSAW",
+        "CANNONS",
+        "COMMAND_CENTRES",
+        "COMPUTERS",
+        "DECK_GUNS",
+        "DRAGONHIDE",
+        "EARLY_DETECTION",
+        "FIRE_EXTINGUISHERS",
+        "FLAK_CANNONS",
+        "FLAMETHROWERS",
+        "FLIGHT_CENTRES",
+        "FLIGHT_HANGARS",
+        "GATLING_GUNS",
+        "GERM_THEORY",
+        "GRAPPLING_HOOKS",
+        "GRENADIER_CONDITIONING",
+        "GUIDANCE_SYSTEMS",
+        "HARPOONS",
+        "HEAVY_CANNON",
+        "HEAVY_STEEL_ARMOUR",
+        "HEAVY_TURRETS",
+        "HEAVY_WOODEN_ARMOUR",
+        "HIGH_PRESSURE_SUSPENDIUM",
+        "HUSSARS",
+        "IMPERIAL_CANNON",
+        "IMPROVED_LOGISTICS",
+        "INCREASED_CANNON_DAMAGE",
+        "INCREASED_SAW_DAMAGE",
+        "KRAKEN_AWAKENING",
+        "LARGE_SUSPENDIUM_CHAMBERS",
+        "LEGS",
+        "MARINES",
+        "MASSIVE_STONE_WALLS",
+        "MECH_SPIDERS",
+        "MECH_TENTACLES",
+        "MEDIUM_STEEL_ARMOUR",
+        "MOON_FRAGMENTS",
+        "OBSERVATION_DOMES",
+        "PROPELLERS",
+        "QUARTERMASTERS",
+        "RIFLES",
+        "ROCKETS",
+        "SECRETS_OF_DEATH",
+        "SHELL_ARMOUR",
+        "SPIDER_LEGS",
+        "SPONSONS",
+        "SUSPENDIUM_CANNON",
+        "SUSPENDIUM_CHAMBERS",
+        "TELESCOPES",
+        "TORPEDOES",
+        "TORPEDO_PLANES",
+        "TRACKS",
+        "TRAINED_MUSKETEERS",
+        "TRIPLANES",
+        "TURRETS",
+        "VACCINATION",
+        "WORM_EYE_CULT"
+    ],
+    "decals": [],
+    "enginesRunning": false,
+    "fireMode": "NORMAL",
+    "flipMs": 0,
+    "flipTo": false,
+    "flipped": false,
+    "focusOnFirefighting": false,
+    "focusOnMoving": false,
+    "focusOnRepair": false,
+    "focusOnShooting": true,
+    "grounding": false,
+    "h": 6,
+    "hasBraked": 0,
+    "isBonusConstruction": false,
+    "modules": [{
+        "ammoForClip": 0,
+        "ammoLeft": 0,
+        "burntOut": false,
+        "clipReloadCooldown": 0,
+        "destructionTime": 0,
+        "explodeFuze": 0,
+        "fire": 0,
+        "fired": false,
+        "hp": 5652,
+        "lowestHP": 5652,
+        "msSinceFired": 100000,
+        "msUntilCoal": 0,
+        "reTargetAccumulator": 0,
+        "retryFindingTargetCooldown": 0,
+        "shootAccumulator": 0,
+        "type": "CRASHED_WASP_NEST",
+        "x": 0,
+        "y": 0
+    }],
+    "moveMode": "DEFAULT",
+    "moveToX": 0,
+    "moveToY": 0,
+    "movingLeft": false,
+    "msSinceLastXMove": 0,
+    "msSinceOnGround": 10000,
+    "name": "Crashed Wasp Nest",
+    "networkID": "[no network ID]",
+    "notUnderCommandMs": 0,
+    "originalAllQuartered": 3,
+    "originalAmmoCapacity": 0,
+    "originalCoalCapacity": 0,
+    "originalRepairCapacity": 0,
+    "originalWaterCapacity": 0,
+    "outOfCombatMs": 0,
+    "popOutCooldown": 0,
+    "ramming": false,
+    "releaseOneUseLift": false,
+    "releaseOneUsePropulsion": false,
+    "releaseOneUseWeapons": false,
+    "sitting": false,
+    "suspendiumRunning": false,
+    "switchedReserve": false,
+    "tiles": [
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 1,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 2,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 3,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 4,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 5,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 6,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 0,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 1,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 2,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 3,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 4,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 5,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 6,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 0,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 1,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 2,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 3,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 4,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 5,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 6,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 0,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 1,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 2,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 3,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 4,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 5,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000000",
+            "module": 0,
+            "x": 6,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000011",
+            "module": 0,
+            "x": 0,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000111",
+            "module": 0,
+            "x": 1,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000111",
+            "module": 0,
+            "x": 2,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000111",
+            "module": 0,
+            "x": 3,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000111",
+            "module": 0,
+            "x": 4,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000111",
+            "module": 0,
+            "x": 5,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000000110",
+            "module": 0,
+            "x": 6,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000011000",
+            "module": 0,
+            "x": 0,
+            "y": 5
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000111000",
+            "module": 0,
+            "x": 1,
+            "y": 5
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000111000",
+            "module": 0,
+            "x": 2,
+            "y": 5
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000111000",
+            "module": 0,
+            "x": 3,
+            "y": 5
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000111000",
+            "module": 0,
+            "x": 4,
+            "y": 5
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000111000",
+            "module": 0,
+            "x": 5,
+            "y": 5
+        },
+        {
+            "armour": {
+                "hp": 60,
+                "type": "CLOCKWORK_BRASS",
+                "window": false
+            },
+            "hAdj": "000110000",
+            "module": 0,
+            "x": 6,
+            "y": 5
+        }
+    ],
+    "timeMovingInSameXDirection": 0,
+    "type": "BUILDING",
+    "unableToFlipMs": 0,
+    "usedMods": [],
+    "version": 2,
+    "w": 7,
+    "x": 16,
+    "xSpeed": 0,
+    "y": -32,
+    "ySpeed": 0
+}

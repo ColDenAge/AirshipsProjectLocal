@@ -1,0 +1,130 @@
+[
+	{
+		"name": "SAND_FLOATER_MIDDLE",
+		"sort": -369,
+		"removeCost": 2,
+		"addCost": 4,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": false,
+		"damageMultiplier": 0.4,
+		"hp": 5,
+		"armour": 8,
+		"weight": 150,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "dust",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 45, "y": 10 },
+					{ "x": 46, "y": 10 },
+					{ "x": 47, "y": 10 },
+					{ "x": 48, "y": 10 }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 45, "y": 10 },
+					{ "x": 46, "y": 10 },
+					{ "x": 47, "y": 10 },
+					{ "x": 48, "y": 10 }
+				]
+			},
+		},
+		"particleEmitter": {
+			"type": "falling_sand",
+			"emitProbability": 0.0001
+		}
+	},
+	{
+		"name": "SAND_FLOATER_DOWN",
+		"sort": -368,
+		"removeCost": 5,
+		"addCost": 8,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.7,
+		"hp": 10,
+		"armour": 35,
+		"weight": 300,
+		"liftGenerated": 800,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 41, "y": 9 },
+					{ "x": 42, "y": 9 },
+					{ "x": 43, "y": 9 },
+					{ "x": 44, "y": 9 },
+					{ "x": 41, "y": 9, "flipped": true },
+					{ "x": 42, "y": 9, "flipped": true },
+					{ "x": 43, "y": 9, "flipped": true },
+					{ "x": 44, "y": 9, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 41, "y": 9 },
+					{ "x": 42, "y": 9 },
+					{ "x": 43, "y": 9 },
+					{ "x": 44, "y": 9 },
+					{ "x": 41, "y": 9, "flipped": true },
+					{ "x": 42, "y": 9, "flipped": true },
+					{ "x": 43, "y": 9, "flipped": true },
+					{ "x": 44, "y": 9, "flipped": true }
+				]
+			},
+		},
+		"particleEmitter": {
+			"type": "susp_block_spark",
+			"emitProbability": 0.00001
+		}
+	}
+]

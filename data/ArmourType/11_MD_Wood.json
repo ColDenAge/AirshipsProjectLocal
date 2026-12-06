@@ -1,0 +1,122 @@
+[
+	{
+		"name": "MED_WOOD_HIDDEN", "deriveFrom": "LT_WOOD_HIDDEN",
+		"hp": { "base": 50, "multipliers": { "HARD_WOOD": 1.5, "GRACILE": 0.25 } },
+		"blastDmgAbsorb": { "base": 2, "multipliers": { "STURDY_SHELLS": 1.3 } },
+		"penDmgAbsorb": { "base": 6 }
+	},
+	{
+		"name": "MED_WOOD", "deriveFrom": "MED_WOOD_HIDDEN",
+		"hidden": false, "sort": 20,
+		"variants": [ "MED_WOOD_PLANKED_H", "MED_WOOD_PLANKED_V", "MED_WOOD_BRACED", "MED_WOOD_FORT", "MED_WOOD_ROUGH" ],
+		"placeSound": "place_wood", "placePitch": 1.05,
+		"cost": { "base": 2, "cases": [
+			{ "bonuses": ["CHEAP_WOOD"], "value": 1 },
+			{ "bonuses": ["GREAT_FORESTS"], "value": 1 }
+		] },
+		"weight": { "base": 2 },
+		"windowApp": { "base": { "src": "armours", "x": 1, "y": 36 }, "HARD_WOOD": { "src": "armours", "x": 1, "y": 42 } },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 1, "y": 37 },
+				{ "src": "armours", "x": 1, "y": 38 },
+				{ "src": "armours", "x": 1, "y": 39 },
+				{ "src": "armours", "x": 1, "y": 40 },
+				{ "src": "armours", "x": 1, "y": 41 } ],
+			"HARD_WOOD": [
+				{ "src": "armours", "x": 1, "y": 43 },
+				{ "src": "armours", "x": 1, "y": 44 },
+				{ "src": "armours", "x": 1, "y": 45 },
+				{ "src": "armours", "x": 1, "y": 46 },
+				{ "src": "armours", "x": 1, "y": 47 }
+		] }
+	},
+	{
+		"name": "MED_WOOD_PLANKED_H", "deriveFrom": "MED_WOOD",
+		"placePitch": 1,
+		"windowApp": { "base": { "src": "armours", "x": 4, "y": 36 }, "HARD_WOOD": { "src": "armours", "x": 4, "y": 42 } },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 4, "y": 37 },
+				{ "src": "armours", "x": 4, "y": 38 },
+				{ "src": "armours", "x": 4, "y": 39 },
+				{ "src": "armours", "x": 4, "y": 40 },
+				{ "src": "armours", "x": 4, "y": 41 } ],
+			"HARD_WOOD": [
+				{ "src": "armours", "x": 4, "y": 43 },
+				{ "src": "armours", "x": 4, "y": 44 },
+				{ "src": "armours", "x": 4, "y": 45 },
+				{ "src": "armours", "x": 4, "y": 46 },
+				{ "src": "armours", "x": 4, "y": 47 }
+		] }
+	},
+	{
+		"name": "MED_WOOD_PLANKED_V", "deriveFrom": "MED_WOOD_PLANKED_H",
+		"windowApp": { "base": { "src": "armours", "x": 7, "y": 36 }, "HARD_WOOD": { "src": "armours", "x": 7, "y": 42 } },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 7, "y": 37 },
+				{ "src": "armours", "x": 7, "y": 38 },
+				{ "src": "armours", "x": 7, "y": 39 },
+				{ "src": "armours", "x": 7, "y": 40 },
+				{ "src": "armours", "x": 7, "y": 41 } ],
+			"HARD_WOOD": [
+				{ "src": "armours", "x": 7, "y": 43 },
+				{ "src": "armours", "x": 7, "y": 44 },
+				{ "src": "armours", "x": 7, "y": 45 },
+				{ "src": "armours", "x": 7, "y": 46 },
+				{ "src": "armours", "x": 7, "y": 47 }
+		] }
+	},
+	{
+		"name": "MED_WOOD_BRACED", "deriveFrom": "MED_WOOD",
+		"placePitch": 0.95,
+		"windowApp": { "base": { "src": "armours", "x": 10, "y": 36 }, "HARD_WOOD": { "src": "armours", "x": 10, "y": 42 } },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 10, "y": 37 },
+				{ "src": "armours", "x": 10, "y": 38 },
+				{ "src": "armours", "x": 10, "y": 39 },
+				{ "src": "armours", "x": 10, "y": 40 },
+				{ "src": "armours", "x": 10, "y": 41 } ],
+			"HARD_WOOD": [
+				{ "src": "armours", "x": 10, "y": 43 },
+				{ "src": "armours", "x": 10, "y": 44 },
+				{ "src": "armours", "x": 10, "y": 45 },
+				{ "src": "armours", "x": 10, "y": 46 },
+				{ "src": "armours", "x": 10, "y": 47 }
+		] }
+	},
+	{
+		"name": "MED_WOOD_FORT", "deriveFrom": "MED_WOOD",
+		"placePitch": 0.97,
+		"windowApp": { "base": { "src": "armours", "x": 13, "y": 36 }, "HARD_WOOD": { "src": "armours", "x": 13, "y": 42 } },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 13, "y": 37 },
+				{ "src": "armours", "x": 13, "y": 38 },
+				{ "src": "armours", "x": 13, "y": 39 },
+				{ "src": "armours", "x": 13, "y": 40 },
+				{ "src": "armours", "x": 13, "y": 41 } ],
+			"HARD_WOOD": [
+				{ "src": "armours", "x": 13, "y": 43 },
+				{ "src": "armours", "x": 13, "y": 44 },
+				{ "src": "armours", "x": 13, "y": 45 },
+				{ "src": "armours", "x": 13, "y": 46 },
+				{ "src": "armours", "x": 13, "y": 47 }
+		] }
+	},
+	{
+		"name": "MED_WOOD_ROUGH", "deriveFrom": "MED_WOOD",
+		"placePitch": 0.93,
+		"windowApp": { "base": { "src": "armours", "x": 16, "y": 36 }, "HARD_WOOD": { "src": "armours", "x": 16, "y": 42 } },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 16, "y": 37 },
+				{ "src": "armours", "x": 16, "y": 38 },
+				{ "src": "armours", "x": 16, "y": 39 },
+				{ "src": "armours", "x": 16, "y": 40 },
+				{ "src": "armours", "x": 16, "y": 41 } ],
+			"HARD_WOOD": [
+				{ "src": "armours", "x": 16, "y": 43 },
+				{ "src": "armours", "x": 16, "y": 44 },
+				{ "src": "armours", "x": 16, "y": 45 },
+				{ "src": "armours", "x": 16, "y": 46 },
+				{ "src": "armours", "x": 16, "y": 47 }
+		] }
+	}
+]

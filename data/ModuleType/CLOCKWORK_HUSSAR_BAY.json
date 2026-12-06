@@ -1,0 +1,36 @@
+[
+    {
+        "name": "CLOCKWORK_HUSSAR_BAY",
+        "categories": ["AIRCRAFT"],
+        "required": "CLOCKWORK_HUSSARS",
+        "w": 3,
+        "h": 2,
+        "appearance": {
+            "src": "modules",
+            "interval": 250,
+            "frames": [
+                { "x": 26, "y": 24, "w": 3, "h": 2 },
+                { "x": 26, "y": 26, "w": 3, "h": 2 },
+            ]
+        },
+        "mask": { "x": 23, "y": 24 },
+        "hp": 300,
+        "fireHP": 100,
+        "moveDelay": 600,
+        "weight": 150,
+        "cost": 120,
+        "maintenanceCost": 1,
+        "quarters": 1,
+        "quartersType": "clockwork_hussar",
+        "hangarPositions": [
+            { "x": 1, "y": 1 }
+        ],
+        "leftDoors": [ 0, 1 ],
+        "rightDoors": [ 0, 1 ],
+        "canOccupy": [
+            { "x": 0, "y": 1 },
+            { "x": 1, "y": 1 },
+            { "x": 2, "y": 1 }
+        ],
+    }
+]

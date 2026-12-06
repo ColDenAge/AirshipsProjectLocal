@@ -1,0 +1,104 @@
+[
+    {
+        "name": "GUARDIAN_HEAD_U",
+		"collisionDamageReceivedMult": 0.1,
+        "categories": [],
+        "required": "MONSTERS",
+        "availableFor": ["LANDSHIP"],
+        "external": true,
+        "destroyedHP": 0,
+        "destroyEntireShipOnDestruction": true,
+        "destructionParticle": "stone_blocks",
+		"destructionParticleDensity": 2,
+        "w": 2,
+        "h": 10,
+        "appearance": {
+            "src": "monsters8",
+            "x": 52,
+            "y": 52,
+            "w": 2,
+            "h": 10
+        },
+        "externalAppearances": [
+            {
+                "x": -7,
+                "y": -6,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 48,
+                    "y": 0,
+                    "w": 16,
+                    "h": 16
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": -7,
+                "y": -6,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 48,
+                    "y": 0,
+                    "w": 16,
+                    "h": 16
+                }
+            }
+        ],
+        "hp": 10000,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 4000,
+        "cost": 8000,
+        "topOnly": true,
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "hasGenericDestructionFragments": false,
+        "armourType": "NONE",
+        "canOccupy": [],
+        "emitters": [
+            {
+                "x": 1,
+                "y": -6,
+                "type": "gu",
+                "emitProbability": 0.05
+            }
+        ],
+        "isWeapon": true,
+        "clip": 0,
+        "muzzleFlash": false,
+        "reload": 5000,
+        "inaccuracy": 0.0013,
+        "blastDmg": 200,
+        "blastSplashRadius": 40,
+        "directDmg": 60,
+        "muzzleCenterX": 1,
+        "muzzleCenterY": -6,
+        "muzzleLength": 0,
+        "optimumRange": 1500,
+        "shotSpeed": 0.28,
+        "fireArc": { "direction": "up", "degrees": 320 },
+        "weaponAppearance": {
+            "shot": { "src": "spritesheet", "x": 511, "y": 511, "w": 1, "h": 1 },
+            "shotEmitter": { "type": "gu", "emitProbability": 0.07 },
+            "hitExplosionSize": 4,
+            "missExplosionSize": 2,
+        },
+        "fireSound": {
+            "layers": [
+                {
+                    "variations": [ "magic" ],
+                    "volume": 4.5,
+                    "pitch": {
+                        "min": 0.7,
+                        "max": 0.8,
+                        "distance": [
+                            0, 1.1,
+                            3000, 0.8
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+]

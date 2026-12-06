@@ -1,0 +1,46 @@
+[
+    {
+        "name": "DEFAULT",
+        "sort": 0,
+        "useDifficultyLevelSetting": true,
+        "monsterNestDensity": 1,
+        "monsterNestIncomeMult": 1
+    },
+    {
+        "name": "NONE",
+        "sort": 10,
+        "useDifficultyLevelSetting": false,
+        "monsterNestDensity": 0,
+        "monsterNestIncomeMult": 1
+    },
+    {
+        "name": "SPARSE",
+        "sort": 20,
+        "useDifficultyLevelSetting": false,
+        "monsterNestDensity": 0.2,
+        "monsterNestIncomeMult": {
+            "base": 0.9,
+            "QUIET_AGE": 0.5,
+        },
+    },
+    {
+        "name": "FREQUENT",
+        "sort": 30,
+        "useDifficultyLevelSetting": false,
+        "monsterNestDensity": 0.55,
+        "monsterNestIncomeMult": {
+            "base": 1.2,
+            "QUIET_AGE": 0.7,
+        },
+    },
+    {
+        "name": "OMNIPRESENT",
+        "sort": 40,
+        "useDifficultyLevelSetting": false,
+        "monsterNestDensity": 2,
+        "monsterNestIncomeMult": {
+            "base": 2,
+            "QUIET_AGE": 1,
+        },
+    }
+]

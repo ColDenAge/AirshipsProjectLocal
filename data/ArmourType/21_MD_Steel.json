@@ -1,0 +1,316 @@
+[
+	{
+		"name": "MED_STEEL_HIDDEN", "deriveFrom": "LT_STEEL_HIDDEN",
+		"hp": { "base": 60, "multipliers": { "GRACILE": 0.25, "FORGE_MAIDEN_HERO": 1.3, "HAMMER": 1.75 } },
+		"blastDmgAbsorb": { "base": 22, "multipliers": { "STURDY_SHELLS": 1.3, "SHAPED_HULLS": 1.5 } },
+		"penDmgAbsorb": { "base": 8 },
+		"smallHitSound": { "layers": [ {
+			"variations": [ "hit_metal_solid_1", "hit_metal_solid_2", "hit_metal_solid_3", "hit_metal_solid_4" ],
+			"volume": { "min": 0.3, "max": 0.4 }, "pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "hit_metal_solid_1", "hit_metal_solid_2", "hit_metal_solid_3", "hit_metal_solid_4" ],
+			"volume": { "min": 0.7, "max": 1.0 }, "pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_metal_solid_1", "hit_metal_solid_2", "hit_metal_solid_3", "hit_metal_solid_4" ],
+			"volume": { "min": 1.5, "max": 2.4 }, "pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	},
+	{
+		"name": "MED_STEEL_CENTERED", "deriveFrom": "MED_STEEL_HIDDEN",
+		"hidden": false, "sort": 45,
+		"variants": [ "MED_STEEL", "MED_STEEL_HEX", "MED_STEEL_SCRAP", "MED_STEEL_RIVET_H", "MED_STEEL_RIVET_V", "MED_STEEL_BARRED_V" ],
+		"required": "MEDIUM_STEEL_ARMOUR",
+		"placeSound": "place_metal", "placePitch": 1,
+        "cost": { "base": 6, "deltas": { "DEEP_MINES": -2 }, "multipliers": { "CHEAP_STEEL": 0.5 } },
+		"weight": { "base": 10, "RETICULATED_PLATING": 7 },
+		"windowApp": { "base": { "src": "armours", "x": 1, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 1, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 1, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 1, "y": 1 },
+				{ "src": "armours", "x": 1, "y": 2 },
+				{ "src": "armours", "x": 1, "y": 3 },
+				{ "src": "armours", "x": 1, "y": 4 },
+				{ "src": "armours", "x": 1, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 1, "y": 7 },
+				{ "src": "armours", "x": 1, "y": 8 },
+				{ "src": "armours", "x": 1, "y": 9 },
+				{ "src": "armours", "x": 1, "y": 10 },
+				{ "src": "armours", "x": 1, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 1, "y": 13 },
+				{ "src": "armours", "x": 1, "y": 14 },
+				{ "src": "armours", "x": 1, "y": 15 },
+				{ "src": "armours", "x": 1, "y": 16 },
+				{ "src": "armours", "x": 1, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL", "deriveFrom": "MED_STEEL_CENTERED",
+		"windowApp": { "base": { "src": "armours", "x": 4, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 4, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 4, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 4, "y": 1 },
+				{ "src": "armours", "x": 4, "y": 2 },
+				{ "src": "armours", "x": 4, "y": 3 },
+				{ "src": "armours", "x": 4, "y": 4 },
+				{ "src": "armours", "x": 4, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 4, "y": 7 },
+				{ "src": "armours", "x": 4, "y": 8 },
+				{ "src": "armours", "x": 4, "y": 9 },
+				{ "src": "armours", "x": 4, "y": 10 },
+				{ "src": "armours", "x": 4, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 4, "y": 13 },
+				{ "src": "armours", "x": 4, "y": 14 },
+				{ "src": "armours", "x": 4, "y": 15 },
+				{ "src": "armours", "x": 4, "y": 16 },
+				{ "src": "armours", "x": 4, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_HEX", "deriveFrom": "MED_STEEL", "hidden": false,
+		"windowApp": { "base": { "src": "armours", "x": 7, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 7, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 7, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 7, "y": 1 },
+				{ "src": "armours", "x": 7, "y": 2 },
+				{ "src": "armours", "x": 7, "y": 3 },
+				{ "src": "armours", "x": 7, "y": 4 },
+				{ "src": "armours", "x": 7, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 7, "y": 7 },
+				{ "src": "armours", "x": 7, "y": 8 },
+				{ "src": "armours", "x": 7, "y": 9 },
+				{ "src": "armours", "x": 7, "y": 10 },
+				{ "src": "armours", "x": 7, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 7, "y": 13 },
+				{ "src": "armours", "x": 7, "y": 14 },
+				{ "src": "armours", "x": 7, "y": 15 },
+				{ "src": "armours", "x": 7, "y": 16 },
+				{ "src": "armours", "x": 7, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_HEX_TWIN", "deriveFrom": "MED_STEEL", "hidden": true,
+		"placePitch": 0.97,
+		"windowApp": { "base": { "src": "armours", "x": 10, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 10, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 10, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 10, "y": 1 },
+				{ "src": "armours", "x": 10, "y": 2 },
+				{ "src": "armours", "x": 10, "y": 3 },
+				{ "src": "armours", "x": 10, "y": 4 },
+				{ "src": "armours", "x": 10, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 10, "y": 7 },
+				{ "src": "armours", "x": 10, "y": 8 },
+				{ "src": "armours", "x": 10, "y": 9 },
+				{ "src": "armours", "x": 10, "y": 10 },
+				{ "src": "armours", "x": 10, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 10, "y": 13 },
+				{ "src": "armours", "x": 10, "y": 14 },
+				{ "src": "armours", "x": 10, "y": 15 },
+				{ "src": "armours", "x": 10, "y": 16 },
+				{ "src": "armours", "x": 10, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_LAYERED_H", "deriveFrom": "MED_STEEL", "hidden": true,
+		"placePitch": 1.03,
+		"windowApp": { "base": { "src": "armours", "x": 13, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 13, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 13, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 13, "y": 1 },
+				{ "src": "armours", "x": 13, "y": 2 },
+				{ "src": "armours", "x": 13, "y": 3 },
+				{ "src": "armours", "x": 13, "y": 4 },
+				{ "src": "armours", "x": 13, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 13, "y": 7 },
+				{ "src": "armours", "x": 13, "y": 8 },
+				{ "src": "armours", "x": 13, "y": 9 },
+				{ "src": "armours", "x": 13, "y": 10 },
+				{ "src": "armours", "x": 13, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 13, "y": 13 },
+				{ "src": "armours", "x": 13, "y": 14 },
+				{ "src": "armours", "x": 13, "y": 15 },
+				{ "src": "armours", "x": 13, "y": 16 },
+				{ "src": "armours", "x": 13, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_LAYERED_V", "deriveFrom": "MED_STEEL_LAYERED_H", "hidden": true,
+		"windowApp": { "base": { "src": "armours", "x": 16, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 16, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 16, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 16, "y": 1 },
+				{ "src": "armours", "x": 16, "y": 2 },
+				{ "src": "armours", "x": 16, "y": 3 },
+				{ "src": "armours", "x": 16, "y": 4 },
+				{ "src": "armours", "x": 16, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 16, "y": 7 },
+				{ "src": "armours", "x": 16, "y": 8 },
+				{ "src": "armours", "x": 16, "y": 9 },
+				{ "src": "armours", "x": 16, "y": 10 },
+				{ "src": "armours", "x": 16, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 16, "y": 13 },
+				{ "src": "armours", "x": 16, "y": 14 },
+				{ "src": "armours", "x": 16, "y": 15 },
+				{ "src": "armours", "x": 16, "y": 16 },
+				{ "src": "armours", "x": 16, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_SCRAP", "deriveFrom": "MED_STEEL_LAYERED_H", "hidden": false,
+		"windowApp": { "base": { "src": "armours", "x": 19, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 19, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 19, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 19, "y": 1 },
+				{ "src": "armours", "x": 19, "y": 2 },
+				{ "src": "armours", "x": 19, "y": 3 },
+				{ "src": "armours", "x": 19, "y": 4 },
+				{ "src": "armours", "x": 19, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 19, "y": 7 },
+				{ "src": "armours", "x": 19, "y": 8 },
+				{ "src": "armours", "x": 19, "y": 9 },
+				{ "src": "armours", "x": 19, "y": 10 },
+				{ "src": "armours", "x": 19, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 19, "y": 13 },
+				{ "src": "armours", "x": 19, "y": 14 },
+				{ "src": "armours", "x": 19, "y": 15 },
+				{ "src": "armours", "x": 19, "y": 16 },
+				{ "src": "armours", "x": 19, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_RIVET_H", "deriveFrom": "MED_STEEL", "hidden": false,
+		"placePitch": 0.9,
+		"windowApp": { "base": { "src": "armours", "x": 22, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 22, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 22, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 22, "y": 1 },
+				{ "src": "armours", "x": 22, "y": 2 },
+				{ "src": "armours", "x": 22, "y": 3 },
+				{ "src": "armours", "x": 22, "y": 4 },
+				{ "src": "armours", "x": 22, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 22, "y": 7 },
+				{ "src": "armours", "x": 22, "y": 8 },
+				{ "src": "armours", "x": 22, "y": 9 },
+				{ "src": "armours", "x": 22, "y": 10 },
+				{ "src": "armours", "x": 22, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 22, "y": 13 },
+				{ "src": "armours", "x": 22, "y": 14 },
+				{ "src": "armours", "x": 22, "y": 15 },
+				{ "src": "armours", "x": 22, "y": 16 },
+				{ "src": "armours", "x": 22, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_RIVET_V", "deriveFrom": "MED_STEEL_RIVET_H",
+		"windowApp": { "base": { "src": "armours", "x": 25, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 25, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 25, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 25, "y": 1 },
+				{ "src": "armours", "x": 25, "y": 2 },
+				{ "src": "armours", "x": 25, "y": 3 },
+				{ "src": "armours", "x": 25, "y": 4 },
+				{ "src": "armours", "x": 25, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 25, "y": 7 },
+				{ "src": "armours", "x": 25, "y": 8 },
+				{ "src": "armours", "x": 25, "y": 9 },
+				{ "src": "armours", "x": 25, "y": 10 },
+				{ "src": "armours", "x": 25, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 25, "y": 13 },
+				{ "src": "armours", "x": 25, "y": 14 },
+				{ "src": "armours", "x": 25, "y": 15 },
+				{ "src": "armours", "x": 25, "y": 16 },
+				{ "src": "armours", "x": 25, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_RIVET_C", "deriveFrom": "MED_STEEL_RIVET_H", "hidden": true,
+		"windowApp": { "base": { "src": "armours", "x": 28, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 28, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 28, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 28, "y": 1 },
+				{ "src": "armours", "x": 28, "y": 2 },
+				{ "src": "armours", "x": 28, "y": 3 },
+				{ "src": "armours", "x": 28, "y": 4 },
+				{ "src": "armours", "x": 28, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 28, "y": 7 },
+				{ "src": "armours", "x": 28, "y": 8 },
+				{ "src": "armours", "x": 28, "y": 9 },
+				{ "src": "armours", "x": 28, "y": 10 },
+				{ "src": "armours", "x": 28, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 28, "y": 13 },
+				{ "src": "armours", "x": 28, "y": 14 },
+				{ "src": "armours", "x": 28, "y": 15 },
+				{ "src": "armours", "x": 28, "y": 16 },
+				{ "src": "armours", "x": 28, "y": 17 } ] }
+		] }
+	},
+	{
+		"name": "MED_STEEL_BARRED_V", "deriveFrom": "MED_STEEL", "hidden": false,
+		"placePitch": 0.85,
+		"windowApp": { "base": { "src": "armours", "x": 31, "y": 0 }, "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": { "src": "armours", "x": 31, "y": 6 } },
+			{ "bonuses": ["SHAPED_HULLS"], "value": { "src": "armours", "x": 31, "y": 12 } }
+		] },
+		"damagedApps": { "base": [
+				{ "src": "armours", "x": 31, "y": 1 },
+				{ "src": "armours", "x": 31, "y": 2 },
+				{ "src": "armours", "x": 31, "y": 3 },
+				{ "src": "armours", "x": 31, "y": 4 },
+				{ "src": "armours", "x": 31, "y": 5 } ], "cases": [
+			{ "bonuses": ["RETICULATED_PLATING"], "value": [
+				{ "src": "armours", "x": 31, "y": 7 },
+				{ "src": "armours", "x": 31, "y": 8 },
+				{ "src": "armours", "x": 31, "y": 9 },
+				{ "src": "armours", "x": 31, "y": 10 },
+				{ "src": "armours", "x": 31, "y": 11 } ] },
+			{ "bonuses": ["SHAPED_HULLS"], "value": [
+				{ "src": "armours", "x": 31, "y": 13 },
+				{ "src": "armours", "x": 31, "y": 14 },
+				{ "src": "armours", "x": 31, "y": 15 },
+				{ "src": "armours", "x": 31, "y": 16 },
+				{ "src": "armours", "x": 31, "y": 17 } ] }
+		] }
+	}
+]

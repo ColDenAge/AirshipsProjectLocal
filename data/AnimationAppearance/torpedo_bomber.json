@@ -1,0 +1,61 @@
+[
+    {
+        "name": "torpedo_bomber",
+        "bundle": "torpedo_bomber",
+        "spritesheet": "spritesheet",
+        "images": [
+            {
+                "part": "body",
+                "side": "RIGHT",
+                "x": 544,
+                "y": 699,
+                "w": 80,
+                "h": 30
+            },
+            {
+                "part": "body",
+                "side": "LEFT",
+                "x": 544,
+                "y": 699,
+                "w": 80,
+                "h": 30,
+                "flipped": true
+            },
+            {
+                "part": "damagedBody",
+                "side": "RIGHT",
+                "x": 624,
+                "y": 699,
+                "w": 80,
+                "h": 30,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 74,
+                        "y": 8,
+                        "scale": 2.3
+                    }
+                ]
+            },
+            {
+                "part": "damagedBody",
+                "side": "LEFT",
+                "x": 624,
+                "y": 699,
+                "w": 80,
+                "h": 30,
+                "flipped": true,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 6,
+                        "y": 8,
+                        "scale": 2.3
+                    }
+                ]
+            }
+        ]
+    }
+]

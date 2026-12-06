@@ -1,0 +1,490 @@
+[
+	{
+		"name": "smokescreen",
+		"endClr": {
+			"a": 0,
+			"b": 200,
+			"g": 210,
+			"r": 210
+		},
+		"endSize": 100,
+		"grav": -0.003,
+		"lit": true,
+		"maxDx": 0.01,
+		"maxDy": 0.01,
+		"maxLifespan": 6000,
+		"minDx": -0.01,
+		"minDy": -0.01,
+		"minLifespan": 3000,
+		"accumulates": false,
+		"offset": 10,
+		"pictureType": "SMOKE",
+		"startClr": {
+			"a": 180,
+			"b": 80,
+			"g": 80,
+			"r": 80
+		},
+		"startSize": 40,
+		"tintEndClr": {
+			"a": 0,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"tintStartClr": {
+			"a": 200,
+			"b": 200,
+			"g": 200,
+			"r": 200
+		},
+		"windMult": 0.5
+	},
+    {
+		"name": "gain_spark",
+		"endClr": {
+			"a": 255,
+			"b": 30,
+			"g": 180,
+			"r": 180
+		},
+		"endSize": 1,
+		"grav": -0.03,
+		"lightClr": {
+			"a": 255,
+			"b": 100,
+			"g": 255,
+			"r": 255
+		},
+		"lightRadius": 30,
+		"lit": false,
+		"maxDx": 0,
+		"maxDy": 0,
+		"maxLifespan": 500,
+		"minDx": 0,
+		"minDy": -1,
+		"minLifespan": 100,
+		"offset": 0,
+		"startClr": {
+			"a": 255,
+			"b": 180,
+			"g": 245,
+			"r": 245
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "blinding_glimmer",
+		"endClr": {
+			"a": 0,
+			"b": 60,
+			"g": 0,
+			"r": 160
+		},
+		"endSize": 3,
+		"grav": 0,
+		"lightClr": {
+			"a": 255,
+			"b": 90,
+			"g": 50,
+			"r": 210
+		},
+		"lightRadius": 30,
+		"lit": false,
+		"maxDx": 0,
+		"maxDy": 0,
+		"maxLifespan": 500,
+		"minDx": 0,
+		"minDy": 0,
+		"minLifespan": 300,
+		"offset": 7,
+		"startClr": {
+			"a": 200,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 1,
+		"windMult": 0
+	},
+	{
+		"name": "crosswinds",
+		"endClr": {
+			"a": 100,
+			"b": 220,
+			"g": 220,
+			"r": 220
+		},
+		"endSize": 2,
+		"grav": 0,
+		"lit": false,
+		"maxDx": 3,
+		"maxDy": 1,
+		"maxLifespan": 1000,
+		"minDx": -3,
+		"minDy": -1,
+		"minLifespan": 600,
+		"offset": 12,
+		"startClr": {
+			"a": 255,
+			"b": 220,
+			"g": 220,
+			"r": 220
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "crosswinds_2",
+		"endClr": {
+			"a": 100,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"endSize": 2,
+		"grav": 0,
+		"lit": false,
+		"maxDx": 3,
+		"maxDy": 1,
+		"maxLifespan": 1000,
+		"minDx": -3,
+		"minDy": -1,
+		"minLifespan": 600,
+		"offset": 12,
+		"startClr": {
+			"a": 255,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "ltr_wind",
+		"endClr": {
+			"a": 100,
+			"b": 220,
+			"g": 220,
+			"r": 220
+		},
+		"endSize": 2,
+		"grav": 0,
+		"lit": false,
+		"maxDx": 1.5,
+		"maxDy": 0.1,
+		"maxLifespan": 2000,
+		"minDx": 1,
+		"minDy": -0.1,
+		"minLifespan": 1500,
+		"offset": 12,
+		"startClr": {
+			"a": 255,
+			"b": 220,
+			"g": 220,
+			"r": 220
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "rtl_wind",
+		"endClr": {
+			"a": 100,
+			"b": 220,
+			"g": 220,
+			"r": 220
+		},
+		"endSize": 2,
+		"grav": 0,
+		"lit": false,
+		"maxDx": -1.5,
+		"maxDy": 0.1,
+		"maxLifespan": 2000,
+		"minDx": -1,
+		"minDy": -0.1,
+		"minLifespan": 1500,
+		"offset": 12,
+		"startClr": {
+			"a": 255,
+			"b": 220,
+			"g": 220,
+			"r": 220
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "ltr_wind_2",
+		"endClr": {
+			"a": 100,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"endSize": 2,
+		"grav": 0,
+		"lit": false,
+		"maxDx": 1.5,
+		"maxDy": 0.1,
+		"maxLifespan": 2000,
+		"minDx": 1,
+		"minDy": -0.1,
+		"minLifespan": 1500,
+		"offset": 12,
+		"startClr": {
+			"a": 255,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "rtl_wind_2",
+		"endClr": {
+			"a": 100,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"endSize": 2,
+		"grav": 0,
+		"lit": false,
+		"maxDx": -1.5,
+		"maxDy": 0.1,
+		"maxLifespan": 2000,
+		"minDx": -1,
+		"minDy": -0.1,
+		"minLifespan": 1500,
+		"offset": 12,
+		"startClr": {
+			"a": 255,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 2,
+		"windMult": 0
+	},
+	{
+		"name": "paralysis_spark",
+		"endClr": {
+			"a": 100,
+			"b": 200,
+			"g": 200,
+			"r": 200
+		},
+		"endSize": 1,
+		"grav": 0.03,
+		"lit": false,
+		"maxDx": 0.5,
+		"maxDy": 0.5,
+		"maxLifespan": 500,
+		"minDx": -0.5,
+		"minDy": -0.5,
+		"minLifespan": 100,
+		"offset": 3,
+		"startClr": {
+			"a": 255,
+			"b": 200,
+			"g": 200,
+			"r": 200
+		},
+		"startSize": 3,
+		"windMult": 0
+	},
+	{
+		"name": "fear_spark",
+		"endClr": {
+			"a": 100,
+			"b": 96,
+			"g": 160,
+			"r": 135
+		},
+		"endSize": 1,
+		"grav": 0.03,
+		"lit": false,
+		"maxDx": 0.5,
+		"maxDy": 0.5,
+		"maxLifespan": 500,
+		"minDx": -0.5,
+		"minDy": -0.5,
+		"minLifespan": 100,
+		"offset": 3,
+		"startClr": {
+			"a": 255,
+			"b": 96,
+			"g": 160,
+			"r": 135
+		},
+		"startSize": 3,
+		"windMult": 0
+	},
+	{
+		"name": "hold_on_spark",
+		"endClr": {
+			"a": 255,
+			"b": 30,
+			"g": 180,
+			"r": 180
+		},
+		"endSize": 1,
+		"grav": -0.03,
+		"lightClr": {
+			"a": 255,
+			"b": 50,
+			"g": 128,
+			"r": 128
+		},
+		"lightRadius": 60,
+		"lit": false,
+		"maxDx": 0,
+		"maxDy": 0,
+		"maxLifespan": 1000,
+		"minDx": 0,
+		"minDy": -1,
+		"minLifespan": 200,
+		"offset": 0,
+		"startClr": {
+			"a": 255,
+			"b": 180,
+			"g": 245,
+			"r": 245
+		},
+		"startSize": 3,
+		"windMult": 0
+	},
+	{
+		"endClr": {
+			"a": 0,
+			"b": 45,
+			"g": 63,
+			"r": 97
+		},
+		"endSize": 30,
+		"grav": 0.0016,
+		"lit": false,
+		"maxDx": 0.5,
+		"maxDy": -0.3,
+		"maxLifespan": 3000,
+		"minDx": -0.5,
+		"minDy": -0.6,
+		"minLifespan": 400,
+		"name": "earthquake",
+		"offset": 5,
+		"startClr": {
+			"a": 255,
+			"b": 27,
+			"g": 66,
+			"r": 123
+		},
+		"startSize": 5,
+		"windMult": 0.2
+	},
+	{
+		"name": "earthquakeMagic",
+		"endClr": {
+			"a": 0,
+			"b": 60,
+			"g": 0,
+			"r": 160
+		},
+		"endSize": 3,
+		"grav": -0.03,
+		"lightClr": {
+			"a": 255,
+			"b": 90,
+			"g": 50,
+			"r": 210
+		},
+		"lightRadius": 30,
+		"lit": false,
+		"maxDx": 0,
+		"maxDy": -0.1,
+		"maxLifespan": 5000,
+		"minDx": 0,
+		"minDy": -1,
+		"minLifespan": 1000,
+		"offset": 7,
+		"startClr": {
+			"a": 200,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 1,
+		"windMult": 0
+	},
+	{
+		"name": "crashZoneMagic",
+		"endClr": {
+			"a": 0,
+			"b": 60,
+			"g": 0,
+			"r": 160
+		},
+		"endSize": 1,
+		"grav": 0.07,
+		"lightClr": {
+			"a": 255,
+			"b": 90,
+			"g": 50,
+			"r": 210
+		},
+		"lightRadius": 30,
+		"lit": false,
+		"maxDx": 0,
+		"maxDy": -0.1,
+		"maxLifespan": 3000,
+		"minDx": 0,
+		"minDy": -0.1,
+		"minLifespan": 1000,
+		"offset": 7,
+		"startClr": {
+			"a": 200,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 1,
+		"windMult": 0
+	},
+	{
+		"name": "crashZoneMagicHalfStrength",
+		"endClr": {
+			"a": 0,
+			"b": 60,
+			"g": 0,
+			"r": 160
+		},
+		"endSize": 1,
+		"grav": 0.07,
+		"lightClr": {
+			"a": 255,
+			"b": 45,
+			"g": 25,
+			"r": 157
+		},
+		"lightRadius": 20,
+		"lit": false,
+		"maxDx": 0,
+		"maxDy": -0.1,
+		"maxLifespan": 3000,
+		"minDx": 0,
+		"minDy": -0.1,
+		"minLifespan": 1000,
+		"offset": 7,
+		"startClr": {
+			"a": 200,
+			"b": 255,
+			"g": 255,
+			"r": 255
+		},
+		"startSize": 1,
+		"windMult": 0
+	},
+]

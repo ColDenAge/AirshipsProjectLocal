@@ -1,0 +1,30 @@
+[
+	{
+		"name": "OBSERVATION_DOME",
+		"categories": ["COMMAND_AND_CREW"], "sort": 500,
+		"required": "COMMAND_CENTRES",
+		"w": 4, "h": 2,
+        "appearance": {
+			"src": "spritesheet", "x": 44, "y": 59, "w": 4, "h": 2
+		},
+		"mask": { "x": 44, "y": 61 },
+        "externalAppearances": [{
+			"x": 1, "y": 0,
+			"appearance": { "src": "spritesheet", "x": 41, "y": 59, "w": 2, "h": 2 }
+		}],
+		"externalSubColor": { "r": 88, "g": 92, "b": 96 },
+		"drawExternalsBelowDecals": true,
+		"topOnly": true, "frontOnly": true, "backOnly": true,
+		"moveDelay": 600,
+		"hp": 160,
+		"fireHP": 40,
+		"weight": 40,
+		"cost": 70,
+        "accuracyBonus": { "base": 0.15, "doesNotStackWith": ["CROWS_NEST"] },
+		"crew": 2, "recommendedCrew": 2,
+		"canOccupy": [
+            { "x": 1, "y": 1 },
+            { "x": 2, "y": 1 },
+		]
+	}
+]

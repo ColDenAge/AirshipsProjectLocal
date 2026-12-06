@@ -1,0 +1,325 @@
+[
+    {
+        "name": "GIANT_LAND_ANEMONE",
+        "categories": [],
+        "requires": "MONSTERS",
+        "preventsBoarding": true,
+        "instantlyDestroyed": true,
+        "canParticlesStick": false,
+        "createsExceptionalCombatEventAfterMs": 5000,
+        "armourType": "NONE",
+        "w": 61,
+        "h": 42,
+        "appearance": {
+            "src": "monsters13",
+            "x": 2,
+            "y": 16,
+            "w": 61,
+            "h": 42
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters13",
+                    "x": 2,
+                    "y": 16,
+                    "w": 61,
+                    "h": 42
+                }
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters13-damaged",
+                    "x": 2,
+                    "y": 16,
+                    "w": 61,
+                    "h": 42
+                }
+            }
+        ],
+        "damagedEmitters": [
+            {
+                "x": 26.75,
+                "y": 22.75,
+                "type": "anemone_ichor",
+                "emitProbability": 0.005
+            },
+            {
+                "x": 14.9,
+                "y": 34,
+                "type": "anemone_ichor",
+                "emitProbability": 0.005
+            },
+            {
+                "x": 8.2,
+                "y": 25.25,
+                "type": "anemone_ichor",
+                "emitProbability": 0.005
+            },
+            {
+                "x": 39.5,
+                "y": 30.5,
+                "type": "anemone_ichor",
+                "emitProbability": 0.005
+            },
+            {
+                "x": 48.9,
+                "y": 28.3,
+                "type": "anemone_ichor",
+                "emitProbability": 0.005
+            },
+        ],
+        "hitParticle": "anemone_ichor_hit",
+        "mask": {
+            "x": 2,
+            "y": 16
+        },
+        "hp": 28000,
+        "collisionDamageReceivedMult": 0.8,
+        "preventsSurrender": true,
+        "hardness": 0.15,
+        "fireHP": 0,
+        "external": true,
+        "destroyedHP": 0,
+        "hasGenericDestructionFragments": false,
+        "fragmentsDensity": 0.3,
+        "destructionParticle": "anemone_ichor_death",
+		"destructionParticleDensity": 1.7,
+        "moveDelay": 10000,
+        "weight": 5000,
+        "cost": 5000,
+        "bottomOnly": true,
+        "canOccupy": [],
+        "command": 10,
+        "countsAsActiveCrew": true,
+        "destructionSound": {
+            "layers": [
+                {
+                    "variations": [ "squid_death0" ],
+                    "volume": 8.0
+                }
+            ]
+        },
+        "tentacleFans": [
+            {
+                "number": 17,
+                "seed": 40823,
+                "startDegrees": 215,
+                "endDegrees": 325,
+                "centerX": 480,
+                "centerY": 580,
+                "jitterX": 20,
+                "jitterY": 10,
+                "tentacleAngleJitterDegrees": 10,
+                "sizeMultMin": 0.75,
+                "sizeMultMax": 1,
+                "distMin": 540,
+                "distMax": 580,
+                "tentacle": {
+                    "numSegments": 150,
+                    "baseAngle": 4.7,
+                    "baseXOffset": 20,
+                    "baseYOffset": 6,
+                    "baseStiffness": 0.95,
+                    "tipStiffness": 0.9,
+                    "baseLength": 80,
+                    "tipLength": 30,
+                    "baseWidth": 80,
+                    "tipWidth": 30,
+                    "speed": 0.15,
+                    "snatchesCrew": false,
+                    "mouthXOffset": 0,
+                    "mouthYOffset": 3,
+                    "attacksHull": true,
+                    "attackPenDmg": 100,
+                    "attackBlastDmg": 50,
+                    "wavesAround": true,
+                    "suckerDirection": false,
+                    "segmentImg": { "src": "monsters13", "x": 16, "y": 16, "w": 80, "h": 80 },
+                    "segmentImgVerticallyFlipped": { "src": "monsters13", "x": 16, "y": 16, "w": 80, "h": 80 },
+                    "segmentImgOverrides": [
+                        {
+                            "index": 0,
+                            "img": { "src": "monsters13", "x": 144, "y": 16, "w": 80, "h": 80, "flipped": false },
+                            "imgVerticallyFlipped": { "src": "monsters13", "x": 144, "y": 16, "w": 80, "h": 80, "flipped": false }
+                        },
+                        {
+                            "index": 99,
+                            "img": { "src": "monsters13", "x": 64, "y": 16, "w": 80, "h": 80, "flipped": false },
+                            "imgVerticallyFlipped": { "src": "monsters13", "x": 64, "y": 16, "w": 80, "h": 80, "flipped": false }
+                        }
+                    ],
+                    "imgLength": 60,
+                    "minNextTargetPause": 300,
+                    "maxNextTargetPause": 800,
+                    "snatchSound": {
+                        "layers": [
+                            {
+                                "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+                                "volume": { "min": 1.2, "max": 1.5 },
+                                "pitch": { "min": 0.8, "max": 1.25 }
+                            }
+                        ]
+                    },
+                    "attackSound": {
+                        "layers": [
+                            {
+                                "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+                                "volume": { "min": 3, "max": 4 },
+                                "pitch": { "min": 0.8, "max": 1.25 }
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "number": 22,
+                "seed": 919,
+                "startDegrees": 215,
+                "endDegrees": 325,
+                "centerX": 480,
+                "centerY": 580,
+                "jitterX": 20,
+                "jitterY": 20,
+                "tentacleAngleJitterDegrees": 30,
+                "sizeMultMin": 0.25,
+                "sizeMultMax": 0.75,
+                "distMin": 520,
+                "distMax": 560,
+                "tentacle": {
+                    "numSegments": 50,
+                    "baseAngle": 4.7,
+                    "baseXOffset": 20,
+                    "baseYOffset": 6,
+                    "baseStiffness": 0.95,
+                    "tipStiffness": 0.83,
+                    "baseLength": 80,
+                    "tipLength": 30,
+                    "baseWidth": 80,
+                    "tipWidth": 30,
+                    "speed": 0.3,
+                    "snatchesCrew": false,
+                    "mouthXOffset": 0,
+                    "mouthYOffset": 3,
+                    "attacksHull": true,
+                    "attackPenDmg": 20,
+                    "attackBlastDmg": 10,
+                    "wavesAround": true,
+                    "suckerDirection": false,
+                    "segmentImg": { "src": "monsters13", "x": 16, "y": 16, "w": 80, "h": 80 },
+                    "segmentImgVerticallyFlipped": { "src": "monsters13", "x": 16, "y": 16, "w": 80, "h": 80 },
+                    "segmentImgOverrides": [
+                        {
+                            "index": 0,
+                            "img": { "src": "monsters13", "x": 144, "y": 16, "w": 80, "h": 80, "flipped": false },
+                            "imgVerticallyFlipped": { "src": "monsters13", "x": 144, "y": 16, "w": 80, "h": 80, "flipped": false }
+                        },
+                        {
+                            "index": 49,
+                            "img": { "src": "monsters13", "x": 64, "y": 16, "w": 80, "h": 80, "flipped": false },
+                            "imgVerticallyFlipped": { "src": "monsters13", "x": 64, "y": 16, "w": 80, "h": 80, "flipped": false }
+                        }
+                    ],
+                    "imgLength": 60,
+                    "minNextTargetPause": 100,
+                    "maxNextTargetPause": 300,
+                    "snatchSound": {
+                        "layers": [
+                            {
+                                "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+                                "volume": { "min": 1.2, "max": 1.5 },
+                                "pitch": { "min": 0.8, "max": 1.25 }
+                            }
+                        ]
+                    },
+                    "attackSound": {
+                        "layers": [
+                            {
+                                "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+                                "volume": { "min": 3, "max": 4 },
+                                "pitch": { "min": 0.8, "max": 1.25 }
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "number": 66,
+                "seed": 314159,
+                "startDegrees": 215,
+                "endDegrees": 325,
+                "centerX": 480,
+                "centerY": 580,
+                "jitterX": 20,
+                "jitterY": 20,
+                "tentacleAngleJitterDegrees": 60,
+                "sizeMultMin": 0.2,
+                "sizeMultMax": 0.7,
+                "distMin": 490,
+                "distMax": 550,
+                "tentacle": {
+                    "numSegments": 30,
+                    "baseAngle": 4.7,
+                    "baseXOffset": 20,
+                    "baseYOffset": 6,
+                    "baseStiffness": 0.95,
+                    "tipStiffness": 0.83,
+                    "baseLength": 80,
+                    "tipLength": 30,
+                    "baseWidth": 80,
+                    "tipWidth": 30,
+                    "speed": 0.3,
+                    "snatchesCrew": false,
+                    "mouthXOffset": 0,
+                    "mouthYOffset": 3,
+                    "attacksHull": false,
+                    "attackPenDmg": 20,
+                    "attackBlastDmg": 10,
+                    "wavesAround": true,
+                    "suckerDirection": false,
+                    "segmentImg": { "src": "monsters13", "x": 16, "y": 16, "w": 80, "h": 80 },
+                    "segmentImgVerticallyFlipped": { "src": "monsters13", "x": 16, "y": 16, "w": 80, "h": 80 },
+                    "segmentImgOverrides": [
+                        {
+                            "index": 0,
+                            "img": { "src": "monsters13", "x": 144, "y": 16, "w": 80, "h": 80, "flipped": false },
+                            "imgVerticallyFlipped": { "src": "monsters13", "x": 144, "y": 16, "w": 80, "h": 80, "flipped": false }
+                        },
+                        {
+                            "index": 29,
+                            "img": { "src": "monsters13", "x": 64, "y": 16, "w": 80, "h": 80, "flipped": false },
+                            "imgVerticallyFlipped": { "src": "monsters13", "x": 64, "y": 16, "w": 80, "h": 80, "flipped": false }
+                        }
+                    ],
+                    "imgLength": 60,
+                    "minNextTargetPause": 100,
+                    "maxNextTargetPause": 300,
+                    "snatchSound": {
+                        "layers": [
+                            {
+                                "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+                                "volume": { "min": 1.2, "max": 1.5 },
+                                "pitch": { "min": 0.8, "max": 1.25 }
+                            }
+                        ]
+                    },
+                    "attackSound": {
+                        "layers": [
+                            {
+                                "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+                                "volume": { "min": 3, "max": 4 },
+                                "pitch": { "min": 0.8, "max": 1.25 }
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,2271 @@
+{
+    "aircraftMode": "NORMAL",
+    "assignJobsMs": 300,
+    "boardExitTargetCache": -1,
+    "boarderCanDoPathingIndex": 0,
+    "boarders": [],
+    "braking": 0,
+    "canDoPathingIndex": 0,
+    "captured": false,
+    "carrying": [],
+    "chunkSubIDCounter": 1,
+    "combatStats": [],
+    "commandPoints": 23200,
+    "constructionBonuses": [
+        "BUZZSAW",
+        "CANNONS",
+        "CONQUEST",
+        "EXTRA_INCOME",
+        "HEAVY_CANNON",
+        "HEAVY_STEEL_ARMOUR",
+        "HEAVY_WOODEN_ARMOUR",
+        "IMPERIAL_CANNON",
+        "INCREASED_CANNON_DAMAGE",
+        "INCREASED_SAW_DAMAGE",
+        "LEGS",
+        "MEDIUM_STEEL_ARMOUR",
+        "PROPELLERS",
+        "RIFLES",
+        "SUSPENDIUM_CHAMBERS",
+        "TELESCOPES",
+        "TRACKS",
+        "TURRETS"
+    ],
+    "crew": [
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 2,
+            "jobModule": 7,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 0,
+            "tile": 25,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 2,
+            "jobModule": 8,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 5,
+            "tile": 26,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 4,
+            "jobModule": 1,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 10,
+            "tile": 5,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 6,
+            "jobModule": 2,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 25,
+            "tile": 10,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 7,
+            "jobModule": 2,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 26,
+            "tile": 11,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 6,
+            "jobModule": 0,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 11,
+            "tile": 0,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 6,
+            "jobModule": 3,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 16,
+            "tile": 16,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 4,
+            "jobModule": 5,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 22,
+            "tile": 22,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 7,
+            "jobModule": 3,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 17,
+            "tile": 17,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "jobIndex": 8,
+            "jobModule": 3,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 18,
+            "tile": 18,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 19,
+            "tile": 19,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        },
+        {
+            "ammo": 0,
+            "giveResourceWait": 0,
+            "hp": 5,
+            "msSinceMoved": 0,
+            "msUntilRecalcJumpPoint": 0,
+            "msUntilRecalcWalkPoint": 0,
+            "mvXOffset": 0,
+            "occupied": false,
+            "rearmAccumulator": 0,
+            "repairMs": 0,
+            "shootAccumulator": 0,
+            "spawnedAtTileIndex": 20,
+            "tile": 20,
+            "timeSinceLaunch": 0,
+            "type": "tankman",
+            "weaponReload": 0
+        }
+    ],
+    "currentBonuses": [
+        "BUZZSAW",
+        "CANNONS",
+        "CONQUEST",
+        "EXTRA_INCOME",
+        "HEAVY_CANNON",
+        "HEAVY_STEEL_ARMOUR",
+        "HEAVY_WOODEN_ARMOUR",
+        "IMPERIAL_CANNON",
+        "INCREASED_CANNON_DAMAGE",
+        "INCREASED_SAW_DAMAGE",
+        "LEGS",
+        "MEDIUM_STEEL_ARMOUR",
+        "PROPELLERS",
+        "RIFLES",
+        "SUSPENDIUM_CHAMBERS",
+        "TELESCOPES",
+        "TRACKS",
+        "TURRETS"
+    ],
+    "decals": [
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "MEDIUM_FLAG",
+            "x": 0,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 0,
+            "paint": "STEEL_GREY",
+            "type": "PENNANT",
+            "x": 0,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_50",
+            "x": 3,
+            "y": 4
+        },
+        {
+            "enabled": true,
+            "layer": 0,
+            "paint": "STEEL_GREY",
+            "type": "FOGHORN",
+            "x": 5,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_27_OFFSET",
+            "x": 6,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_27_OFFSET",
+            "x": 5,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_27_OFFSET",
+            "x": 2,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "BRASS_YELLOW",
+            "type": "GREEBLE_34",
+            "x": 6,
+            "y": 3
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "RED",
+            "type": "GREEBLE_24",
+            "x": 4,
+            "y": 3
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_50",
+            "x": 4,
+            "y": 4
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_50",
+            "x": 5,
+            "y": 4
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "SIDE_RAILING_DECK",
+            "x": 1,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "SIDE_RAILING_DECK_COVERED",
+            "x": 0,
+            "y": 3
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "SIDE_RAILING_DECK_LADDER",
+            "x": 1,
+            "y": 3
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "GREEBLE_50",
+            "x": 2,
+            "y": 4
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "SIDE_RAILING_DECK_OFFSET",
+            "x": 2,
+            "y": 3
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "SIDE_RAILING_DECK",
+            "x": 4,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "SIDE_RAILING_DECK_DOOR_ROUND",
+            "x": 3,
+            "y": 2
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "FULL_PANEL",
+            "x": 4,
+            "y": 1
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "PANEL_SLOPE_M_1X1_TR",
+            "x": 5,
+            "y": 1
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "CENDREE",
+            "type": "PANEL_SLOPE_M_1X1_TL",
+            "x": 3,
+            "y": 1
+        },
+        {
+            "enabled": true,
+            "layer": 0,
+            "paint": "STEEL_GREY",
+            "type": "FULL_PANEL",
+            "x": 3,
+            "y": 1
+        },
+        {
+            "enabled": true,
+            "layer": 0,
+            "paint": "STEEL_GREY",
+            "type": "FULL_PANEL",
+            "x": 5,
+            "y": 1
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "PANEL_CONVEX_M_1X1_TL",
+            "x": 3,
+            "y": 0
+        },
+        {
+            "enabled": true,
+            "layer": 1,
+            "paint": "STEEL_GREY",
+            "type": "PANEL_CONVEX_M_1X1_TR",
+            "x": 4,
+            "y": 0
+        }
+    ],
+    "designName": "TFOTP Walker A1",
+    "enginesRunning": false,
+    "fireMode": "NORMAL",
+    "flipMs": 0,
+    "flipTo": false,
+    "flipped": false,
+    "focusOnFirefighting": false,
+    "focusOnMoving": false,
+    "focusOnRepair": false,
+    "focusOnShooting": true,
+    "grounding": false,
+    "h": 5,
+    "hasBraked": 0,
+    "isBonusConstruction": false,
+    "lastPlacedFlipped": true,
+    "lastPlacedX": 265.55102040816337,
+    "lastPlacedY": 299.96125,
+    "modules": [
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 330,
+            "lowestHP": 330,
+            "msSinceFired": 100000,
+            "msUntilCoal": 12000,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "MED_LEGS",
+            "x": 1,
+            "y": 4
+        },
+        {
+            "ammoForClipList": [false],
+            "ammoLeft": 1,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 100,
+            "lowestHP": 100,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "GRAPESHOT_CANNON",
+            "x": 6,
+            "y": 3
+        },
+        {
+            "ammoForClipList": [false],
+            "ammoLeft": 1,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 188,
+            "lowestHP": 188,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "DORSAL_TURRET",
+            "x": 3,
+            "y": 0
+        },
+        {
+            "AMMO": 100,
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 264,
+            "lowestHP": 264,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "AMMO",
+            "x": 3,
+            "y": 2
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 111,
+            "lowestHP": 111,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "TANKMANS_QUARTERS",
+            "x": 0,
+            "y": 2
+        },
+        {
+            "COAL": 12,
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 88,
+            "lowestHP": 88,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "SMALL_COAL_STORE",
+            "x": 1,
+            "y": 3
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "externalPaint": "COA_SECOND",
+            "fire": 0,
+            "fired": false,
+            "hp": 66,
+            "lowestHP": 66,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "HATCH",
+            "x": 0,
+            "y": 3
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 88,
+            "lowestHP": 88,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "COCKPIT",
+            "x": 6,
+            "y": 4
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 88,
+            "lowestHP": 88,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "COCKPIT",
+            "x": 6,
+            "y": 2
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 33,
+            "lowestHP": 33,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "ROUND_CORNER_BOTTOM_RIGHT",
+            "x": 7,
+            "y": 4
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 33,
+            "lowestHP": 33,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "ROUND_CORNER_TOP_RIGHT",
+            "x": 7,
+            "y": 2
+        },
+        {
+            "ammoForClipList": [],
+            "ammoLeft": 0,
+            "burntOut": false,
+            "clipReloadCooldown": 0,
+            "destructionTime": 0,
+            "explodeFuze": 0,
+            "fire": 0,
+            "fired": false,
+            "hp": 33,
+            "lowestHP": 33,
+            "msSinceFired": 100000,
+            "msUntilCoal": 0,
+            "reTargetAccumulator": 0,
+            "retryFindingTargetCooldown": 0,
+            "shootAccumulator": 0,
+            "type": "ROUND_CORNER_BOTTOM_LEFT",
+            "x": 0,
+            "y": 4
+        }
+    ],
+    "moveMode": "DEFAULT",
+    "moveToX": 0,
+    "moveToY": 0,
+    "movingLeft": false,
+    "msSinceLastXMove": 0,
+    "msSinceOnGround": 10000,
+    "name": "TFOTP Walker A1",
+    "networkID": "e1#49",
+    "notUnderCommandMs": 0,
+    "originalAllQuartered": 12,
+    "originalAmmoCapacity": 100,
+    "originalCoalCapacity": 12,
+    "originalDesign": {
+        "aircraftMode": "NORMAL",
+        "assignJobsMs": 300,
+        "boardExitTargetCache": -1,
+        "boarderCanDoPathingIndex": 0,
+        "boarders": [],
+        "braking": 0,
+        "canDoPathingIndex": 0,
+        "captured": false,
+        "carrying": [],
+        "chunkSubIDCounter": 1,
+        "combatStats": [],
+        "commandPoints": 23200,
+        "constructionBonuses": [
+            "BUZZSAW",
+            "CANNONS",
+            "CONQUEST",
+            "EXTRA_INCOME",
+            "HEAVY_CANNON",
+            "HEAVY_STEEL_ARMOUR",
+            "HEAVY_WOODEN_ARMOUR",
+            "IMPERIAL_CANNON",
+            "INCREASED_CANNON_DAMAGE",
+            "INCREASED_SAW_DAMAGE",
+            "LEGS",
+            "MEDIUM_STEEL_ARMOUR",
+            "PROPELLERS",
+            "RIFLES",
+            "SUSPENDIUM_CHAMBERS",
+            "TELESCOPES",
+            "TRACKS",
+            "TURRETS"
+        ],
+        "crew": [
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 2,
+                "jobModule": 7,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 0,
+                "tile": 25,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 2,
+                "jobModule": 8,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 5,
+                "tile": 26,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 4,
+                "jobModule": 1,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 10,
+                "tile": 5,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 6,
+                "jobModule": 2,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 25,
+                "tile": 10,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 7,
+                "jobModule": 2,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 26,
+                "tile": 11,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 6,
+                "jobModule": 0,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 11,
+                "tile": 0,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 6,
+                "jobModule": 3,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 16,
+                "tile": 16,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 4,
+                "jobModule": 5,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 22,
+                "tile": 22,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 7,
+                "jobModule": 3,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 17,
+                "tile": 17,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "jobIndex": 8,
+                "jobModule": 3,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 18,
+                "tile": 18,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 19,
+                "tile": 19,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            },
+            {
+                "ammo": 0,
+                "giveResourceWait": 0,
+                "hp": 5,
+                "msSinceMoved": 0,
+                "msUntilRecalcJumpPoint": 0,
+                "msUntilRecalcWalkPoint": 0,
+                "mvXOffset": 0,
+                "occupied": false,
+                "rearmAccumulator": 0,
+                "repairMs": 0,
+                "shootAccumulator": 0,
+                "spawnedAtTileIndex": 20,
+                "tile": 20,
+                "timeSinceLaunch": 0,
+                "type": "tankman",
+                "weaponReload": 0
+            }
+        ],
+        "currentBonuses": [
+            "BUZZSAW",
+            "CANNONS",
+            "CONQUEST",
+            "EXTRA_INCOME",
+            "HEAVY_CANNON",
+            "HEAVY_STEEL_ARMOUR",
+            "HEAVY_WOODEN_ARMOUR",
+            "IMPERIAL_CANNON",
+            "INCREASED_CANNON_DAMAGE",
+            "INCREASED_SAW_DAMAGE",
+            "LEGS",
+            "MEDIUM_STEEL_ARMOUR",
+            "PROPELLERS",
+            "RIFLES",
+            "SUSPENDIUM_CHAMBERS",
+            "TELESCOPES",
+            "TRACKS",
+            "TURRETS"
+        ],
+        "decals": [
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "MEDIUM_FLAG",
+                "x": 0,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 0,
+                "paint": "STEEL_GREY",
+                "type": "PENNANT",
+                "x": 0,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_50",
+                "x": 3,
+                "y": 4
+            },
+            {
+                "enabled": true,
+                "layer": 0,
+                "paint": "STEEL_GREY",
+                "type": "FOGHORN",
+                "x": 5,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_27_OFFSET",
+                "x": 6,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_27_OFFSET",
+                "x": 5,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_27_OFFSET",
+                "x": 2,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "BRASS_YELLOW",
+                "type": "GREEBLE_34",
+                "x": 6,
+                "y": 3
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "RED",
+                "type": "GREEBLE_24",
+                "x": 4,
+                "y": 3
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_50",
+                "x": 4,
+                "y": 4
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_50",
+                "x": 5,
+                "y": 4
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "SIDE_RAILING_DECK",
+                "x": 1,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "SIDE_RAILING_DECK_COVERED",
+                "x": 0,
+                "y": 3
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "SIDE_RAILING_DECK_LADDER",
+                "x": 1,
+                "y": 3
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "GREEBLE_50",
+                "x": 2,
+                "y": 4
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "SIDE_RAILING_DECK_OFFSET",
+                "x": 2,
+                "y": 3
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "SIDE_RAILING_DECK",
+                "x": 4,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "SIDE_RAILING_DECK_DOOR_ROUND",
+                "x": 3,
+                "y": 2
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "FULL_PANEL",
+                "x": 4,
+                "y": 1
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "PANEL_SLOPE_M_1X1_TR",
+                "x": 5,
+                "y": 1
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "CENDREE",
+                "type": "PANEL_SLOPE_M_1X1_TL",
+                "x": 3,
+                "y": 1
+            },
+            {
+                "enabled": true,
+                "layer": 0,
+                "paint": "STEEL_GREY",
+                "type": "FULL_PANEL",
+                "x": 3,
+                "y": 1
+            },
+            {
+                "enabled": true,
+                "layer": 0,
+                "paint": "STEEL_GREY",
+                "type": "FULL_PANEL",
+                "x": 5,
+                "y": 1
+            },
+            {
+                "enabled": true,
+                "layer": 1,
+                "paint": "STEEL_GREY",
+                "type": "PANEL_SLOPE_M_1X1_TR",
+                "x": 4,
+                "y": 0
+            }
+        ],
+        "enginesRunning": false,
+        "fireMode": "NORMAL",
+        "flipMs": 0,
+        "flipTo": false,
+        "flipped": false,
+        "focusOnFirefighting": false,
+        "focusOnMoving": false,
+        "focusOnRepair": false,
+        "focusOnShooting": true,
+        "grounding": false,
+        "h": 5,
+        "hasBraked": 0,
+        "isBonusConstruction": false,
+        "lastPlacedFlipped": true,
+        "lastPlacedX": 265.55102040816337,
+        "lastPlacedY": 299.96125,
+        "modules": [
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 330,
+                "lowestHP": 330,
+                "msSinceFired": 100000,
+                "msUntilCoal": 12000,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "MED_LEGS",
+                "x": 1,
+                "y": 4
+            },
+            {
+                "ammoForClipList": [false],
+                "ammoLeft": 1,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 100,
+                "lowestHP": 100,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "GRAPESHOT_CANNON",
+                "x": 6,
+                "y": 3
+            },
+            {
+                "ammoForClipList": [false],
+                "ammoLeft": 1,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 188,
+                "lowestHP": 188,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "DORSAL_TURRET",
+                "x": 3,
+                "y": 0
+            },
+            {
+                "AMMO": 100,
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 264,
+                "lowestHP": 264,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "AMMO",
+                "x": 3,
+                "y": 2
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 111,
+                "lowestHP": 111,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "TANKMANS_QUARTERS",
+                "x": 0,
+                "y": 2
+            },
+            {
+                "COAL": 12,
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 88,
+                "lowestHP": 88,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "SMALL_COAL_STORE",
+                "x": 1,
+                "y": 3
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "externalPaint": "COA_SECOND",
+                "fire": 0,
+                "fired": false,
+                "hp": 66,
+                "lowestHP": 66,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "HATCH",
+                "x": 0,
+                "y": 3
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 88,
+                "lowestHP": 88,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "COCKPIT",
+                "x": 6,
+                "y": 4
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 88,
+                "lowestHP": 88,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "COCKPIT",
+                "x": 6,
+                "y": 2
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 33,
+                "lowestHP": 33,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "ROUND_CORNER_BOTTOM_RIGHT",
+                "x": 7,
+                "y": 4
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 33,
+                "lowestHP": 33,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "ROUND_CORNER_TOP_RIGHT",
+                "x": 7,
+                "y": 2
+            },
+            {
+                "ammoForClipList": [],
+                "ammoLeft": 0,
+                "burntOut": false,
+                "clipReloadCooldown": 0,
+                "destructionTime": 0,
+                "explodeFuze": 0,
+                "fire": 0,
+                "fired": false,
+                "hp": 33,
+                "lowestHP": 33,
+                "msSinceFired": 100000,
+                "msUntilCoal": 0,
+                "reTargetAccumulator": 0,
+                "retryFindingTargetCooldown": 0,
+                "shootAccumulator": 0,
+                "type": "ROUND_CORNER_BOTTOM_LEFT",
+                "x": 0,
+                "y": 4
+            }
+        ],
+        "moveMode": "DEFAULT",
+        "moveToX": 0,
+        "moveToY": 0,
+        "movingLeft": false,
+        "msSinceLastXMove": 0,
+        "msSinceOnGround": 10000,
+        "name": "Oppressor",
+        "networkID": "e1#49",
+        "notUnderCommandMs": 0,
+        "originalAllQuartered": 12,
+        "originalAmmoCapacity": 100,
+        "originalCoalCapacity": 12,
+        "originalRepairCapacity": 0,
+        "originalWaterCapacity": 0,
+        "outOfCombatMs": 0,
+        "popOutCooldown": 0,
+        "ramming": false,
+        "releaseOneUseLift": false,
+        "releaseOneUsePropulsion": false,
+        "releaseOneUseWeapons": false,
+        "sitting": false,
+        "suspendiumRunning": false,
+        "switchedReserve": false,
+        "tiles": [
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_THIRD",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "111011000",
+                "module": 0,
+                "x": 1,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_THIRD",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "111111000",
+                "module": 0,
+                "x": 2,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_THIRD",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "111111000",
+                "module": 0,
+                "x": 3,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_THIRD",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "111111000",
+                "module": 0,
+                "x": 4,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_THIRD",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "111111000",
+                "module": 0,
+                "x": 5,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_SECOND",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "110111110",
+                "module": 1,
+                "x": 6,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "COA_SECOND",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "100110100",
+                "module": 1,
+                "x": 7,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "CANVAS_WHITE",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "000000011",
+                "module": 2,
+                "x": 3,
+                "y": 0
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "CANVAS_WHITE",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "000000111",
+                "module": 2,
+                "x": 4,
+                "y": 0
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "paint": "CANVAS_WHITE",
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "000000110",
+                "module": 2,
+                "x": 5,
+                "y": 0
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "000011111",
+                "module": 2,
+                "x": 3,
+                "y": 1
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "000111111",
+                "module": 2,
+                "x": 4,
+                "y": 1
+            },
+            {
+                "armour": {
+                    "hp": 90,
+                    "type": "HV_STEEL",
+                    "window": false
+                },
+                "hAdj": "000110111",
+                "module": 2,
+                "x": 5,
+                "y": 1
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "011111111",
+                "module": 3,
+                "x": 3,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111111111",
+                "module": 3,
+                "x": 4,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "110111111",
+                "module": 3,
+                "x": 5,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_SECOND",
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111111111",
+                "module": 3,
+                "x": 3,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_SECOND",
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111111111",
+                "module": 3,
+                "x": 4,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_SECOND",
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111111111",
+                "module": 3,
+                "x": 5,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "000011011",
+                "module": 4,
+                "x": 0,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "000111111",
+                "module": 4,
+                "x": 1,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "001111111",
+                "module": 4,
+                "x": 2,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_SECOND",
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111111011",
+                "module": 5,
+                "x": 1,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_SECOND",
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111111111",
+                "module": 5,
+                "x": 2,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_SECOND",
+                    "type": "MED_STEEL_HIDDEN",
+                    "window": false
+                },
+                "hAdj": "011011001",
+                "module": 6,
+                "x": 0,
+                "y": 3
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "paint": "COA_THIRD",
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "111110000",
+                "module": 7,
+                "x": 6,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 50,
+                    "type": "MED_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "100110111",
+                "module": 8,
+                "x": 6,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 36,
+                    "paint": "COA_THIRD",
+                    "type": "LT_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "110100000",
+                "module": 9,
+                "x": 7,
+                "y": 4
+            },
+            {
+                "armour": {
+                    "hp": 36,
+                    "type": "LT_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "000100110",
+                "module": 10,
+                "x": 7,
+                "y": 2
+            },
+            {
+                "armour": {
+                    "hp": 36,
+                    "paint": "COA_THIRD",
+                    "type": "LT_STEEL_CENTERED",
+                    "window": false
+                },
+                "hAdj": "011001000",
+                "module": 11,
+                "x": 0,
+                "y": 4
+            }
+        ],
+        "timeMovingInSameXDirection": 0,
+        "type": "LANDSHIP",
+        "unableToFlipMs": 0,
+        "usedMods": [],
+        "version": 28,
+        "w": 8,
+        "x": 0,
+        "xSpeed": 0,
+        "y": 0,
+        "ySpeed": 0
+    },
+    "originalRepairCapacity": 0,
+    "originalWaterCapacity": 0,
+    "outOfCombatMs": 0,
+    "popOutCooldown": 0,
+    "ramming": false,
+    "releaseOneUseLift": false,
+    "releaseOneUsePropulsion": false,
+    "releaseOneUseWeapons": false,
+    "sitting": false,
+    "suspendiumRunning": false,
+    "switchedReserve": false,
+    "tiles": [
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_THIRD",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "111011000",
+            "module": 0,
+            "x": 1,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_THIRD",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "111111000",
+            "module": 0,
+            "x": 2,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_THIRD",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "111111000",
+            "module": 0,
+            "x": 3,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_THIRD",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "111111000",
+            "module": 0,
+            "x": 4,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_THIRD",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "111111000",
+            "module": 0,
+            "x": 5,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_SECOND",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "110111110",
+            "module": 1,
+            "x": 6,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "COA_SECOND",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "100110100",
+            "module": 1,
+            "x": 7,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "CANVAS_WHITE",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "000000011",
+            "module": 2,
+            "x": 3,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "CANVAS_WHITE",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "000000111",
+            "module": 2,
+            "x": 4,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "paint": "CANVAS_WHITE",
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "000000110",
+            "module": 2,
+            "x": 5,
+            "y": 0
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "000011111",
+            "module": 2,
+            "x": 3,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "000111111",
+            "module": 2,
+            "x": 4,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 90,
+                "type": "HV_STEEL",
+                "window": false
+            },
+            "hAdj": "000110111",
+            "module": 2,
+            "x": 5,
+            "y": 1
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "011111111",
+            "module": 3,
+            "x": 3,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111111111",
+            "module": 3,
+            "x": 4,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "110111111",
+            "module": 3,
+            "x": 5,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_SECOND",
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111111111",
+            "module": 3,
+            "x": 3,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_SECOND",
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111111111",
+            "module": 3,
+            "x": 4,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_SECOND",
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111111111",
+            "module": 3,
+            "x": 5,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "000011011",
+            "module": 4,
+            "x": 0,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "000111111",
+            "module": 4,
+            "x": 1,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "001111111",
+            "module": 4,
+            "x": 2,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_SECOND",
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111111011",
+            "module": 5,
+            "x": 1,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_SECOND",
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111111111",
+            "module": 5,
+            "x": 2,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_SECOND",
+                "type": "MED_STEEL_HIDDEN",
+                "window": false
+            },
+            "hAdj": "011011001",
+            "module": 6,
+            "x": 0,
+            "y": 3
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "paint": "COA_THIRD",
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "111110000",
+            "module": 7,
+            "x": 6,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 50,
+                "type": "MED_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "100110111",
+            "module": 8,
+            "x": 6,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 36,
+                "paint": "COA_THIRD",
+                "type": "LT_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "110100000",
+            "module": 9,
+            "x": 7,
+            "y": 4
+        },
+        {
+            "armour": {
+                "hp": 36,
+                "type": "LT_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "000100110",
+            "module": 10,
+            "x": 7,
+            "y": 2
+        },
+        {
+            "armour": {
+                "hp": 36,
+                "paint": "COA_THIRD",
+                "type": "LT_STEEL_CENTERED",
+                "window": false
+            },
+            "hAdj": "011001000",
+            "module": 11,
+            "x": 0,
+            "y": 4
+        }
+    ],
+    "timeMovingInSameXDirection": 0,
+    "type": "LANDSHIP",
+    "unableToFlipMs": 0,
+    "usedMods": [],
+    "version": 30,
+    "w": 8,
+    "x": 265,
+    "xSpeed": 0,
+    "y": 299,
+    "ySpeed": 0
+}

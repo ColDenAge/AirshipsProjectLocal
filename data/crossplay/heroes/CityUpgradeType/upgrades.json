@@ -1,0 +1,60 @@
+[
+    {
+        "name": "fieldStation",
+        "forTown": true,
+        "research": 5,
+        "maintenance": { "base": 3, "RURAL": 0 },
+        "constructionTime": { "base": 67200, "AGE_OF_REASON": 33600 },
+        "extraCost": {
+            "base": 0,
+            "deltas": {
+                "AGE_OF_REASON": -100,
+                "SCIENCE_ADMIN_HERO": -150
+            }
+        },
+        "icon": { "src": "tech", "x": 256, "y": 992 },
+        "icon32": { "src": "tech", "x": 256, "y": 960 },
+        "requires": ["RESEARCH", "FIELD_STATION"]
+    },
+    {
+        "name": "university",
+        "forTown": false,
+        "research": { "base": 10, "SCHOLARS": 20 },
+        "reputation": { "base": 2, "SCHOLARS": 4 },
+        "gives": "UNIVERSITY",
+        "allowBuildingDespiteGivenBonus": true,
+        "constructionTime": { "base": 67200, "AGE_OF_REASON": 33600 },
+        "extraCost": {
+            "base": 0,
+            "deltas": {
+                "AGE_OF_REASON": -200,
+                "SCIENCE_ADMIN_HERO": -300
+            }
+        },
+        "icon": { "src": "tech", "x": 512, "y": 992 },
+        "icon32": { "src": "tech", "x": 512, "y": 960 },
+        "requires": ["RESEARCH", "UNIVERSITY_UNLOCK"]
+    },
+    {
+        "name": "policeStation",
+        "forTown": false,
+        "unrest": { "base": -20, "OPPRESSOR2_HERO": -40 },
+        "extraCost": -200,
+        "maintenance": 6,
+        "constructionTime": 16800,
+        "icon": { "src": "tech", "x": 672, "y": 992 },
+        "icon32": { "src": "tech", "x": 672, "y": 960 },
+        "requires": ["POLICE"]
+    },
+    {
+        "name": "garrison",
+        "forTown": true,
+        "unrest": { "base": -20, "OPPRESSOR2_HERO": -40 },
+        "maintenance": { "base": 2, "RURAL": 0 },
+        "extraCost": -100,
+        "constructionTime": 16800,
+        "icon": { "src": "unlit_heraldry", "x": 624, "y": 0 },
+        "icon32": { "src": "tech", "x": 528, "y": 32 },
+        "requires": ["GARRISON"]
+    },
+]

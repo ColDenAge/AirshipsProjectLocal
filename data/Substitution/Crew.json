@@ -1,0 +1,56 @@
+[
+    {
+        "name": "quarters_to_barracks",
+        "forTypes": ["BUILDING"],
+        "fromModule": "QUARTERS",
+        "toModule": "SOLDIER_BARRACKS"
+    },
+    {
+        "name": "berths_to_bunks",
+        "forTypes": ["BUILDING"],
+        "fromModule": "BERTH",
+        "toModule": "BUNK"
+    },
+    {
+        "name": "sailors_to_soldiers",
+        "forTypes": ["BUILDING"],
+        "fromCrew": "sailor",
+        "toCrew": "soldier"
+    },
+    {
+        "name": "barracks_to_quarters",
+        "forTypes": ["AIRSHIP"],
+        "fromModule": "SOLDIER_BARRACKS",
+        "toModule": "QUARTERS"
+    },
+    {
+        "name": "bunks_to_berths",
+        "forTypes": ["AIRSHIP"],
+        "fromModule": "BUNK",
+        "toModule": "BERTH"
+    },
+    {
+        "name": "soldiers_to_sailors",
+        "forTypes": ["AIRSHIP"],
+        "fromCrew": "soldier",
+        "toCrew": "sailor"
+    },
+    {
+        "name": "quarters_to_tankmans",
+        "forTypes": ["LANDSHIP"],
+        "fromModule": "QUARTERS",
+        "toModule": "TANKMANS_QUARTERS"
+    },
+    {
+        "name": "berths_to_tankmans",
+        "forTypes": ["LANDSHIP"],
+        "fromModule": "BERTH",
+        "toModule": "TANKMANS_BUNKS"
+    },
+    {
+        "name": "sailors_to_tankmans",
+        "forTypes": ["LANDSHIP"],
+        "fromCrew": "sailor",
+        "toCrew": "tankman"
+    },
+]

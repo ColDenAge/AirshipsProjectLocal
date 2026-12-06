@@ -1,0 +1,80 @@
+[
+    {
+        "name": "FLIPPED_GIANT_FLAMETHROWER",
+        "flippedFrom": "GIANT_FLAMETHROWER"
+    },
+    {
+        "name": "GIANT_FLAMETHROWER",
+        "categories": ["WEAPONS"],
+        "required": "FLAMETHROWERS",
+        "isWeapon": true,
+        "sort": 27,
+        "w": 4,
+        "h": 2,
+        "appearance": {
+            "src": "spritesheet",
+            "x": 29,
+            "y": 37,
+            "w": 4,
+            "h": 2
+        },
+        "externalSubColor": { "r": 200, "g": 184, "b": 79 },
+        "hp": 150,
+        "fireHP": 120,
+        "moveDelay": 600,
+        "weight": 200,
+        "cost": 350,
+        "crew": 2,
+        "recommendedCrew": 4,
+        "frontOnly": true,
+        "muzzleFlash": false,
+        "maxRange": { "base": 350, "HIGH_PRESSURE_JELLY": 595 },
+        "shotSpeed": { "base": 0.6, "HIGH_PRESSURE_JELLY": 0.9 },
+        "jitterMerge": 0.98,
+        "reload": 50,
+        "obeysFireMode": false,
+        "clip": 120,
+        "ammoPerClip": 4,
+        "clipReloadTime": 4000,
+        "inaccuracy": 0.0015,
+        "blastDmg": { "base": 16, "CLOSE_COMBAT": 24 },
+        "setFireMultiplier": 8,
+        "blastSplashRadius": 0,
+        "penDmg": 0,
+        "directDmg": { "base": 0, "HIGH_TEMPERATURE_JELLY": 2 },
+        "fireArc": { "direction": "forwards", "degrees": 120 },
+        "muzzleCenterX": 3.5625,
+        "muzzleCenterY": 1,
+        "muzzleLength": 2,
+        "optimumRange": 50,
+        "shootTroopsRange": 200,
+        "fixedInaccuracyVsTroops": 2,
+        "fireSound": {
+            "layers": [
+                {
+                    "variations": [ "flamethrower0" ],
+                    "volume": {
+                        "min": 2.5,
+                        "max": 2.8
+                    },
+                    "pitch": {
+                        "min": 0.6,
+                        "max": 0.8,
+                        "distance": [
+                            0, 1.0,
+                            3000, 0.7
+                        ]
+                    }
+                }
+            ]
+        },
+        "soundEvery": 8,
+        "weaponAppearance": {
+            "shot": { "src": "spritesheet", "x": 224, "y": 304, "w": 11, "h": 11 },
+            "barrel": { "src": "spritesheet", "x": 390, "y": 561, "w": 62, "h": 18 },
+            "barrelX": 26,
+            "barrelY": 7,
+            "shotEmitter": { "type": "flame", "emitProbability": 0.02 }
+        }
+    }
+]

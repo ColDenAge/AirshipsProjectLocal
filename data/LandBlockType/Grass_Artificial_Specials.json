@@ -1,0 +1,391 @@
+[
+	{
+		"name": "GRASS_WOOD_PILE",
+		"deriveFrom": "GRASS",
+		"sort": -994,
+		"destroyParticle": "splinter",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["trunkcrack0"],
+					"volume": {
+						"min": 0.7,
+						"max": 0.9
+					},
+					"pitch": {
+						"min": 1.0,
+						"max": 1.4
+					}
+				}
+			]
+		},
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 24, "y": 54 },
+						{ "x": 24, "y": 54, "flipped": true },
+						{ "x": 26, "y": 54 },
+						{ "x": 26, "y": 54, "flipped": true },
+						{ "x": 28, "y": 54 },
+						{ "x": 28, "y": 54, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 24, "y": 54 },
+						{ "x": 24, "y": 54, "flipped": true },
+						{ "x": 26, "y": 54 },
+						{ "x": 26, "y": 54, "flipped": true },
+						{ "x": 28, "y": 54 },
+						{ "x": 28, "y": 54, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_FENCES",
+		"deriveFrom": "GRASS",
+		"sort": -993,
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["branchcrack0", "branchcrack1", "branchcrack2"],
+					"volume": {
+						"min": 0.7,
+						"max": 0.9
+					},
+					"pitch": {
+						"min": 1,
+						"max": 1.4
+					}
+				}
+			]
+		},
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 49, "y": 3 },
+						{ "x": 49, "y": 3, "flipped": true },
+						{ "x": 50, "y": 3 },
+						{ "x": 50, "y": 3, "flipped": true },
+						{ "x": 51, "y": 3 },
+						{ "x": 51, "y": 3, "flipped": true },
+						{ "x": 52, "y": 3 },
+						{ "x": 52, "y": 3, "flipped": true },
+						{ "x": 53, "y": 3 },
+						{ "x": 53, "y": 3, "flipped": true },
+						{ "x": 54, "y": 3 },
+						{ "x": 54, "y": 3, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 49, "y": 3 },
+						{ "x": 49, "y": 3, "flipped": true },
+						{ "x": 50, "y": 3 },
+						{ "x": 50, "y": 3, "flipped": true },
+						{ "x": 51, "y": 3 },
+						{ "x": 51, "y": 3, "flipped": true },
+						{ "x": 52, "y": 3 },
+						{ "x": 52, "y": 3, "flipped": true },
+						{ "x": 53, "y": 3 },
+						{ "x": 53, "y": 3, "flipped": true },
+						{ "x": 54, "y": 3 },
+						{ "x": 54, "y": 3, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_TROUGH",
+		"deriveFrom": "GRASS",
+		"sort": -992,
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 20, "y": 3 },
+						{ "x": 20, "y": 3, "flipped": true },
+						{ "x": 21, "y": 3 },
+						{ "x": 21, "y": 3, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 20, "y": 3 },
+						{ "x": 20, "y": 3, "flipped": true },
+						{ "x": 21, "y": 3 },
+						{ "x": 21, "y": 3, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_SIGNPOST",
+		"deriveFrom": "GRASS",
+		"sort": -991,
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["branchcrack0", "branchcrack1", "branchcrack2"],
+					"volume": {
+						"min": 0.7,
+						"max": 0.9
+					},
+					"pitch": {
+						"min": 1,
+						"max": 1.4
+					}
+				}
+			]
+		},
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 30, "y": 54 },
+						{ "x": 30, "y": 54, "flipped": true },
+						{ "x": 31, "y": 54 },
+						{ "x": 31, "y": 54, "flipped": true },
+						{ "x": 32, "y": 54 },
+						{ "x": 32, "y": 54, "flipped": true },
+						{ "x": 33, "y": 54 },
+						{ "x": 33, "y": 54, "flipped": true },
+						{ "x": 34, "y": 54 },
+						{ "x": 34, "y": 54, "flipped": true },
+						{ "x": 35, "y": 54 },
+						{ "x": 35, "y": 54, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 30, "y": 54 },
+						{ "x": 30, "y": 54, "flipped": true },
+						{ "x": 31, "y": 54 },
+						{ "x": 31, "y": 54, "flipped": true },
+						{ "x": 32, "y": 54 },
+						{ "x": 32, "y": 54, "flipped": true },
+						{ "x": 33, "y": 54 },
+						{ "x": 33, "y": 54, "flipped": true },
+						{ "x": 34, "y": 54 },
+						{ "x": 34, "y": 54, "flipped": true },
+						{ "x": 35, "y": 54 },
+						{ "x": 35, "y": 54, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_GRAVESTONE",
+		"deriveFrom": "GRASS",
+		"sort": -990,
+		"removeCost": 4,
+		"addCost": 5,
+		"canPlace": false,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 2, "y": 14 },
+						{ "x": 2, "y": 14, "flipped": true },
+						{ "x": 3, "y": 14 },
+						{ "x": 3, "y": 14, "flipped": true },
+						{ "x": 4, "y": 14 },
+						{ "x": 4, "y": 14, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 2, "y": 14 },
+						{ "x": 2, "y": 14, "flipped": true },
+						{ "x": 3, "y": 14 },
+						{ "x": 3, "y": 14, "flipped": true },
+						{ "x": 4, "y": 14 },
+						{ "x": 4, "y": 14, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_RUIN",
+		"deriveFrom": "GRASS",
+		"sort": -989,
+		"removeCost": 5,
+		"addCost": 6,
+		"canPlace": false,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 35, "y": 14 },
+						{ "x": 35, "y": 14, "flipped": true },
+						{ "x": 36, "y": 14 },
+						{ "x": 36, "y": 14, "flipped": true },
+						{ "x": 37, "y": 14 },
+						{ "x": 37, "y": 14, "flipped": true },
+						{ "x": 38, "y": 14 },
+						{ "x": 38, "y": 14, "flipped": true },
+						{ "x": 39, "y": 14 },
+						{ "x": 39, "y": 14, "flipped": true },
+						{ "x": 40, "y": 14 },
+						{ "x": 40, "y": 14, "flipped": true },
+						{ "x": 41, "y": 14 },
+						{ "x": 41, "y": 14, "flipped": true },
+						{ "x": 42, "y": 14 },
+						{ "x": 42, "y": 14, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 35, "y": 14 },
+						{ "x": 35, "y": 14, "flipped": true },
+						{ "x": 36, "y": 14 },
+						{ "x": 36, "y": 14, "flipped": true },
+						{ "x": 37, "y": 14 },
+						{ "x": 37, "y": 14, "flipped": true },
+						{ "x": 38, "y": 14 },
+						{ "x": 38, "y": 14, "flipped": true },
+						{ "x": 39, "y": 14 },
+						{ "x": 39, "y": 14, "flipped": true },
+						{ "x": 40, "y": 14 },
+						{ "x": 40, "y": 14, "flipped": true },
+						{ "x": 41, "y": 14 },
+						{ "x": 41, "y": 14, "flipped": true },
+						{ "x": 42, "y": 14 },
+						{ "x": 42, "y": 14, "flipped": true }
+					]
+				}
+			},
+		},
+	}
+]

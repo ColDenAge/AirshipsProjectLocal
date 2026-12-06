@@ -1,0 +1,238 @@
+[
+    {
+        "name": "triplane",
+        "bundle": "airplane",
+        "spritesheet": "spritesheet",
+        "images": [
+            {
+                "part": "body",
+                "side": "RIGHT",
+                "x": 742,
+                "y": 390,
+                "w": 67,
+                "h": 37
+            },
+            {
+                "part": "body",
+                "side": "LEFT",
+                "x": 742,
+                "y": 390,
+                "w": 67,
+                "h": 37,
+                "flipped": true
+            },
+            {
+                "part": "damagedBody",
+                "side": "RIGHT",
+                "x": 742,
+                "y": 481,
+                "w": 67,
+                "h": 37,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 59,
+                        "y": 12,
+                        "scale": 2.3
+                    }
+                ]
+            },
+            {
+                "part": "damagedBody",
+                "side": "LEFT",
+                "x": 742,
+                "y": 481,
+                "w": 67,
+                "h": 37,
+                "flipped": true,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 10,
+                        "y": 12,
+                        "scale": 2.3
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "biplane",
+        "bundle": "airplane_small",
+        "spritesheet": "spritesheet",
+        "images": [
+            {
+                "part": "body",
+                "side": "RIGHT",
+                "x": 748,
+                "y": 441,
+                "w": 62,
+                "h": 31
+            },
+            {
+                "part": "body",
+                "side": "LEFT",
+                "x": 748,
+                "y": 441,
+                "w": 62,
+                "h": 31,
+                "flipped": true
+            },
+            {
+                "part": "damagedBody",
+                "side": "RIGHT",
+                "x": 748,
+                "y": 532,
+                "w": 62,
+                "h": 31,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 54,
+                        "y": 8,
+                        "scale": 2.1
+                    }
+                ]
+            },
+            {
+                "part": "damagedBody",
+                "side": "LEFT",
+                "x": 748,
+                "y": 532,
+                "w": 62,
+                "h": 31,
+                "flipped": true,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 8,
+                        "y": 8,
+                        "scale": 2.1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "bomber",
+        "bundle": "airplane_big",
+        "spritesheet": "spritesheet",
+        "images": [
+            {
+                "part": "body",
+                "side": "RIGHT",
+                "x": 822,
+                "y": 430,
+                "w": 103,
+                "h": 40
+            },
+            {
+                "part": "body",
+                "side": "LEFT",
+                "x": 822,
+                "y": 430,
+                "w": 103,
+                "h": 40,
+                "flipped": true
+            },
+            {
+                "part": "damagedBody",
+                "side": "RIGHT",
+                "x": 822,
+                "y": 473,
+                "w": 103,
+                "h": 40,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 63,
+                        "y": 14,
+                        "scale": 2.8
+                    }
+                ]
+            },
+            {
+                "part": "damagedBody",
+                "side": "LEFT",
+                "x": 822,
+                "y": 473,
+                "w": 103,
+                "h": 40,
+                "flipped": true,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 40,
+                        "y": 14,
+                        "scale": 2.8
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "rocket_plane",
+        "bundle": "airplane_small",
+        "spritesheet": "modules",
+        "images": [
+            {
+                "part": "body",
+                "side": "RIGHT",
+                "x": 353,
+                "y": 306,
+                "w": 62,
+                "h": 31
+            },
+            {
+                "part": "body",
+                "side": "LEFT",
+                "x": 353,
+                "y": 306,
+                "w": 62,
+                "h": 31,
+                "flipped": true
+            },
+            {
+                "part": "damagedBody",
+                "side": "RIGHT",
+                "x": 353,
+                "y": 339,
+                "w": 62,
+                "h": 31,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 54,
+                        "y": 8,
+                        "scale": 2.1
+                    }
+                ]
+            },
+            {
+                "part": "damagedBody",
+                "side": "LEFT",
+                "x": 353,
+                "y": 339,
+                "w": 62,
+                "h": 31,
+                "flipped": true,
+                "deadEmitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.01,
+                        "x": 8,
+                        "y": 8,
+                        "scale": 2.1
+                    }
+                ]
+            }
+        ]
+    },
+]

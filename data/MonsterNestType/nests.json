@@ -1,0 +1,1680 @@
+[
+    {
+        "name": "wolfSpiderNest",
+        "isSpider": true,
+        "spawnWeight": { "base": 20, "AGE_OF_MONSTERS": 2000 },
+        "needsRoad": true,
+        "income": { "base": 24, "AGE_OF_MONSTERS": 48 },
+        "mapImage": { "src": "ui", "x": 384, "y": 464, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 400, "y": 464, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 384, "y": 464, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 400, "y": 464, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 400, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 432, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 400, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 432, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Giant Wolf Spider"],
+        "additionalConstructions": ["Giant Wolf Spider"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "wolfSpiderNestCleared",
+                "money": 1000,
+                "rep": 3,
+                "spawnWeight": 5
+            },
+            {
+                "name": "spiderNestAcid",
+                "rep": 2,
+                "spawnWeight": 4,
+                "bonus": "ACID"
+            },
+            {
+                "name": "wolfSpiderNestScience",
+                "research": 300,
+                "rep": 2,
+                "spawnWeight": 2
+            },
+        ]
+    },
+    {
+        "name": "blackWidowNest",
+        "isSpider": true,
+        "spawnWeight": 9,
+        "needsRoad": true,
+        "income": { "base": 24, "AGE_OF_MONSTERS": 48 },
+        "mapImage": { "src": "ui", "x": 384, "y": 464, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 400, "y": 464, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 384, "y": 464, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 400, "y": 464, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 400, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 432, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 400, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 432, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Giant Black Widow"],
+        "additionalConstructions": ["Giant Black Widow"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "blackWidowNestCleared",
+                "money": 2000,
+                "rep": 3,
+                "spawnWeight": 5
+            },
+            {
+                "name": "spiderNestAcid",
+                "rep": 2,
+                "spawnWeight": 4,
+                "bonus": "ACID"
+            },
+            {
+                "name": "blackWidowNestScience",
+                "research": 500,
+                "rep": 2,
+                "spawnWeight": 3
+            },
+        ]
+    },
+    {
+        "name": "tarantulaNest",
+        "isSpider": true,
+        "deriveFrom": "wolfSpiderNest",
+        "img": "wolfSpiderNest",
+        "needsRoad": false,
+        "spawnWeight": 12,
+        "income": 0,
+        "baseConstructions": ["Tarantula"],
+        "additionalConstructions": ["Tarantula"],
+        "incomeModifier": -20,
+        "rewards": [
+            {
+                "name": "wolfSpiderNestCleared",
+                "money": 3000,
+                "rep": 5,
+                "spawnWeight": 5
+            },
+            {
+                "name": "wolfSpiderNestScience",
+                "research": 1000,
+                "rep": 4,
+                "spawnWeight": 2
+            },
+        ]
+    },
+    {
+        "name": "dragonNest",
+        "spawnWeight": 10,
+        "needsRoad": false,
+        "income": { "base": 20, "AGE_OF_MONSTERS": 40 },
+        "upgradeTo": "elderDragonNest",
+        "msUntilUpgrade": 2400000,
+        "msForUpgrade": 112000,
+        "upgradeMsPerRaidSuccess": 60000,
+        "mapImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Dragon Nest", "Dragon", "Dragon"],
+        "additionalConstructions": ["Dragon"],
+        "incomeModifier": -15,
+        "homeFleet": ["Dragon Nest", "Dragon"],
+        "minAttackFleetStrength": 4000,
+        "attackRadius": 350,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "dragonNestHoard",
+                "money": 10000,
+                "rep": 4
+            },
+            {
+                "name": "dragonNestRiders",
+                "bonus": "DRAGONS",
+                "rep": 4
+            },
+            {
+                "name": "dragonNestDragonhide",
+                "bonus": "DRAGONHIDE",
+                "rep": 4
+            },
+            {
+                "name": "dragonNestDefeated",
+                "money": 20,
+                "rep": 5
+            }
+        ]
+    },
+    {
+        "name": "elderDragonNest",
+        "img": "dragonNest",
+        "spawnWeight": 0,
+        "needsRoad": false,
+        "income": { "base": 50, "AGE_OF_MONSTERS": 100 },
+        "oneOnly": true,
+        "mapImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Dragon Nest", "Elder Dragon", "Dragon", "Dragon"],
+        "additionalConstructions": ["Dragon", "Elder Dragon"],
+        "incomeModifier": -30,
+        "homeFleet": ["Dragon Nest", "Dragon"],
+        "minAttackFleetStrength": 4000,
+        "attackRadius": 3000,
+        "minTimeBetweenRaids": 240000,
+        "minTimeBetweenCityRaids": 360000,
+        "isBiological": true,
+        "unrest": 20,
+        "rewards": [
+            {
+                "name": "dragonNestHoard",
+                "money": 16000,
+                "rep": 8
+            },
+            {
+                "name": "dragonNestRiders",
+                "bonus": "DRAGONS",
+                "rep": 8
+            },
+            {
+                "name": "dragonNestDragonhide",
+                "bonus": "DRAGONHIDE",
+                "rep": 8
+            }
+        ]
+    },
+    {
+        "name": "scienceNestF",
+        "spawnWeight": 15,
+        "needsRoad": true,
+        "income": 28,
+        "mapImage": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 688, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 720, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 688, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 720, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Mad Science Tower", "Fleshcracker"],
+        "additionalConstructions": ["Fleshcracker"],
+        "incomeModifier": -10,
+        "homeFleet": ["Mad Science Tower"],
+        "minAttackFleetStrength": 1000,
+        "attackRadius": 500,
+        "repToAttackWeight": 0.3,
+        "rewards": [
+            {
+                "name": "scienceNestDestroyed",
+                "money": 6000,
+                "rep": 3,
+				"supplies": 20
+            },
+            {
+                "name": "scienceNestFleshcrackers",
+                "bonus": "FLESHCRACKERS",
+				"spawnWeight": 7,
+				"rep": 2
+            },
+            {
+                "name": "scienceNestExplosives",
+                "bonus": "POWERFUL_EXPLOSIVES",
+                "rep": 3
+            },
+            {
+                "name": "scienceNestHeavySteel",
+                "tech": "ADVANCED_METALLURGY",
+                "rep": 3
+            },
+            {
+                "name": "scienceNestComputers",
+                "tech": "COMPUTERS",
+                "rep": 3
+            },
+            {
+                "name": "scienceNestScience",
+                "research": 1000,
+                "spawnWeight": 2,
+                "rep": 3
+            },
+        ],
+        "shipsCanJoin": true
+    },
+	
+	{
+        "name": "scienceNestSquid",
+		"img": "scienceNestF",
+        "spawnWeight": 10,
+        "needsRoad": false,
+        "income": 28,
+        "mapImage": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 688, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 720, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 688, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 720, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Mad Science Tower"],
+        "additionalConstructions": ["MechSquid"],
+        "incomeModifier": -10,
+        "homeFleet": ["Mad Science Tower"],
+        "minAttackFleetStrength": 500,
+        "attackRadius": 800,
+        "rewards": [
+            {
+                "name": "scienceNestDestroyed",
+                "money": 6000,
+                "rep": 3
+            },
+            {
+                "name": "scienceNestSquid",
+                "bonus": "SKY_SQUID",
+				"spawnWeight": 7,
+				"rep": 2
+            },
+            {
+                "name": "scienceNestHeavySteel",
+                "tech": "ADVANCED_METALLURGY",
+                "rep": 3
+            },
+            {
+                "name": "scienceNestComputers",
+                "tech": "COMPUTERS",
+                "rep": 3
+            },
+            {
+                "name": "scienceNestScience",
+                "research": 1000,
+                "spawnWeight": 2,
+                "rep": 3
+            },
+        ],
+        "shipsCanJoin": true
+    },
+	
+    {
+        "name": "pirates",
+        "heraldicStyle": "pirate",
+        "upgradeTo": "pirateKing",
+        "msUntilUpgrade": 1800000,
+        "msForUpgrade": 112000,
+        "upgradeMsPerRaidSuccess": 60000,
+        "spawnWeight": 50,
+        "needsRoad": false,
+        "income": { "base": 65, "AGE_OF_PIRACY": 130 },
+        "mapImage": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 656, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 688, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 656, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 688, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Pirate HQ", "Small Pirate Boarder"],
+        "additionalConstructions": ["Pirate Raider", "Small Pirate Boarder", "Small Pirate Raider", "Small Pirate Grenades", "Pirate Flagship"],
+        "incomeModifier": -15,
+        "homeFleet": ["Pirate HQ"],
+        "minAttackFleetStrength": 10,
+        "attackRadius": 500,
+        "minDifficultyLevel": "EASY",
+        "repToAttackWeight": 1.1,
+        "rewards": [
+            {
+                "name": "piratesDefeated",
+                "money": 2000,
+                "rep": 2,
+				"supplies": 40
+            }
+        ],
+        "shipsCanJoin": true
+    },
+    {
+        "name": "pirateKing",
+        "img": "pirates",
+        "heraldicStyle": "pirateKing",
+        "spawnWeight": 0,
+        "oneOnly": true,
+        "needsRoad": false,
+        "income": { "base": 175, "AGE_OF_PIRACY": 350 },
+        "mapImage": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 368, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 656, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 688, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 656, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 688, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Pirate King HQ", "Pirate Flagship"],
+        "additionalConstructions": ["Pirate Raider", "Pirate Flagship"],
+        "incomeModifier": -30,
+        "homeFleet": ["Pirate King HQ"],
+        "minAttackFleetStrength": 2000,
+        "attackRadius": 5000,
+        "unrest": 20,
+        "repToAttackWeight": 1.2,
+        "rewards": [
+            {
+                "name": "pirateKingDefeated",
+                "money": 6000,
+                "rep": 6,
+				"supplies": 100
+            }
+        ],
+        "shipsCanJoin": true
+    },
+    {
+        "name": "brigands",
+        "upgradeTo": "pirates",
+        "msUntilUpgrade": 500000,
+        "msForUpgrade": 112000,
+        "upgradeMsPerRaidSuccess": 90000,
+        "minTimeBetweenRaids": 80000,
+        "heraldicStyle": "brigand",
+        "spawnWeight": 30,
+        "needsRoad": true,
+        "income": { "base": 30, "AGE_OF_PIRACY": 60 },
+        "mapImage": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 208, "y": 368, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 368, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 336, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 368, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 336, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Brigand HQ", "Brigand Raider I"],
+        "additionalConstructions": ["Brigand Raider I", "Brigand Raider II", "Brigand APC", "Brigand Balloon", "Brigand Mammoth"],
+        "incomeModifier": -8,
+        "homeFleet": ["Brigand HQ"],
+        "minAttackFleetStrength": 300,
+        "attackRadius": 400,
+        "unrest": 5,
+        "maxDifficultyLevel": "NORMAL",
+        "repToAttackWeight": 0.5,
+        "rewards": [
+            {
+                "name": "brigandsDefeated",
+                "money": 800,
+                "rep": 1,
+				"supplies": 20
+            }
+        ],
+        "shipsCanJoin": true,
+    },
+    {
+        "name": "beehive",
+        "spawnWeight": 12,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Beehive"],
+        "additionalConstructions": ["Beehive"],
+        "incomeModifier": 0,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "beehiveCleared",
+                "money": 8000,
+            },
+            {
+                "name": "beehiveScience",
+                "research": 500,
+            }
+        ]
+    },
+    {
+        "name": "waspNest",
+        "spawnWeight": 10,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 544, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Wasp Nest"],
+        "additionalConstructions": ["Wasp Nest"],
+        "incomeModifier": -10,
+        "rewards": [
+            {
+                "name": "waspNestClearedMainspring",
+                "money": 6000,
+                "rep": 4,
+                "spawnWeight": 3
+            },
+            {
+                "name": "waspNestClearedTorpedoes",
+                "tech": "CYBERNETICS",
+                "rep": 4
+            },
+            {
+                "name": "waspNestScience",
+                "research": 500,
+                "rep": 4,
+                "spawnWeight": 2
+            }
+        ]
+    },
+    
+    {
+        "name": "parasiticWaspNest",
+        "deriveFrom": "waspNest",
+        "spawnWeight": 20,
+        "baseConstructions": ["Parasitic Wasp Nest"],
+        "additionalConstructions": ["Parasitic Wasp Nest"],
+        "incomeModifier": -20,
+        "rewards": [
+            {
+                "name": "waspNestClearedMainspring",
+                "money": 6000,
+                "rep": 5,
+                "spawnWeight": 1
+            },
+            {
+                "name": "waspNestClearedMainspring",
+                "money": 6000,
+                "rep": 5,
+                "spawnWeight": 3000,
+                "bonus": "PARASITIC_CLOCKWORK_WASPS_STUDIED"
+            },
+            {
+                "name": "waspNestClearedTorpedoes",
+                "tech": "CYBERNETICS",
+                "rep": 5,
+                "bonus": "PARASITIC_CLOCKWORK_WASPS_STUDIED",
+                "spawnWeight": 1000
+            },
+            {
+                "name": "waspNestScience",
+                "research": 1000,
+                "rep": 5,
+                "spawnWeight": 7000,
+                "bonus": "PARASITIC_CLOCKWORK_WASPS_STUDIED"
+            }
+        ]
+    },
+    
+    {
+        "name": "dragonNestWhite",
+        "img": "dragonNest",
+        "spawnWeight": 3,
+        "needsRoad": false,
+        "income": { "base": 20, "AGE_OF_MONSTERS": 40 },
+        "mapImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Dragon Nest", "White Dragon", "White Dragon"],
+        "additionalConstructions": ["White Dragon"],
+        "incomeModifier": -20,
+        "homeFleet": ["Dragon Nest", "White Dragon"],
+        "minAttackFleetStrength": 4000,
+        "attackRadius": 350,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "dragonNestHoard",
+                "money": 8000,
+                "rep": 4
+            },
+            {
+                "name": "dragonNestDefeated",
+                "money": 20,
+                "rep": 5
+            }
+        ]
+    },
+    
+    {
+        "name": "dragonNestBlack",
+        "img": "dragonNest",
+        "spawnWeight": 3,
+        "needsRoad": false,
+        "income": { "base": 20, "AGE_OF_MONSTERS": 40 },
+        "mapImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Dragon Nest", "Black Dragon", "Black Dragon"],
+        "additionalConstructions": ["Black Dragon"],
+        "incomeModifier": -20,
+        "homeFleet": ["Dragon Nest", "Black Dragon"],
+        "minAttackFleetStrength": 4000,
+        "attackRadius": 350,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "dragonNestHoard",
+                "money": 14000,
+                "rep": 4
+            },
+            {
+                "name": "dragonNestDefeated",
+                "money": 20,
+                "rep": 5
+            }
+        ]
+    },
+    
+    {
+        "name": "dragonNestGreen",
+        "img": "dragonNest",
+        "spawnWeight": 2,
+        "needsRoad": false,
+        "income": { "base": 20, "AGE_OF_MONSTERS": 40 },
+        "mapImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Dragon Nest", "Green Dragon", "Green Dragon"],
+        "additionalConstructions": ["Green Dragon"],
+        "incomeModifier": -20,
+        "homeFleet": ["Dragon Nest", "Green Dragon"],
+        "minAttackFleetStrength": 4000,
+        "attackRadius": 350,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "dragonNestHoard",
+                "money": 12000,
+                "rep": 4
+            },
+            {
+                "name": "dragonNestDefeated",
+                "money": 20,
+                "rep": 5
+            }
+        ]
+    },
+    
+    {
+        "name": "dragonNestGrey",
+        "img": "dragonNest",
+        "spawnWeight": 2,
+        "needsRoad": false,
+        "income": { "base": 20, "AGE_OF_MONSTERS": 40 },
+        "mapImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 160, "y": 384, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 720, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 656, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Dragon Nest", "Grey Dragon", "Grey Dragon"],
+        "additionalConstructions": ["Grey Dragon"],
+        "incomeModifier": -20,
+        "homeFleet": ["Dragon Nest", "Grey Dragon"],
+        "minAttackFleetStrength": 4000,
+        "attackRadius": 350,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "dragonNestHoard",
+                "money": 14000,
+                "rep": 4
+            },
+            {
+                "name": "dragonNestAcid",
+                "rep": 4,
+                "bonus": "ACID"
+            },
+            {
+                "name": "dragonNestDefeated",
+                "money": 20,
+                "rep": 5
+            }
+        ]
+    },
+    
+    {
+        "name": "jelly",
+        "spawnWeight": 9,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 432, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 448, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 432, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 448, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 400, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 432, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 400, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 432, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Aerial Jelly"],
+        "additionalConstructions": ["Aerial Jelly"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "jellyDefeated",
+                "rep": 3
+            }
+        ]
+    },
+    
+    {
+        "name": "kraken",
+        "spawnWeight": 1,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 464, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 464, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 464, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 464, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 336, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 368, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 336, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 368, "y": 320, "w": 32, "h": 32 },
+        "baseConstructions": ["Sky Kraken"],
+        "additionalConstructions": ["Sky Kraken"],
+        "incomeModifier": -30,
+        "isBiological": true,
+        "unrest": 20,
+        "minDifficultyLevel": "NORMAL",
+        "rewards": [
+            {
+                "name": "krakenDefeated",
+                "money": 1000,
+                "rep": 8
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians1",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian I"],
+        "additionalConstructions": ["Guardian I"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians2",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian II"],
+        "additionalConstructions": ["Guardian II"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians3",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian III"],
+        "additionalConstructions": ["Guardian III"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians4",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian IV"],
+        "additionalConstructions": ["Guardian IV"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians5",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian V"],
+        "additionalConstructions": ["Guardian V"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians6",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian VI"],
+        "additionalConstructions": ["Guardian VI"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians7",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian VII"],
+        "additionalConstructions": ["Guardian VII"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians8",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian VIII"],
+        "additionalConstructions": ["Guardian VIII"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians9",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian IX"],
+        "additionalConstructions": ["Guardian IX"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians10",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian X"],
+        "additionalConstructions": ["Guardian X"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians11",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian XI"],
+        "additionalConstructions": ["Guardian XI"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians12",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian XII"],
+        "additionalConstructions": ["Guardian XII"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians13",
+        "img": "guardian",
+        "spawnWeight": 2,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian XIII"],
+        "additionalConstructions": ["Guardian XIII"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "guardians14",
+        "img": "guardian",
+        "spawnWeight": 1,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "RUINS" }],
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 464, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 480, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Guardian XIV"],
+        "additionalConstructions": ["Guardian XIV"],
+        "unrest": 5,
+        "rewards": [
+            {
+                "name": "guardianHoard",
+                "money": 8000,
+                "rep": 5
+            },
+            {
+                "name": "guardianStone",
+                "tech": "FORTIFICATIONS",
+                "rep": 6
+            }
+        ]
+    },
+    
+    {
+        "name": "turtledove",
+        "spawnWeight": 24,
+        "needsRoad": false,
+        "income": 5,
+        "mapImage": { "src": "ui", "x": 496, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 512, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 496, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 512, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Turtledove", "Turtledove", "Turtledove Nest"],
+        "additionalConstructions": ["Turtledove"],
+        "isBiological": true,
+        "unrest": -5,
+        "rewards": [
+            {
+                "name": "turtleMeat",
+                "money": 500,
+                "spawnWeight": 10,
+				"supplies": 100
+            },
+            {
+                "name": "turtleArmour",
+                "bonus": "SHELL_ARMOUR",
+                "spawnWeight": 10,
+				"supplies": 50
+            },
+            {
+                "name": "turtleJewelry",
+                "money": 3000,
+                "spawnWeight": 5,
+				"supplies": 50
+            }
+        ]
+    },
+    
+    {
+        "name": "cultists",
+        "heraldicStyle": "cultist",
+        "upgradeTo": "cultistsSquid",
+        "upgradeNearingCompletionMessage": true,
+        "msUntilUpgrade": 1120000,
+        "msForUpgrade": 240000,
+        "spawnWeight": { "base": 18, "AGE_OF_MADNESS": 18000 },
+        "needsRoad": false,
+        "income": { "base": 40, "AGE_OF_MADNESS": 80 },
+        "specialTextWithBonuses": ["WORM_EYE_CULT"],
+        "mapImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Cultist Tower III"],
+        "additionalConstructions": ["Cultist Tower I", "Cultist Tower II", "Cultist Tower III", "Cultist Tower IV"],
+        "minDifficultyLevel": "EASY",
+        "rewards": [
+            {
+                "name": "cultistsDefeated",
+                "money": 2000,
+				"supplies": 50,
+                "rep": 4
+            }
+        ],
+        "shipsCanJoin": true,
+    },
+    
+    {
+        "name": "cultistsSquid",
+        "img": "cultists",
+        "heraldicStyle": "cultist",
+        "spawnWeight": 0,
+        "oneOnly": true,
+        "needsRoad": true,
+        "income": 100,
+        "incomeModifier": -30,
+        "specialTextWithBonuses": ["WORM_EYE_CULT"],
+        "mapImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Cultist Tower II", "Kraken Revenant"],
+        "additionalConstructions": ["Cultist Tower I", "Kraken Revenant"],
+        "unrest": 30,
+        "rewards": [
+            {
+                "name": "cultistsSquidDefeated",
+                "money": 4000,
+                "supplies": 100,
+                "rep": 8
+            }
+        ]
+    },
+    {
+        "name": "moonDiskNest",
+        "spawnWeight": 4,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 560, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 576, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 560, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 576, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 336, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 368, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 336, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 368, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Moon Disk"],
+        "additionalConstructions": ["Moon Disk"],
+        "incomeModifier": -20,
+        "isBiological": false,
+        "unrest": 20,
+        "minDifficultyLevel": "NORMAL",
+        "rewards": [
+            {
+                "name": "moonDiskRep",
+                "rep": 9,
+                "spawnWeight": 1
+            },
+            {
+                "name": "moonDiskResearch",
+                "research": 2000,
+                "rep": 5,
+                "spawnWeight": 3
+            },
+            {
+                "name": "moonDiskFragments",
+                "rep": 5,
+                "bonus": "MOON_FRAGMENTS",
+                "spawnWeight": 10
+            }
+        ]
+    },
+    {
+        "name": "gargoyleNest1",
+        "img": "gargoyleNest",
+        "spawnWeight": 3,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Gargoyles1"],
+        "additionalConstructions": ["Gargoyles1"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargoylesResearch",
+                "research": 500,
+                "rep": 2,
+                "spawnWeight": 3
+            },
+            {
+                "name": "gargoylesLoot",
+                "rep": 2,
+                "money": 1000,
+                "spawnWeight": 2
+            },
+            {
+                "name": "gargoylesAcid",
+                "rep": 2,
+                "spawnWeight": 3,
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "gargoyleNest2",
+        "img": "gargoyleNest",
+        "spawnWeight": 3,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Gargoyles2"],
+        "additionalConstructions": ["Gargoyles2"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargoylesResearch",
+                "research": 500,
+                "rep": 2,
+                "spawnWeight": 3
+            },
+            {
+                "name": "gargoylesLoot",
+                "rep": 2,
+                "money": 1000,
+                "spawnWeight": 2
+            },
+            {
+                "name": "gargoylesAcid",
+                "rep": 2,
+                "spawnWeight": 3,
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "gargoyleNest3",
+        "img": "gargoyleNest",
+        "spawnWeight": 3,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Gargoyles3"],
+        "additionalConstructions": ["Gargoyles3"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargoylesResearch",
+                "research": 500,
+                "rep": 2,
+                "spawnWeight": 3
+            },
+            {
+                "name": "gargoylesLoot",
+                "rep": 2,
+                "money": 1000,
+                "spawnWeight": 2
+            },
+            {
+                "name": "gargoylesAcid",
+                "rep": 2,
+                "spawnWeight": 3,
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "gargoyleNest4",
+        "img": "gargoyleNest",
+        "spawnWeight": 3,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Gargoyles4"],
+        "additionalConstructions": ["Gargoyles4"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargoylesResearch",
+                "research": 500,
+                "rep": 2,
+                "spawnWeight": 3
+            },
+            {
+                "name": "gargoylesLoot",
+                "rep": 2,
+                "money": 1000,
+                "spawnWeight": 2
+            },
+            {
+                "name": "gargoylesAcid",
+                "rep": 2,
+                "spawnWeight": 3,
+                "bonus": "ACID"
+            }
+        ]
+    },
+    {
+        "name": "gargoyleNest5",
+        "img": "gargoyleNest",
+        "spawnWeight": 3,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 352, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 368, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 256, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 256, "w": 32, "h": 32 },
+        "baseConstructions": ["Gargoyles5"],
+        "additionalConstructions": ["Gargoyles5"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "rewards": [
+            {
+                "name": "gargoylesResearch",
+                "research": 500,
+                "rep": 2,
+                "spawnWeight": 3
+            },
+            {
+                "name": "gargoylesLoot",
+                "rep": 2,
+                "money": 1000,
+                "spawnWeight": 2
+            },
+            {
+                "name": "gargoylesAcid",
+                "rep": 2,
+                "spawnWeight": 3,
+                "bonus": "ACID"
+            }
+        ]
+    },
+    
+    {
+        "name": "shellwalker",
+        "spawnWeight": 4,
+        "needsRoad": true,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 592, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 608, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 592, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 608, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 400, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 432, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 400, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 432, "y": 320, "w": 32, "h": 32 },
+        "baseConstructions": ["Shellwalker"],
+        "additionalConstructions": ["Shellwalker"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "unrest": 20,
+        "minDifficultyLevel": "NORMAL",
+        "rewards": [
+            {
+                "name": "shellwalkerCash",
+                "money": 10000,
+                "rep": 6
+            },
+            {
+                "name": "shellWalkerScience",
+                "research": 1500,
+                "rep": 6,
+            },
+            {
+                "name": "shellWalkerTorps",
+                "tech": "CYBERNETICS",
+                "rep": 6,
+            },
+            {
+                "name": "shellWalkerMetallurgy",
+                "tech": "METALLURGY",
+                "rep": 6,
+            },
+            {
+                "name": "shellWalkerLegs",
+                "tech": "ARTICULATED_MACHINERY",
+                "rep": 6,
+            },
+            {
+                "name": "shellWalkerMetallurgy2",
+                "tech": "ADVANCED_METALLURGY",
+                "rep": 6,
+            },
+            {
+                "name": "shellWalkerShapedHulls",
+                "tech": "SHAPED_HULLS",
+                "rep": 6,
+            },
+            {
+                "name": "shellWalkerBiomimetics",
+                "tech": "BIOMIMETICS",
+                "rep": 6,
+            }
+        ]
+    },
+    {
+        "name": "giantplant",
+        "spawnWeight": 7,
+        "needsRoad": false,
+        "income": 0,
+        "landscapeTypes": [{ "spawnWeight": 1, "name": "SUSPENDIUM_BOG" }],
+        "mapImage": { "src": "ui", "x": 384, "y": 384, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 384, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 384, "y": 384, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 384, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 528, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 560, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 528, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 560, "y": 320, "w": 32, "h": 32 },
+        "baseConstructions": ["Giant Plant"],
+        "additionalConstructions": [],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "minDifficultyLevel": "EASY",
+        "rewards": [
+            {
+                "name": "giantPlantResearch",
+                "research": 1000,
+                "rep": 3,
+                "spawnWeight": 3
+            },
+            {
+                "name": "giantPlantThanks",
+                "rep": 4,
+                "money": 500,
+                "spawnWeight": 2
+            }
+        ]
+    },
+    {
+        "name": "clockcubes",
+        "spawnWeight": 5,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 496, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 0, "y": 400, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 496, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 0, "y": 400, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 464, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 496, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 464, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 496, "y": 320, "w": 32, "h": 32 },
+        "baseConstructions": ["Tentacube", "Sawcube", "Beamcube"],
+        "additionalConstructions": [],
+        "incomeModifier": -10,
+        "rewards": [
+            {
+                "name": "clockCubeResearch",
+                "research": 1000,
+                "rep": 3,
+            },
+            {
+                "name": "clockCubeMaterials",
+                "money": 2000,
+                "rep": 3,
+            },
+            {
+                "name": "clockCubeComputers",
+                "rep": 3,
+                "tech": "COMPUTERS"
+            },
+            {
+                "name": "clockCubeCybernetics",
+                "rep": 3,
+                "tech": "CYBERNETICS"
+            },
+            {
+                "name": "clockCubeBiomimetics",
+                "rep": 3,
+                "tech": "BIOMIMETICS"
+            },
+            {
+                "name": "clockCubeSuspendiumProjection",
+                "rep": 3,
+                "tech": "SUSPENDIUM_CANNON"
+            }
+        ]
+    },
+    {
+        "name": "anemoneNest",
+        "spawnWeight": 10,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 544, "y": 448, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 560, "y": 448, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 544, "y": 448, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 560, "y": 448, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 320, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 320, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 320, "w": 32, "h": 32 },
+        "baseConstructions": ["Giant Land Anemone"],
+        "additionalConstructions": ["Giant Land Anemone"],
+        "incomeModifier": -10,
+        "isBiological": true,
+        "unrest": 10,
+        "rewards": [
+            {
+                "name": "anemoneRep",
+                "rep": 5
+            },
+            {
+                "name": "anemoneScience",
+                "research": 2000,
+                "rep": 3
+            },
+            {
+                "name": "anemoneMoney",
+                "money": 2000,
+                "rep": 3
+            }
+        ]
+    },
+]

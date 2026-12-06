@@ -1,0 +1,916 @@
+[
+    {
+        "name": "CHARGE",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "charges": [
+            { "x": 0, "y": 0, "w": 32, "h": 32 }
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 32, "h": 32 }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" }
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "FESS",
+        "detailPrefix": "fess_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE1", "CHARGE0" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 }
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 28, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 28, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 185, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" }
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PALE",
+        "detailPrefix": "pale_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE1", "CHARGE0" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 }
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 27, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 27, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 148, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" }
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "QUARTERLY",
+        "tinctures": 4,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE1", "CHARGE1", "TINCTURE2", "CHARGE2", "TINCTURE3", "CHARGE3" ],
+        "charges": [
+            { "x": 0, "y": 0, "w": 16, "h": 16 },
+            { "x": 16, "y": 0, "w": 16, "h": 16 },
+            { "x": 0, "y": 16, "w": 16, "h": 16 },
+            { "x": 16, "y": 16, "w": 16, "h": 16 }
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 16, "h": 16 },
+            { "x": 18, "y": 2, "w": 16, "h": 16 },
+            { "x": 2, "y": 18, "w": 16, "h": 16 },
+            { "x": 18, "y": 18, "w": 16, "h": 16 }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE1" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 0, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE2" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 16, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE3" },
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE1" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 0, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE2" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 16, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE3" },
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+            { "src": "heraldry", "x": 185, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE2" },
+            { "src": "heraldry", "x": 222, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE3" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PARTY_PER_PALE",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE1", "CHARGE1" ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 0, "y": 8, "w": 16, "h": 16 },
+            { "x": 16, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 10, "w": 16, "h": 16 },
+            { "x": 18, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PARTY_PER_FESS",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE1", "CHARGE1" ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 8, "y": 0, "w": 16, "h": 16 },
+            { "x": 8, "y": 16, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 2, "w": 16, "h": 16 },
+            { "x": 10, "y": 18, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 5, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 5, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 111, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "CHIEF",
+        "tinctures": 2,
+        "detailPrefix": "chief_",
+        "onTop": [ "TINCTURE1", "CHARGE0", ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 8, "y": 0, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 2, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" },
+            { "app": { "src": "heraldry", "x": 5, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" },
+            { "app": { "src": "unlit_heraldry", "x": 5, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+            { "src": "heraldry", "x": 111, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "BORDURE",
+        "detailPrefix": "bordure_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 23, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 23, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PARTY_PER_CHEVRON",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE1", "CHARGE1" ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 8, "y": 0, "w": 16, "h": 16 },
+            { "x": 8, "y": 16, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 2, "w": 16, "h": 16 },
+            { "x": 10, "y": 22, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 15, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 15, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 481, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PARTY_PER_BEND_SINISTER",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE1", "CHARGE1" ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 0, "y": 0, "w": 16, "h": 16 },
+            { "x": 16, "y": 16, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 16, "h": 16 },
+            { "x": 18, "y": 18, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 10, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 10, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 296, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "SCARPE",
+        "detailPrefix": "scarpe_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE0", "CHARGE1", "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 0, "y": 0, "w": 16, "h": 16 },
+            { "x": 16, "y": 16, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 16, "h": 16 },
+            { "x": 18, "y": 18, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 32, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 32, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 333, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "THREE",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "numCharges": 1,
+        "charges": [
+            { "x": 8, "y": 16, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE0" }
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 18, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 2, "y": 2, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 18, "y": 2, "w": 16, "h": 16, "tincture": "CHARGE0" }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" }
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "COUNTERCHARGED",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "numCharges": 1,
+        "charges": [
+            { "x": 0, "y": 0, "w": 32, "h": 32, "leftOnly": true },
+            { "x": 0, "y": 0, "w": 32, "h": 32, "tincture": "TINCTURE0", "rightOnly": true },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 32, "h": 32, "leftOnly": true },
+            { "x": 2, "y": 2, "w": 32, "h": 32, "tincture": "TINCTURE0", "rightOnly": true },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "CHARGE0" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "CHARGE0" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "CHARGE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PER_FESS_COUNTERCHANGED",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "numCharges": 1,
+        "charges": [
+            { "x": 0, "y": 0, "w": 32, "h": 32, "topOnly": true },
+            { "x": 0, "y": 0, "w": 32, "h": 32, "tincture": "TINCTURE0", "bottomOnly": true },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 32, "h": 32, "topOnly": true },
+            { "x": 2, "y": 2, "w": 32, "h": 32, "tincture": "TINCTURE0", "bottomOnly": true },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 5, "y": 8 }, "w": 32, "h": 32, "tincture": "CHARGE0" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 5, "y": 8 }, "w": 32, "h": 32, "tincture": "CHARGE0" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 111, "y": 151, "w": 36, "h": 41, "tincture": "CHARGE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "QUARTERLY_COUNTERCHANGED",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "numCharges": 1,
+        "charges": [
+            { "x": 0, "y": 0, "w": 32, "h": 32, "topOnly": true, "leftOnly": true },
+            { "x": 0, "y": 0, "w": 32, "h": 32, "tincture": "TINCTURE0", "bottomOnly": true, "leftOnly": true },
+            { "x": 0, "y": 0, "w": 32, "h": 32, "bottomOnly": true, "rightOnly": true, "tincture": "CHARGE0" },
+            { "x": 0, "y": 0, "w": 32, "h": 32, "tincture": "TINCTURE0", "topOnly": true, "rightOnly": true }
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 32, "h": 32, "topOnly": true, "leftOnly": true },
+            { "x": 2, "y": 2, "w": 32, "h": 32, "tincture": "TINCTURE0", "bottomOnly": true, "leftOnly": true },
+            { "x": 2, "y": 2, "w": 32, "h": 32, "bottomOnly": true, "rightOnly": true, "tincture": "CHARGE0" },
+            { "x": 2, "y": 2, "w": 32, "h": 32, "tincture": "TINCTURE0", "topOnly": true, "rightOnly": true }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 0, "y": 16, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 16, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE0" },
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 0, "y": 16, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 16, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE0" },
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "CHARGE0" },
+            { "src": "heraldry", "x": 185, "y": 151, "w": 36, "h": 41, "tincture": "CHARGE0" },
+            { "src": "heraldry", "x": 222, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "THREE_COUNTERCHANGED",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0" ],
+        "numCharges": 1,
+        "charges": [
+            { "x": 8, "y": 16, "w": 16, "h": 16, "tincture": "CHARGE0", "leftOnly": true },
+            { "x": 8, "y": 16, "w": 16, "h": 16, "tincture": "TINCTURE0", "rightOnly": true },
+            { "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE0" }
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 18, "w": 16, "h": 16, "tincture": "CHARGE0", "leftOnly": true },
+            { "x": 10, "y": 18, "w": 16, "h": 16, "tincture": "TINCTURE0", "rightOnly": true },
+            { "x": 2, "y": 2, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 18, "y": 2, "w": 16, "h": 16, "tincture": "TINCTURE0" }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "CHARGE0" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "CHARGE0" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "CHARGE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "THREE_DIFFERENT",
+        "tinctures": 1,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE0", "CHARGE1", "TINCTURE0", "CHARGE2" ],
+        "numCharges": 3,
+        "charges": [
+            { "x": 8, "y": 16, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE1" },
+            { "x": 16, "y": 0, "w": 16, "h": 16, "tincture": "CHARGE2" }
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 18, "w": 16, "h": 16, "tincture": "CHARGE0" },
+            { "x": 2, "y": 2, "w": 16, "h": 16, "tincture": "CHARGE1" },
+            { "x": 18, "y": 2, "w": 16, "h": 16, "tincture": "CHARGE2" }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "ON_BEND",
+        "tinctures": 2,
+        "detailPrefix": "on_bend_",
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE1", "CHARGE0" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 29, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 29, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 222, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "ON_BEND_SINISTER",
+        "tinctures": 2,
+        "detailPrefix": "on_bend_sinister_",
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE1", "CHARGE0" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 30, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 30, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 259, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "ON_CROSS",
+        "tinctures": 2,
+        "detailPrefix": "on_cross_",
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE1", "CHARGE0" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 34, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 34, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 407, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "SALTIRE",
+        "tinctures": 2,
+        "detailPrefix": "saltire_",
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 35, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 35, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 444, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "PALY",
+        "tinctures": 2,
+        "detailPrefix": "paly_",
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 16 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 16 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 279, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "BARRY",
+        "tinctures": 2,
+        "detailPrefix": "barry_",
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 23, "y": 16 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 23, "y": 16 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 327, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "DIMIDIATED",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE1", "CHARGE1" ],
+        "adjacent": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 0, "y": 0, "w": 32, "h": 32, "leftOnly": true },
+            { "x": 0, "y": 0, "w": 32, "h": 32, "rightOnly": true },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 32, "h": 32, "leftOnly": true },
+            { "x": 2, "y": 2, "w": 32, "h": 32, "rightOnly": true },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 3, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "BENDY",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 23 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 23 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 391, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "BENDY_SINISTER",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 23, "y": 23 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 23, "y": 23 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 439, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "CHEVRONNY",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 30 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 30 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 503, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "CHEVRONNY_INVERTED",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 23, "y": 30 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 23, "y": 30 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 0, "y": 551, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "ORLE",
+        "detailPrefix": "orle_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 24, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 24, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "ORLE_ONLY",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 24, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 24, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 37, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "DOUBLE_TRESSURE",
+        "detailPrefix": "double_tressure_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "CHARGE0", "TINCTURE0", "TINCTURE1" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 26, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 26, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 111, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 },
+    },
+    {
+        "name": "GYRONNY",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 38, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 38, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 703, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "CHEQUY",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 39, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 39, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 740, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "BEND",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 29, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 29, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 222, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "BEND_SINISTER",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1" ],
+        "charges": [],
+        "shieldCharges": [],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 30, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 30, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 259, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "FLAUNCHES",
+        "detailPrefix": "flaunches_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE0", "CHARGE0" ],
+        "charges": [
+            { "x": 8, "y": 8, "w": 16, "h": 16 }
+        ],
+        "shieldCharges": [
+            { "x": 10, "y": 10, "w": 16, "h": 16 }
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 40, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 40, "y": 8 }, "w": 32, "h": 32, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 555, "y": 215, "w": 36, "h": 41, "tincture": "TINCTURE1" }
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+    {
+        "name": "CANTON",
+        "detailPrefix": "canton_",
+        "tinctures": 2,
+        "onTop": [ "TINCTURE0", "TINCTURE1", "TINCTURE1", "CHARGE0" ],
+        "charges": [
+            { "x": 0, "y": 0, "w": 16, "h": 16 },
+        ],
+        "shieldCharges": [
+            { "x": 2, "y": 2, "w": 16, "h": 16 },
+        ],
+        "apps": [
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE1" }
+        ],
+        "unlitApps": [
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 32, "h": 32, "tincture": "TINCTURE0" },
+            { "app": { "src": "unlit_heraldry", "x": 2, "y": 8 }, "x": 0, "y": 0, "w": 16, "h": 16, "tincture": "TINCTURE1" }
+        ],
+        "shieldImages": [
+            { "src": "heraldry", "x": 0, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE1" },
+            { "src": "heraldry", "x": 37, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+            { "src": "heraldry", "x": 185, "y": 151, "w": 36, "h": 41, "tincture": "TINCTURE0" },
+        ],
+        "shieldOutline": { "src": "heraldry", "x": 0, "y": 87, "w": 36, "h": 41 }
+    },
+]

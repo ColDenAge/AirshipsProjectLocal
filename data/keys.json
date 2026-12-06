@@ -1,0 +1,239 @@
+{
+	"___comment": "The first group in each connected list is connected to the rest of the groups in the list.",
+    "connected": [
+        [ "General", "Navigation", "Edit_Arms", "Combat", "Move_troops_", "Edit", "Defenses", "Combat_Setup" ],
+        [ "Navigation", "Combat", "Move_troops_", "Edit", "Defenses", "Combat_Setup", "mode_conquest" ]
+    ],
+    "groups": [
+        {
+            "name": "General",
+            "keys": [
+                [ "leave", "L", "Leave" ],
+                [ "zoom_in", "ADD", "Zoom_in" ],
+                [ "zoom_out", "SUBTRACT", "Zoom_out" ]
+            ]
+        },
+        {
+            "name": "Navigation",
+            "keys": [
+                [ "up", "W", "Up" ],
+                [ "down", "S", "Down" ],
+                [ "left", "A", "Left" ],
+                [ "right", "D", "Right" ]
+            ]
+        },
+        {
+            "name": "Edit_Arms",
+            "keys": [
+                [ "register_arms", "R", "Register" ],
+                [ "random_arms", "A", "Random" ],
+                [ "variation_arms", "V", "Variation" ]
+            ]
+        },
+        {
+            "name": "Combat",
+            "keys": [
+                [ "move_ship", "M", "Move_" ],
+                [ "ram", "R", "Ram_" ],
+                [ "ground_ship", "G", "Ground_ship_" ],
+                [ "board_ship", "B", "Board_ship_" ],
+                [ "target_ship", "T", "Target_ship_" ],
+                [ "tether_ship", "J", "Launch_tether_at_" ],
+                [ "cut_tethers", "K", "Cut_tethers" ],
+                [ "focus_on_firefighting", "F", "Focus_on_firefighting" ],
+                [ "focus_on_repair", "E", "Focus_on_repair" ],
+                [ "focus_on_moving", "V", "Focus_on_moving" ],
+                [ "focus_on_shooting", "O", "Focus_on_shooting" ],
+                [ "hold_fire", "H", "Hold_fire" ],
+                [ "aimed_fire", "I", "Aimed_fire" ],
+                [ "normal_fire", "N", "Normal_fire" ],
+                [ "rapid_fire", "P", "Rapid_fire" ],
+                [ "cycle_selection", "TAB", "Cycle_selection" ],
+                [ "combat_pause", "SPACE", "Pause" ],
+                [ "STAY_PUT", "U", "aircraft_STAY_PUT" ],
+                [ "NORMAL", "Y", "aircraft_NORMAL" ],
+                [ "GUARD", "Q", "aircraft_GUARD" ],
+                [ "INTERCEPT", "X", "aircraft_INTERCEPT" ],
+                [ "ATTACK", "Z", "aircraft_ATTACK" ],
+                [ "direct_control", "C", "Take_Direct_Control"],
+                [ "direct_flip", "Q", "Flip"],
+                [ "releaseOneUseWeapons", "COMMA", "releaseOneUseWeapons"],
+                [ "releaseOneUseLift", "PERIOD", "releaseOneUseLift" ],
+                [ "releaseOneUsePropulsion", "SLASH", "releaseOneUsePropulsion" ],
+                ["SMOKESCREEN","shift-S","ability_SMOKESCREEN"],
+                ["FLANK","shift-F","ability_FLANK"],
+                ["IMPROVISE_MUNITIONS","shift-M","ability_IMPROVISE_MUNITIONS"],
+                ["SCAVENGE_MATERIALS","shift-R","ability_SCAVENGE_MATERIALS"],
+                ["SCAVENGE_FUEL","shift-F","ability_SCAVENGE_FUEL"],
+                ["ENGINEERING_MIRACLE","shift-E","ability_ENGINEERING_MIRACLE"],
+                ["NECROMANTIC_INCANTATION","shift-N","ability_NECROMANTIC_INCANTATION"],
+                ["EXTINGUISH","shift-X","ability_EXTINGUISH"],
+                ["BURST_OF_SPEED","shift-B","ability_BURST_OF_SPEED"],
+                ["SUPERCHARGE_SUSPENDIUM","shift-U","ability_SUPERCHARGE_SUSPENDIUM"],
+                ["FEAR","shift-5","ability_FEAR"],
+                ["DOUBLE_TIME","shift-D","ability_DOUBLE_TIME"],
+                ["TAUNT","shift-T","ability_TAUNT"],
+                ["BLINDING_GLIMMER","shift-G","ability_BLINDING_GLIMMER"],
+                ["CROSSWINDS","shift-C","ability_CROSSWINDS"],
+                ["CRIPPLING_SHOT","shift-I","ability_CRIPPLING_SHOT"],
+                ["DISARMING_SHOT","shift-J","ability_DISARMING_SHOT"],
+                ["PARALYSIS","shift-P","ability_PARALYSIS"],
+                ["TURNABOUT","shift-V","ability_TURNABOUT"],
+                ["GUST_OF_WIND","shift-W","ability_GUST_OF_WIND"],
+                ["AERIAL_ACE","shift-L","ability_AERIAL_ACE"],
+                ["AIR_SUPPORT","shift-A","ability_AIR_SUPPORT"],
+                ["PERSONAL_GUARD","shift-3","ability_PERSONAL_GUARD"],
+                ["LAST_STAND","shift-4","ability_LAST_STAND"],
+                ["SINKHOLE","shift-K","ability_SINKHOLE"],
+                ["SUDDEN_STORM","shift-O","ability_SUDDEN_STORM"],
+                ["MOMENT_OF_DOUBT","shift-2","ability_MOMENT_OF_DOUBT"],
+                ["HYSTERICAL_BLINDNESS","shift-Y","ability_HYSTERICAL_BLINDNESS"],
+                ["EARTHQUAKE","shift-Q","ability_EARTHQUAKE"],
+                ["CRASH_ZONE","shift-Z","ability_CRASH_ZONE"],
+                ["EMERGENCY_ORDERS","shift-1","ability_EMERGENCY_ORDERS"],
+                ["HIGH_STORM","shift-H","ability_HIGH_STORM"]
+            ]
+        },
+        {
+            "name": "Move_",
+            "keys": [
+                [ "move_tool_flip", "F", "Flip" ],
+                [ "move_tool_flip_then_move", "G", "movemode_FLIP_THEN_MOVE" ],
+                [ "move_tool_move_then_flip", "H", "movemode_MOVE_THEN_FLIP" ]
+            ]
+        },
+        {
+            "name": "Move_troops_",
+            "keys": [
+                [ "move_troops", "M", "Move_troops_" ],
+                [ "cancel_move_troops", "C", "Cancel" ]
+            ]
+        },
+        {
+            "name": "Edit",
+            "keys": [
+                [ "edit_remove", "K", "Remove"],
+                [ "edit_duplicate", "H", "Duplicate_verb"],
+                [ "edit_fill", "I", "Fill"],
+                [ "edit_mode_MODULES", "M", "editmode_MODULES"],
+                [ "edit_mode_ARMOUR", "R", "editmode_ARMOUR"],
+                [ "edit_mode_PAINT", "P", "editmode_PAINT"],
+                [ "edit_mode_DECALS", "E", "editmode_DECALS"],
+                [ "SaveDesignButton_V", "V", "Save_design"],
+                [ "FlipShipButton_F", "F", "Flip"],
+                [ "StopPlacingShipsButton_P", "P", "Stop_placing"],
+                [ "OpenDesignButton_T", "O", "Open_design"],
+                [ "UndoRedoButton_Z", "Z", "undo"],
+                [ "UndoRedoButton_Y", "Y", "redo"],
+                [ "OverlaysToggle_U", "U", "Overlays"],
+				[ "TechFilterToggle_T", "T", "Filter_Techs"],
+                [ "module_flip", "X", "Flip_module" ],
+                [ "module_flip_vertical", "C", "Flip_module_vertically"],
+				[ "module_variant", "N", "Module_variant"],
+                [ "ReplaceButton_SLASH", "SLASH", "Replace_" ]
+            ]
+        },
+        {
+            "name": "Defenses",
+            "keys": [
+                [ "DoBuildFromStrategicButton_B", "B", "Build" ],
+                [ "LandscapeEditorToggle_E", "E", "Edit_Landscape" ],
+                [ "BuildFromDesignButton_I", "I", "Build_AIRSHIP" ],
+                [ "BuildFromDesignButton_B", "B", "Build_BUILDING" ],
+                [ "BuildFromDesignButton_N", "N", "Build_LANDSHIP" ]
+            ]
+        },
+        {
+            "name": "Combat_Setup",
+            "keys": [
+                [ "StartCombatButton_T", "T", "Start" ],
+                [ "AddConstructionButton_I", "I", "Add_AIRSHIP" ],
+                [ "AddConstructionButton_N", "N", "Add_LANDSHIP" ],
+                [ "AddConstructionButton_B", "B", "Add_BUILDING" ]
+            ]
+        },
+        {
+            "name": "mode_conquest",
+            "keys": [
+                [ "strategic_menu", "M", "Menu" ],
+                [ "strategic_research", "R", "Research" ],
+                [ "strategic_empire_details", "E", "Empire_Details" ],
+                [ "strategic_diplomacy", "I", "Diplomacy" ],
+                [ "strategic_city_view", "V", "View_City" ],
+                [ "strategic_city_create_ship", "C", "Create_ship" ],
+                [ "strategic_city_build_ship", "B", "Build_ship" ],
+                [ "strategic_city_create_landship", "N", "Create_landship" ],
+                [ "strategic_city_build_landship", "L", "Build_landship" ],
+                [ "strategic_city_defences", "F", "Defenses" ],
+                [ "strategic_city_spy", "P", "Send_Spy_Sx" ],
+                [ "strategic_pause", "SPACE", "Pause" ]
+            ]
+        },
+        {
+            "name": "conquest_menu",
+            "keys": [
+                [ "strategic_menu_save", "V", "Save" ],
+                [ "strategic_menu_open", "O", "Open" ],
+                [ "strategic_menu_quit", "Q", "Quit" ],
+                [ "strategic_menu_back_to_game", "B", "Back_to_game" ]
+            ]
+        },
+        {
+            "name": "Main_Menu",
+            "keys": [
+                [ "main_menu_AIRSHIP_ACADEMY", "T", "submenu_AIRSHIP_ACADEMY" ],
+                [ "main_menu_MISSIONS", "I", "submenu_MISSIONS" ],
+                [ "main_menu_CONQUEST", "C", "submenu_CONQUEST" ],
+                [ "main_menu_DESIGN_AND_FIGHT", "D", "submenu_DESIGN_AND_FIGHT" ],
+                [ "main_menu_REPLAY", "R", "submenu_REPLAY" ],
+                [ "main_menu_MULTIPLAYER", "M", "submenu_MULTIPLAYER" ],
+                [ "main_menu_SETTINGS_AND_INFO", "S", "submenu_SETTINGS_AND_INFO" ]
+            ]
+        },
+        {
+            "name": "submenu_CONQUEST",
+            "keys": [
+                [ "menu_conquest_new", "N", "New_Game" ],
+                [ "menu_conquest_open", "O", "Open_Game" ]
+            ]
+        },
+        {
+            "name": "submenu_DESIGN_AND_FIGHT",
+            "keys": [
+                [ "menu_edit_combat", "C", "Combat" ],
+                [ "menu_edit_open_combat", "O", "Open_Combat" ],
+                [ "menu_edit_airship", "E", "Airship_Editor" ],
+                [ "menu_edit_building", "B", "Building_Editor" ],
+                [ "menu_edit_landship", "N", "Landship_Editor" ]
+            ]
+        },
+        {
+            "name": "submenu_MULTIPLAYER",
+            "keys": [
+                [ "menu_multiplayer_multiplayer", "M", "Online_Multiplayer" ],
+                [ "menu_multiplayer_combat_host", "H", "Host_LAN_Game" ],
+                [ "menu_multiplayer_combat_join", "J", "Join_LAN_Game" ],
+                [ "menu_multiplayer_conquest_host", "E", "Host_Strategic_LAN_Game" ],
+                [ "menu_multiplayer_conquest_join", "C", "Join_Strategic_LAN_Game" ],
+                [ "menu_multiplayer_conquest_open", "O", "Open_Strategic_LAN_Game" ]
+            ]
+        },
+        {
+            "name": "submenu_SETTINGS_AND_INFO",
+            "keys": [
+                [ "menu_settings_settings", "S", "Settings" ],
+                [ "menu_settings_keys", "K", "Key_Configuration" ],
+                [ "menu_settings_mods", "M", "Mods" ]
+            ]
+        },
+        {
+            "name": "submenu_MISSIONS",
+            "keys": [
+                [ "mission_create", "C", "Create_Mission" ],
+                [ "mission_play", "P", "Play" ],
+                [ "mission_edit", "E", "Edit" ],
+                [ "mission_add_from_file", "I", "Add_Mission_from_File" ]
+            ]
+        }
+    ]
+}

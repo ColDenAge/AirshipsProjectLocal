@@ -1,0 +1,823 @@
+[
+    {
+		"name": "NO_BONUS"
+    },
+    {
+		"name": "INDUSTRIAL_REVOLUTION",
+        "minStartTime": 2000000,
+        "pattern": 19,
+        "eraImg": { "src": "factory.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+        "eraIcon": { "src": "ui", "x": 224, "y": 384 },
+        "endEraMeter": "workerUnrestMeter",
+        "endEraMeterIcon": { "src": "ui", "x": 112, "y": 368 },
+        "eraEnderReward": {
+            "base": {
+                "name": "indRevEnd",
+                "title": "indRevEndT",
+                "rep": 5,
+                "img": { "src": "riots.jpg" },
+                "endsEraModifier": "INDUSTRIAL_REVOLUTION",
+                "startEraModifier": "AGE_OF_UNREST"
+            },
+            "REVOLUTION": {
+                "name": "indRevEndRev",
+                "title": "indRevEndRevT",
+                "rep": 15,
+                "img": { "src": "riots.jpg" },
+                "endsEraModifier": "INDUSTRIAL_REVOLUTION",
+                "startEraModifier": "AGE_OF_UNREST"
+            }
+        },
+        "eraNonEnderReward": {
+            "base": {
+                "name": "indRevEnd",
+                "title": "indRevEndT",
+                "rep": -5,
+                "img": { "src": "riots.jpg" },
+                "endsEraModifier": "INDUSTRIAL_REVOLUTION",
+                "startEraModifier": "AGE_OF_UNREST"
+            },
+            "REVOLUTION": {
+                "name": "indRevEndRev",
+                "title": "indRevEndRevT",
+                "rep": 10,
+                "img": { "src": "riots.jpg" },
+                "endsEraModifier": "INDUSTRIAL_REVOLUTION",
+                "startEraModifier": "AGE_OF_UNREST"
+            }
+        }
+	},
+    {
+		"name": "AGE_OF_PIETY",
+		"pattern": 9,
+        "eraIcon": { "src": "unlit_heraldry", "x": 592, "y": 0 },
+        "eraImg": { "src": "temple" },
+        "eraStartSpawnUpgrade": "holySite",
+        "doNotSpawnUpgradeInEmpiresWithBonus": "WORM_EYE_CULT",
+        "eraStartSpawnNumUpgrades": 3,
+        "eraEndsWhenControllingUpgrades": true,
+        "desc": { "base": "age_desc_AGE_OF_PIETY", "WORM_EYE_CULT": "age_desc_AGE_OF_PIETY_cult" },
+        "effectsDesc": "age_fx_AGE_OF_PIETY",
+        "eraEnderReward": {
+            "base": {
+                "name": "pietyVictory",
+                "title": "pietyVictoryT",
+                "rep": 20,
+                "img": { "src": "temple" },
+                "endsEraModifier": "AGE_OF_PIETY"
+            },
+            "WORM_EYE_CULT": {
+                "name": "pietyVictoryCult",
+                "title": "pietyVictoryCultT",
+                "bonus": "GREATER_CULT",
+                "destroyAllUpgrades": "holySite",
+                "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                "endsEraModifier": "AGE_OF_PIETY"
+            }
+        },
+        "eraNonEnderReward": {
+            "base": {
+                "base": {
+                    "name": "pietyOtherVictory",
+                    "title": "pietyOtherVictoryT",
+                    "rep": -5,
+                    "img": { "src": "temple" },
+                    "endsEraModifier": "AGE_OF_PIETY"
+                },
+                "WORM_EYE_CULT": {
+                    "name": "pietyOtherVictoryOtherCult",
+                    "title": "pietyOtherVictoryOtherCultT",
+                    "rep": -5,
+                    "destroyAllUpgrades": "holySite",
+                    "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                    "endsEraModifier": "AGE_OF_PIETY"
+                }
+            },
+            "WORM_EYE_CULT": {
+                "base": {
+                    "name": "pietyOtherVictoryCult",
+                    "title": "pietyOtherVictoryCultT",
+                    "rep": -20,
+                    "img": { "src": "temple" },
+                    "endsEraModifier": "AGE_OF_PIETY"
+                },
+                "WORM_EYE_CULT": {
+                    "name": "pietyOtherVictoryBothCult",
+                    "title": "pietyOtherVictoryBothCultT",
+                    "destroyAllUpgrades": "holySite",
+                    "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                    "endsEraModifier": "AGE_OF_PIETY"
+                }
+            }
+        }
+	},
+    {
+		"name": "AGE_OF_PLAGUE",
+		"pattern": 21,
+		"requireResearch": true,
+        "minStartTime": 1200000,
+        "eraImg": { "src": "plague.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+        "eraIcon": { "src": "ui", "x": 144, "y": 368 },
+        "eraEndsWhenResearched": "VACCINATION",
+        "eraStartInfectCity": "spreading",
+        "eraEnderReward": {
+            "name": "plagueVictory",
+            "title": "plagueVictoryTitle",
+            "rep": 20,
+            "img": { "src": "SCHOLAR", "x": 61, "y": 75, "w": 400, "h": 300 },
+            "endsEraModifier": "AGE_OF_PLAGUE"
+        },
+        "eraNonEnderReward": {
+            "name": "plagueOtherVictory",
+            "title": "plagueOtherVictoryTitle",
+            "rep": -5,
+            "img": { "src": "SCHOLAR", "x": 61, "y": 75, "w": 400, "h": 300 },
+            "endsEraModifier": "AGE_OF_PLAGUE"
+        }
+	},
+    {
+		"name": "AGE_OF_EXPLORATION",
+		"pattern": 18,
+        "eraImg": { "src": "wunderkammer", "x": 0, "y": 0, "w": 400, "h": 300 },
+        "eraIcon": { "src": "ui", "x": 640, "y": 384 },
+        "expeditionLowRewardsBoundary": 0,
+        "expeditionMediumRewardsBoundary": 2200,
+        "expeditionHighRewardsBoundary": 3500,
+        "expeditionVeryHighRewardsBoundary": 6000,
+        "expeditions": [
+            {
+                "name": "exPlague",
+                "title": "exPlagueT",
+                "img": { "src": "plague.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+                "spawnWeight": 3,
+                "startEraModifier": "AGE_OF_PLAGUE",
+                "requireResearch": true
+            },
+            {
+                "name": "exRegen",
+                "title": "exRegenT",
+                "img": { "src": "expedition" },
+                "rep": 5,
+                "minWinningFleetCost": 1900,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "exFight",
+                "title": "exFightT",
+                "img": { "src": "expedition" },
+                "rep": 5,
+                "minWinningFleetCost": 3000,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "exHeroics",
+                "title": "exHeroicsT",
+                "img": { "src": "adventure.jpg" },
+                "rep": 8,
+                "spawnWeight": 3,
+                "minWinningFleetCost": 2200,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "exMinorTreasure",
+                "title": "exMinorTreasureT",
+                "img": { "src": "treasure" },
+                "money": 500,
+                "details": [{"prefix": "exMinorLoot", "number": 23}],
+                "maxWinningFleetCost": 3500,
+                "spawnWeight": 40
+            },
+            {
+                "name": "exMinorScience",
+                "title": "exMinorScienceT",
+                "img": { "src": "wunderkammer" },
+                "research": 200,
+                "details": [{"prefix": "exScienceDrawing", "number": 27}],
+                "maxWinningFleetCost": 3500,
+                "spawnWeight": 25,
+                "requireResearch": true
+            },
+            {
+                "name": "exTreasure",
+                "title": "exTreasureT",
+                "img": { "src": "treasure" },
+                "money": 2000,
+                "details": [{"prefix": "exLoot", "number": 14}],
+                "minWinningFleetCost": 2700,
+                "spawnWeight": 20
+            },
+            {
+                "name": "exTales",
+                "title": "exTalesT",
+                "img": { "src": "adventure.jpg" },
+                "rep": 4,
+                "details": [{"prefix": "exTale", "number": 14}],
+                "spawnWeight": 20,
+                "minWinningFleetCost": 2300,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "exScience",
+                "title": "exScienceT",
+                "img": { "src": "wunderkammer" },
+                "research": 800,
+                "minWinningFleetCost": 3500,
+                "spawnWeight": 4,
+                "details": [{"prefix": "exScienceItem", "number": 29}, {"prefix": "exScienceDrawing", "number": 27}],
+                "requireResearch": true
+            },
+            {
+                "name": "exRiders",
+                "title": "exRidersT",
+                "img": { "src": "dragonNest" },
+                "specialConstruction": "DRAGONS/Dragonrider",
+                "numSpecialConstructions": 3,
+                "minWinningFleetCost": 3000,
+                "onceOnly": true
+            },
+            {
+                "name": "exShip",
+                "title": "exShipT",
+                "img": { "src": "expedition" },
+                "specialConstruction": "expeditions/HMS Vermilion",
+                "minWinningFleetCost": 2100,
+                "onceOnly": true
+            },
+            {
+                "name": "exSmallShip",
+                "title": "exSmallShipT",
+                "img": { "src": "expedition" },
+                "specialConstruction": "expeditions/HMS Bastard",
+                "onceOnly": true,
+                "spawnWeight": 3,
+                "minWinningFleetCost": 500
+            },
+            {
+                "name": "exZahir",
+                "title": "exZahirT",
+                "img": { "src": "mysterybox.jpg" },
+                "bonus": "ZAHIR",
+                "minWinningFleetCost": 3800,
+                "onceOnly": true
+            },
+            {
+                "name": "exMadness",
+                "title": "exMadnessT",
+                "img": { "src": "expedition" },
+                "spawnWeight": 3,
+                "minWinningFleetCost": 1900,
+                "startEraModifier": "AGE_OF_MADNESS"
+            },
+            {
+                "name": "exPiety",
+                "title": "exPietyT",
+                "img": { "src": "books.jpg" },
+                "spawnWeight": 3,
+                "minWinningFleetCost": 4200,
+                "startEraModifier": "AGE_OF_PIETY"
+            },
+            {
+                "name": "exLibrary",
+                "title": "exLibraryT",
+                "img": { "src": "books.jpg" },
+                "bonus": "LIBRARY_BOOKS",
+                "minWinningFleetCost": 4000,
+                "requireResearch": true
+            },
+            {
+                "name": "exHide",
+                "title": "exHideT",
+                "img": { "src": "dragonNest" },
+                "bonus": "DRAGONHIDE",
+                "minWinningFleetCost": 3500
+            },
+            {
+                "name": "exAcid",
+                "title": "exAcidT",
+                "img": { "src": "expedition" },
+                "bonus": "ACID",
+                "spawnWeight": 3,
+                "minWinningFleetCost": 3200
+            },
+            {
+                "name": "exDragons",
+                "title": "exDragonsT",
+                "img": { "src": "dragonNest" },
+                "bonus": "DRAGONS",
+                "minWinningFleetCost": 2000
+            },
+            {
+                "name": "exZoo",
+                "title": "exZooT",
+                "img": { "src": "expedition" },
+                "bonus": "ZOO",
+                "minWinningFleetCost": 5000,
+                "spawnWeight": 3,
+                "requireResearch": true
+            },
+            {
+                "name": "exMedical",
+                "title": "exMedicalT",
+                "img": { "src": "books.jpg" },
+                "bonus": "MEDICAL_LIBRARY",
+                "minWinningFleetCost": 2500,
+                "requireResearch": true
+            },
+            {
+                "name": "exMoon",
+                "title": "exMoonT",
+                "img": { "src": "expedition" },
+                "bonus": "MOON_FRAGMENTS",
+                "minWinningFleetCost": 5000
+            },
+            {
+                "name": "exTurtle",
+                "title": "exTurtleT",
+                "img": { "src": "mysterybox.jpg" },
+                "bonus": "SHELL_ARMOUR",
+                "minWinningFleetCost": 3100
+            },
+            {
+                "name": "exMarbles",
+                "title": "exMarblesT",
+                "img": { "src": "marbles.jpg" },
+                "bonus": "MARBLES",
+                "spawnWeight": 3,
+                "minWinningFleetCost": 3800
+            },
+            {
+                "name": "exBiomimetics",
+                "title": "exBiomimeticsT",
+                "img": { "src": "books.jpg" },
+                "tech": "BIOMIMETICS",
+                "minWinningFleetCost": 3500,
+                "spawnWeight": 3
+            },
+            {
+                "name": "exOptics",
+                "title": "exOpticsT",
+                "img": { "src": "books.jpg" },
+                "tech": "OPTICS",
+                "spawnWeight": 3,
+                "minWinningFleetCost": 2900
+            },
+            {
+                "name": "exFlamethrowers",
+                "title": "exFlamethrowersT",
+                "img": { "src": "books.jpg" },
+                "tech": "COMBUSTIBLES",
+                "spawnWeight": 3,
+                "minWinningFleetCost": 2200
+            },
+            {
+                "name": "exIndRev",
+                "title": "exIndRevT",
+                "img": { "src": "factory.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+                "spawnWeight": 3,
+                "minWinningFleetCost": 2500,
+                "startEraModifier": "INDUSTRIAL_REVOLUTION"
+            },
+            {
+                "name": "exImperialRegalia",
+                "title": "exImperialRegaliaT",
+                "img": { "src": "regalia.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+                "spawnWeight": 3,
+                "rep": 25,
+                "onceOnly": true,
+                "minWinningFleetCost": 5500,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "exDrunk",
+                "title": "exDrunkT",
+                "img": { "src": "wine.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+                "money": 2500,
+                "rep": -2,
+                "minWinningFleetCost": 2400
+            },
+            {
+                "name": "exIsland",
+                "title": "exIslandT",
+                "img": { "src": "expedition" },
+                "money": 2000,
+                "details": [{"prefix": "exLoot", "number": 14}],
+                "minWinningFleetCost": 2800
+            }
+        ]
+	},
+    {
+		"name": "AGE_OF_MONSTERS",
+		"pattern": 14,
+		"requireMonsters": true,
+		"eraStartSpawnAdditionalNests": ["wolfSpiderNest", "blackWidowNest", "dragonNest", "beehive", "dragonNestWhite", "dragonNestBlack", "dragonNestGreen", "dragonNestGrey", "jelly", "kraken", "anemoneNest", "giantplant"],
+		"eraStartSpawnAdditionalNestsProportion": 0.75,
+        "minStartTime": 800000,
+        "eraImg": { "src": "wolfSpiderNest", "x": 0, "y": 0, "w": 400, "h": 300 },
+        "eraIcon": { "src": "ui", "x": 160, "y": 384 },
+        "eraEnderReward": {
+            "name": "monsterExDisc",
+            "title": "monsterExDiscT",
+            "rep": 20,
+            "img": { "src": "expedition" },
+            "endsEraModifier": "AGE_OF_MONSTERS"
+        },
+        "eraNonEnderReward": {
+            "name": "monsterAgeEnd",
+            "title": "monsterAgeEndT",
+            "rep": -5,
+            "img": { "src": "expedition" },
+            "endsEraModifier": "AGE_OF_MONSTERS"
+        },
+        "expeditionLowRewardsBoundary": 0,
+        "expeditionMediumRewardsBoundary": 2000,
+        "expeditionHighRewardsBoundary": 3000,
+        "expeditionVeryHighRewardsBoundary": 6000,
+        "expeditions": [
+            {
+                "name": "monsterExSus",
+                "title": "monsterExSusT",
+                "img": { "src": "expedition" },
+                "spawnWeight": 4,
+                "bonus": "MONSTER_SUSP_HINT"
+            },
+            {
+                "name": "monsterExDisc",
+                "title": "monsterExDiscT",
+                "img": { "src": "expedition" },
+                "spawnWeight": 30,
+                "minWinningFleetCost": 6000,
+                "requires": "MONSTER_SUSP_HINT",
+                "endsEraModifier": "AGE_OF_MONSTERS"
+            },
+            {
+                "name": "exFight",
+                "title": "exFightT",
+                "img": { "src": "adventure.jpg" },
+                "rep": 5,
+                "minWinningFleetCost": 3000,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "exHeroics",
+                "title": "exHeroicsT",
+                "img": { "src": "adventure.jpg" },
+                "rep": 8,
+                "spawnWeight": 3,
+                "minWinningFleetCost": 2200,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "monsterEx",
+                "title": "monsterExT",
+                "img": { "src": "adventure.jpg" },
+                "research": 300,
+                "details": [{"prefix": "monsterExDetail", "number": 14}],
+                "spawnWeight": 40,
+                "requireResearch": true
+            },
+            {
+                "name": "exRiders",
+                "title": "exRidersT",
+                "img": { "src": "dragonNest" },
+                "specialConstruction": "DRAGONS/Dragonrider",
+                "numSpecialConstructions": 3,
+                "minWinningFleetCost": 3000,
+                "onceOnly": true
+            },
+            {
+                "name": "exHide",
+                "title": "exHideT",
+                "img": { "src": "expedition" },
+                "bonus": "DRAGONHIDE",
+                "minWinningFleetCost": 3500
+            },
+            {
+                "name": "exAcid",
+                "title": "exAcidT",
+                "img": { "src": "expedition" },
+                "bonus": "ACID",
+                "spawnWeight": 3,
+                "minWinningFleetCost": 3200
+            },
+            {
+                "name": "exDragons",
+                "title": "exDragonsT",
+                "img": { "src": "dragonNest" },
+                "bonus": "DRAGONS",
+                "minWinningFleetCost": 2000
+            },
+            {
+                "name": "exZoo",
+                "title": "exZooT",
+                "img": { "src": "expedition" },
+                "bonus": "ZOO",
+                "minWinningFleetCost": 3000,
+                "spawnWeight": 3,
+                "requireResearch": true
+            },
+            {
+                "name": "exTurtle",
+                "title": "exTurtleT",
+                "img": { "src": "expedition" },
+                "bonus": "SHELL_ARMOUR",
+                "minWinningFleetCost": 2500
+            }
+        ]
+	},
+    {
+		"name": "AGE_OF_PIRACY",
+		"pattern": 21,
+		"requireMonsters": true,
+		"eraStartSpawnAdditionalNests": ["pirates", "brigands"],
+		"eraStartSpawnAdditionalNestsProportion": 0.7,
+        "minStartTime": 800000,
+        "eraImg": { "src": "pirates", "x": 0, "y": 0, "w": 400, "h": 300 },
+        "eraIcon": { "src": "ui", "x": 160, "y": 368 },
+        "eraStartSpawnNest": "pirateKing",
+        "eraEndsWhenClearingNest": true,
+        "eraEnderReward": {
+            "name": "piracyVictory",
+            "title": "piracyVictoryT",
+            "rep": 15,
+            "money": 10000,
+            "supplies": 100,
+            "img": { "src": "pirates", "x": 0, "y": 0, "w": 400, "h": 300 },
+            "endsEraModifier": "AGE_OF_PIRACY"
+        },
+        "eraNonEnderReward": {
+            "name": "piracyOtherVictory",
+            "title": "piracyVictoryT",
+            "rep": -5,
+            "img": { "src": "pirates", "x": 0, "y": 0, "w": 400, "h": 300 },
+            "endsEraModifier": "AGE_OF_PIRACY"
+        }
+	},
+    {
+		"name": "AGE_OF_MADNESS",
+		"pattern": 23,
+        "minStartTime": 500000,
+        "eraStartSpawnAdditionalNests": ["hereticsMadness", "cultistsMadness"],
+		"eraStartSpawnAdditionalNestsProportion": 0.6,
+        "eraImg": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+        "eraIcon": { "src": "unlit_heraldry", "x": 0, "y": 32 },
+        "eraStartSpawnUpgrade": "cultSite",
+        "eraStartSpawnNumUpgrades": 3,
+        "eraEndsWhenControllingUpgrades": true,
+        "desc": { "base": "age_desc_AGE_OF_MADNESS", "WORM_EYE_CULT": "age_desc_AGE_OF_MADNESS_cult" },
+        "effectsDesc": { "base": "age_fx_AGE_OF_MADNESS", "WORM_EYE_CULT": "age_fx_AGE_OF_MADNESS_cult" },
+        "eraEnderReward": {
+            "base": {
+                "name": "madnessVictory",
+                "title": "madnessVictoryT",
+                "rep": 20,
+                "destroyAllUpgrades": "cultSite",
+                "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                "endsEraModifier": "AGE_OF_MADNESS"
+            },
+            "WORM_EYE_CULT": {
+                "name": "madnessVictoryCult",
+                "title": "madnessVictoryCultT",
+                "rep": 10,
+                "bonus": "GREATER_CULT",
+                "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                "endsEraModifier": "AGE_OF_MADNESS"
+            }
+        },
+        "eraNonEnderReward": {
+            "base": {
+                "base": {
+                    "name": "madnessOtherVictory",
+                    "title": "madnessOtherVictoryT",
+                    "rep": -5,
+                    "destroyAllUpgrades": "cultSite",
+                    "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                    "endsEraModifier": "AGE_OF_MADNESS"
+                },
+                "WORM_EYE_CULT": {
+                    "name": "madnessOtherVictoryOtherCult",
+                    "title": "madnessOtherVictoryOtherCultT",
+                    "rep": -10,
+                    "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                    "endsEraModifier": "AGE_OF_MADNESS"
+                }
+            },
+            "WORM_EYE_CULT": {
+                "base": {
+                    "name": "madnessOtherVictoryCult",
+                    "title": "madnessOtherVictoryCultT",
+                    "rep": -10,
+                    "destroyAllUpgrades": "cultSite",
+                    "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                    "endsEraModifier": "AGE_OF_MADNESS"
+                },
+                "WORM_EYE_CULT": {
+                    "name": "madnessOtherVictoryBothCult",
+                    "title": "madnessOtherVictoryBothCultT",
+                    "rep": -5,
+                    "img": { "src": "cultists", "x": 0, "y": 0, "w": 400, "h": 300 },
+                    "endsEraModifier": "AGE_OF_MADNESS"
+                }
+            }
+        }
+	},
+    {
+		"name": "DARK_AGE",
+		"pattern": 22,
+        "minStartTime": 500000,
+        "eraImg": { "src": "darkage.jpg" },
+        "eraIcon": { "src": "ui", "x": 96, "y": 384 },
+        "eraEndsWhenUpgradesBuilt": "monastery",
+        "eraEndsWhenProportionHasUpgrade": 0.2,
+        "eraEnderReward": {
+            "name": "darkAgeVictory",
+            "title": "darkAgeVictoryT",
+            "rep": 15,
+            "research": 2000,
+            "img": { "src": "victory", "x": 606, "y": 192, "w": 400, "h": 300 },
+            "endsEraModifier": "DARK_AGE"
+        },
+        "eraNonEnderReward": {
+            "name": "darkAgeOtherVictory",
+            "title": "darkAgeOtherVictoryT",
+            "rep": -5,
+            "img": { "src": "defeat", "x": 784, "y": 34, "w": 400, "h": 300 },
+            "endsEraModifier": "DARK_AGE"
+        }
+	},
+    {
+		"name": "AGE_OF_REASON",
+		"pattern": 13,
+		"requireResearch": true,
+        "eraImg": { "src": "SCHOLAR", "x": 0, "y": 10, "w": 512, "h": 384 },
+        "eraIcon": { "src": "ui", "x": 560, "y": 384 }
+	},
+    {
+		"name": "AGE_OF_UNREST",
+		"pattern": 1,
+        "minStartTime": 800000,
+        "eraImg": { "src": "riots.jpg" },
+        "eraIcon": { "src": "ui", "x": 32, "y": 416 },
+        "desc": { "base": "age_desc_AGE_OF_UNREST", "REVOLUTION": "age_desc_AGE_OF_UNREST_revolution" },
+        "effectsDesc": { "base": "age_fx_AGE_OF_UNREST", "REVOLUTION": "age_fx_AGE_OF_UNREST_revolution" }
+	},
+    {
+		"name": "GOLDEN_AGE",
+		"pattern": 11,
+        "eraImg": { "src": "goldenage.jpg" },
+        "eraIcon": { "src": "ui", "x": 336, "y": 384 },
+        "requireToggle": "REPUTATION"
+	},
+    {
+		"name": "AGE_OF_PLENTY",
+		"pattern": 12,
+        "eraIcon": { "src": "ui", "x": 80, "y": 384 },
+        "eraImg": { "src": "bountiful.jpg" }
+	},
+    {
+		"name": "AGE_OF_STORMS",
+		"pattern": 22,
+		"requireResearch": true,
+        "minStartTime": 1200000,
+        "eraIcon": { "src": "ui", "x": 272, "y": 416 },
+        "eraImg": { "src": "storm" }
+	},
+    {
+		"name": "LONG_WINTER",
+		"pattern": 1,
+        "minStartTime": 1100000,
+        "eraImg": { "src": "winter_storm.jpg", "x": 0, "y": 0, "w": 400, "h": 300 },
+        "eraIcon": { "src": "ui", "x": 304, "y": 416 }
+	},
+    {
+		"name": "LONG_SUMMER",
+		"pattern": 24,
+        "minStartTime": 700000,
+        "eraImg": { "src": "hotSummer" },
+        "eraIcon": { "src": "ui", "x": 320, "y": 384 }
+	},
+    {
+		"name": "QUIET_AGE",
+		"pattern": 3,
+        "minStartTime": 700000,
+        "eraImg": { "src": "quietage.jpg" },
+        "eraIcon": { "src": "ui", "x": 48, "y": 384 }
+	},
+    {
+		"name": "AGE_OF_INTRIGUE",
+		"pattern": 4,
+        "minStartTime": 700000,
+        "eraImg": { "src": "cloak_and_dagger.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+        "eraIcon": { "src": "ui", "x": 208, "y": 384 },
+        "requireToggle": "REPUTATION"
+	},
+    {
+		"name": "AGE_OF_DECADENCE",
+		"pattern": 23,
+		"requireToggle": "REPUTATION",
+		"eraImg": { "src": "orgy", "x": 0, "y": 0, "w": 400, "h": 300},
+        "eraIcon": { "src": "ui", "x": 128, "y": 368 },
+        "endEraMeter": "outrageMeter",
+        "endEraMeterIcon": { "src": "ui", "x": 112, "y": 368 },
+        "eraEnderReward": {
+            "name": "decadenceVictory",
+            "title": "decadenceVictoryT",
+            "rep": 20,
+            "img": { "src": "defeat", "x": 784, "y": 34, "w": 400, "h": 300 },
+            "endsEraModifier": "AGE_OF_DECADENCE",
+            "startEraModifier": "AGE_OF_UNREST"
+        },
+        "eraNonEnderReward": {
+            "name": "decadenceOtherVictory",
+            "title": "decadenceOtherVictoryT",
+            "rep": -10,
+            "img": { "src": "defeat", "x": 784, "y": 34, "w": 400, "h": 300 },
+            "endsEraModifier": "AGE_OF_DECADENCE",
+            "startEraModifier": "AGE_OF_UNREST"
+        }
+	},
+	{
+		"name": "AGE_OF_COMMERCE",
+		"pattern": 11,
+        "eraImg": { "src": "treasure", "x": 0, "y": 0, "w": 400, "h": 300 },
+        "eraIcon": { "src": "ui", "x": 672, "y": 384 },
+        "expeditionLowRewardsBoundary": 0,
+        "expeditionMediumRewardsBoundary": 500,
+        "expeditionHighRewardsBoundary": 2500,
+        "expeditionVeryHighRewardsBoundary": 4500,
+        "expeditions": [
+            {
+                "name": "exPlague",
+                "title": "exPlagueT",
+                "img": { "src": "plague.jpg", "x": 0, "y": 0, "w": 400, "h": 300},
+                "startEraModifier": "AGE_OF_PLAGUE",
+                "requireResearch": true
+            },
+            {
+                "name": "comTradeFailed",
+                "title": "comTradeFailedT",
+                "img": { "src": "expedition" },
+            },
+            {
+                "name": "comTradeFailed",
+                "title": "comTradeFailedT",
+                "img": { "src": "expedition" },
+                "maxWinningFleetCost": 2400,
+                "spawnWeight": 2,
+            },
+            {
+                "name": "comPirateAttack",
+                "title": "comPirateAttackT",
+                "img": { "src": "expedition" },
+                "maxWinningFleetCost": 3500,
+            },
+            {
+                "name": "comSmallTrade",
+                "title": "comSmallTradeT",
+                "img": { "src": "expedition" },
+                "minWinningFleetCost": 500,
+                "money": 900,
+            },
+            {
+                "name": "comLargeTrade",
+                "title": "comLargeTradeT",
+                "img": { "src": "treasure" },
+                "minWinningFleetCost": 2500,
+                "money": 2700,
+                "spawnWeight": 2
+            },
+            {
+                "name": "comFoughtPirates",
+                "title": "comFoughtPiratesT",
+                "img": { "src": "expedition" },
+                "rep": 3,
+                "money": 1500,
+                "minWinningFleetCost": 4000,
+                "requireToggle": "REPUTATION"
+            },
+            {
+                "name": "comFoundSeeds",
+                "title": "comFoundSeedsT",
+                "img": { "src": "wunderkammer" },
+                "rep": 3,
+                "bonus": "EXPEDITION_SEEDS",
+                "minWinningFleetCost": 4500,
+            },
+            {
+                "name": "comTribute",
+                "title": "comTributeT",
+                "img": { "src": "treasure" },
+                "money": 4000,
+                "minWinningFleetCost": 4500,
+            },
+            {
+                "name": "comScience",
+                "title": "comScienceT",
+                "img": { "src": "wunderkammer" },
+                "minWinningFleetCost": 2500,
+                "money": 900,
+                "research": 300,
+                "requireResearch": true
+            },
+        ]
+	},
+]

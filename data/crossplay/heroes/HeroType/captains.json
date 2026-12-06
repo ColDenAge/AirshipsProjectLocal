@@ -1,0 +1,1545 @@
+[
+	{
+		"name": "health_and_safety",
+		"role": "CAPTAIN",
+		"img": "X2-Health-and-safety3.jpg",
+		"maintenance": 5,
+		"singleCombatCost": 400,
+		"combatAbilities": [ "DOUBLE_TIME", "DISARMING_SHOT" ],
+		"fleetFlammabilityPercent": -80,
+		"fleetExplosionRiskPercent": -40,
+		"experiencePercent": 40,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "techResearched", "tech": "SAFER_CANNONS", "change": 40 },
+					{ "type": "techResearched", "tech": "SAFER_AMMO_STORAGE", "change": 40 },
+					{ "type": "techResearched", "tech": "SAFETY_FUZES", "change": 40 },
+					{ "type": "techResearched", "tech": "EFFICIENT_AMMO_STORAGE", "change": -40 },
+					{ "type": "techResearched", "tech": "FASTER_CANNON_RELOAD", "change": -50 },
+					{ "type": "techResearched", "tech": "HIGH_PRESSURE_JELLY", "change": -60 },
+					{ "type": "techResearched", "tech": "HIGH_TEMPERATURE_JELLY", "change": -70 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+			{ "type": "upgradeBuilt", "upgradeType": "largeShipyard" },
+			{ "type": "upgradeBuilt", "upgradeType": "smallShipyard" },
+			{ "type": "upgradeBuilt", "upgradeType": "supplyDepot" },
+			{ "type": "upgradeBuilt", "upgradeType": "logisticsCenter" },
+			{ "type": "techResearched", "tech": "SAFER_CANNONS" },
+			{ "type": "techResearched", "tech": "SAFER_AMMO_STORAGE" },
+			{ "type": "techResearched", "tech": "SAFETY_FUZES" },
+			{ "type": "techResearched", "tech": "ELITE_INFANTRY" },
+		]
+	},
+	{
+		"name": "daring",
+		"role": "CAPTAIN",
+		"img": "X3-Daring-2.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "templateSpawnPerEmpire": 0.07,
+        "isStarter": true,
+        "templateFirstNameKey": "CAPTAIN",
+        "templateFirstNameNum": 1,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "combatAbilities": [ "SMOKESCREEN" ],
+        "expeditionStrengthPercent": 50,
+        "commandCooldownPercent": -80,
+        "stats": [
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "daring2",
+				"changers": [
+					{ "type": "combatVictory", "change": 8 },
+				],
+			},
+		],
+        "recruitHooks": [
+			{ "type": "combatVictory" },
+		]
+	},
+	{
+		"name": "daring2",
+		"role": "CAPTAIN",
+		"img": "X3-Daring-2.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "CAPTAIN",
+        "templateFirstNameNum": 1,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 10,
+        "combatAbilities": [ "SMOKESCREEN", "FLANK" ],
+        "expeditionStrengthPercent": 50,
+        "fleetCommandCooldownPercent": -50,
+        "recruitHooks": [
+			{ "type": "combatVictory" },
+		]
+	},
+	{
+		"name": "quartermaster",
+		"role": "CAPTAIN",
+		"img": "X4Quartermaster.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 300,
+		"combatAbilities": [ "SCAVENGE_MATERIALS", "SCAVENGE_FUEL" ],
+		"fleetCrewSpeedPercent": 20,
+		"armourRepairPercent": 30,
+		"bonus": "QUARTERMASTER_HERO",
+		"hasHomeCity": true,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 5 },
+					{ "type": "spyAction", "spyActionType": "STEAL_SUPPLIES", "change": 10 },
+					{ "type": "techResearched", "tech": "AUTOMATED_SUPPLY_SYSTEMS", "change": 20 },
+					{ "type": "combatDefeat", "change": -5 },
+					{ "type": "incident", "tag": "betrayed", "change": -20 },
+					{ "type": "homeCityLost", "change": -60, "comment": "quartermaster_hometown" },
+					{ "type": "homeCityGained", "change": -60, "comment": "quartermaster_hometown" },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "largeShipyard" },
+			{ "type": "upgradeBuilt", "upgradeType": "supplyDepot" },
+			{ "type": "upgradeBuilt", "upgradeType": "logisticsCenter" },
+			{ "type": "upgradeBuilt", "upgradeType": "smallShipyard" },
+			{ "type": "techResearched", "tech": "HEAVY_WOODEN_ARMOUR" },
+			{ "type": "techResearched", "tech": "COMPUTERS" },
+			{ "type": "techResearched", "tech": "BUREAUCRACY" },
+			{ "type": "techResearched", "tech": "AERIAL_STRATEGY" },
+			{ "type": "techResearched", "tech": "INDUSTRIAL_AUTOMATION" },
+		]
+	},
+	{
+		"name": "fast_commander",
+		"role": "CAPTAIN",
+		"img": "X5Commander3.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 1000,
+		"combatAbilities": [ "FLANK", "DOUBLE_TIME" ],
+		"experiencePercent": 60,
+		"crewSpeedPercent": 40,
+		"fleetSpeedPercent": 50,
+		"surpriseAttack": true,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 5 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -10 },
+					{ "type": "nestDestroyed", "nestType": "turtledove", "change": -30 },
+					{ "type": "spyAction", "spyActionType": "STEAL_SUPPLIES", "change": -30 },
+					{ "type": "spyAction", "spyActionType": "STEAL_FUNDS", "change": -30 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "MACHINING" },
+			{ "type": "techResearched", "tech": "BIOMIMETICS" },
+			{ "type": "techResearched", "tech": "CARTOGRAPHY" },
+			{ "type": "combatVictory" },
+		]
+	},
+	{
+		"name": "grand_admiral",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X6-Grand-Admiral.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 1200,
+		"combatAbilities": [ "CRIPPLING_SHOT", "AIR_SUPPORT", "PERSONAL_GUARD" ],
+		"airSupportCrewType": "armoured_ace_triplane",
+		"airSupportNumCrew": 6,
+		"guardCrewType": "guard",
+		"numGuards": 6,
+		"experiencePercent": 80,
+		"fleetCommandCooldownPercent": -50,
+		"minReputation": 45,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": 5 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": 10 },
+					{ "type": "researchTreaty", "change": -30, "comment": "admiral_research" },
+					{ "type": "sendTribute", "change": -30, "comment": "admiral_tribute" }
+				],
+			},
+			{
+				"name": "health",
+				"startingValue": 100,
+				"dieOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -2 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE" },
+			{ "type": "techResearched", "tech": "AERIAL_STRATEGY" },
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+		]
+	},
+	{
+		"name": "starter_engineer",
+		"role": "CAPTAIN",
+		"img": "X7-Engineer-2.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateSpawnPerEmpire": 0.07,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+		"combatAbilities": [ "IMPROVISE_MUNITIONS", "SCAVENGE_MATERIALS" ],
+		"repairAmountPercent": 100,
+		"accuracyPercent": 20,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "techResearched", "tech": "MACHINING", "change": 10 },
+					{ "type": "techResearched", "tech": "BIOMIMETICS", "change": 10 },
+					{ "type": "techResearched", "tech": "ROBOTICS", "change": 10 },
+					{ "type": "receiveSubmission", "change": -20 },
+					{ "type": "receiveTribute", "change": -20 }
+				],
+			},
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "starter_engineer2",
+				"changers": [
+					{ "type": "techResearched", "change": 5 },
+					{ "type": "multiNestDestroyed", "nestTypes": ["scienceNestF", "scienceNestSquid"], "change": 25 },
+					{ "type": "nestDestroyed", "nestType": "waspNest", "change": 25 },
+					{ "type": "nestDestroyed", "nestType": "clockcubes", "change": 25 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched" },
+			{ "type": "nestDestroyed", "nestType": "scienceNestF" },
+			{ "type": "nestDestroyed", "nestType": "scienceNestSquid" },
+			{ "type": "nestDestroyed", "nestType": "waspNest" },
+			{ "type": "nestDestroyed", "nestType": "clockcubes" },
+		]
+	},
+	{
+		"name": "starter_engineer2",
+		"role": "CAPTAIN",
+		"img": "X7-Engineer-2.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+		"combatAbilities": [ "IMPROVISE_MUNITIONS", "SCAVENGE_MATERIALS", "SMOKESCREEN" ],
+		"fleetRepairAmountPercent": 50,
+		"fleetAccuracyPercent": 20,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "techResearched", "tech": "MACHINING", "change": 10 },
+					{ "type": "techResearched", "tech": "BIOMIMETICS", "change": 10 },
+					{ "type": "techResearched", "tech": "ROBOTICS", "change": 10 },
+					{ "type": "receiveSubmission", "change": -20 },
+					{ "type": "receiveTribute", "change": -20 }
+				],
+			}
+		],
+		"recruitHooks": [
+			{ "type": "techResearched" },
+			{ "type": "nestDestroyed", "nestType": "scienceNestSquid" },
+			{ "type": "nestDestroyed", "nestType": "waspNest" },
+			{ "type": "nestDestroyed", "nestType": "clockcubes" },
+		]
+	},
+	{
+		"name": "mad_engineer",
+		"role": "CAPTAIN",
+		"img": "X8-MadEngineer-2.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "IMPROVISE_MUNITIONS", "ENGINEERING_MIRACLE" ],
+		"propulsionPercent": 50,
+		"liftPercent": 50,
+		"stats": [
+			{
+				"name": "sanity",
+				"startingValue": 60,
+				"evolveOn0": "insane_engineer",
+				"changers": [
+					{ "type": "combatVictory", "change": 4 },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "techResearched", "tech": "BIOMIMETICS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "COMPUTERS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "ROBOTICS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "CYBERNETICS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "EXOSKELETONS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "GUIDANCE_SYSTEMS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "AUTOMATED_SUPPLY_SYSTEMS", "change": -10, "comment": "engineer_insanity" },
+					{ "type": "techResearched", "tech": "ADVANCED_SUSPENDIUM_WEAPONS", "change": -10, "comment": "engineer_insanity" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MACHINING" },
+			{ "type": "techResearched", "tech": "ADVANCED_METALLURGY" },
+			{ "type": "techResearched", "tech": "SUSPENDIUM_CANNON" },
+			{ "type": "techResearched", "tech": "ADVANCED_FLIGHT" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_JELLY" },
+			{ "type": "techResearched", "tech": "HIGH_TEMPERATURE_JELLY" },
+			{ "type": "techResearched", "tech": "TORPEDO_PLANES" },
+			{ "type": "techResearched", "tech": "BIOMIMETICS" },
+			{ "type": "techResearched", "tech": "COMPUTERS" },
+			{ "type": "techResearched", "tech": "CYBERNETICS" },
+		]
+	},
+	{
+		"name": "insane_engineer",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X8-MadEngineer-3.jpg",
+		"maintenance": 12,
+		"combatAbilities": [ "IMPROVISE_MUNITIONS", "ENGINEERING_MIRACLE" ],
+		"propulsionPercent": 100,
+		"liftPercent": 100,
+		"flammabilityPercent": 100,
+		"explosionRiskPercent": 300,
+		"bonus": "FLESHCRACKERS",
+		"stats": [
+			{
+				"name": "sanity",
+				"startingValue": 100,
+				"dieOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -5 },
+					{ "type": "techResearched", "tech": "BIOMIMETICS", "change": -30 },
+					{ "type": "techResearched", "tech": "COMPUTERS", "change": -30 },
+					{ "type": "techResearched", "tech": "ROBOTICS", "change": -30 },
+					{ "type": "techResearched", "tech": "CYBERNETICS", "change": -30 },
+					{ "type": "techResearched", "tech": "EXOSKELETONS", "change": -30 },
+					{ "type": "techResearched", "tech": "GUIDANCE_SYSTEMS", "change": -30 },
+					{ "type": "techResearched", "tech": "AUTOMATED_SUPPLY_SYSTEMS", "change": -30 },
+					{ "type": "techResearched", "tech": "ADVANCED_SUSPENDIUM_WEAPONS", "change": -30 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MACHINING" },
+			{ "type": "techResearched", "tech": "ADVANCED_METALLURGY" },
+			{ "type": "techResearched", "tech": "SUSPENDIUM_CANNON" },
+			{ "type": "techResearched", "tech": "ADVANCED_FLIGHT" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_JELLY" },
+			{ "type": "techResearched", "tech": "HIGH_TEMPERATURE_JELLY" },
+			{ "type": "techResearched", "tech": "TORPEDO_PLANES" },
+			{ "type": "techResearched", "tech": "BIOMIMETICS" },
+			{ "type": "techResearched", "tech": "COMPUTERS" },
+			{ "type": "techResearched", "tech": "CYBERNETICS" },
+		]
+	},
+	{
+		"name": "ex_pirate",
+		"role": "CAPTAIN",
+		"img": "X9-Ex-Pirate.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "TAUNT", "CRIPPLING_SHOT", "SUPERCHARGE_SUSPENDIUM"],
+		"fleetCommandCooldownPercent": -30,
+		"lootMoneyPercentage": 25,
+		"surpriseAttack": true,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 10 },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "nestDestroyed", "nestType": "pirates", "change": -30 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "nestDestroyed", "nestType": "pirates" },
+			{ "type": "nestDestroyed", "nestType": "brigands" },
+			{ "type": "rarely" }
+		]
+	},
+	{
+		"name": "dashing_hero",
+		"role": "CAPTAIN",
+		"img": "X10-Dashing-hero.jpg",
+		"maintenance": 9,
+		"combatAbilities": [ "BURST_OF_SPEED", "LAST_STAND", "SUPERCHARGE_SUSPENDIUM" ],
+		"fleetCommandCooldownPercent": -30,
+		"fleetSpeedPercent": 40,
+		"fleetFireRatePercent": 20,
+		"singleCombatCost": 900,
+		"minReputation": 50,
+		"stats": [
+			{
+				"name": "pride",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "combatDefeat", "change": -20 },
+					{ "type": "demonstrateSubmission", "change": -40, "comment": "dashing_sub_trib" },
+					{ "type": "sendTribute", "change": -40, "comment": "dashing_sub_trib" }
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "combatDefeat" },
+			{ "type": "combatVictory" },
+			{ "type": "techResearched", "tech": "ELITE_INFANTRY" },
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+		]
+	},
+	{
+		"name": "teenage_genius",
+		"role": "CAPTAIN",
+		"img": "X11-teenage-genius-2.jpg",
+		"maintenance": 5,
+		"singleCombatCost": 500,
+		"combatAbilities": [ "SMOKESCREEN", "ENGINEERING_MIRACLE" ],
+		"propulsionPercent": 50,
+		"armourRepairPercent": 50,
+		"stats": [
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "adult_genius",
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "techResearched", "change": 5 },
+					{ "type": "nestDestroyed", "nestType": "waspNest", "change": 30 },
+					{ "type": "nestDestroyed", "nestType": "clockcubes", "change": 40 },
+					{ "type": "nestDestroyed", "nestType": "shellwalker", "change": 100 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "fieldStation" },
+			{ "type": "upgradeBuilt", "upgradeType": "madScienceLab" },
+			{ "type": "techResearched", "tech": "EMPIRICISM" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "techResearched", "tech": "ADVANCED_METALLURGY" },
+			{ "type": "techResearched", "tech": "BIOMIMETICS" },
+			{ "type": "techResearched", "tech": "EXOSKELETONS" },
+		]
+	},
+	{
+		"name": "adult_genius",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X12-Adult-Genius.jpg",
+		"maintenance": 17,
+		"combatAbilities": [ "SMOKESCREEN", "ENGINEERING_MIRACLE", "IMPROVISE_MUNITIONS" ],
+		"fleetSpeedPercent": 50,
+		"propulsionPercent": 50,
+		"liftPercent": 50,
+		"accuracyPercent": 50,
+		"armourRepairPercent": 50,
+		"expeditionStrengthPercent": 100,
+		"bonus": "SKY_SQUID",
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "fieldStation" },
+			{ "type": "upgradeBuilt", "upgradeType": "madScienceLab" },
+			{ "type": "techResearched", "tech": "EMPIRICISM" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "techResearched", "tech": "ADVANCED_METALLURGY" },
+			{ "type": "techResearched", "tech": "BIOMIMETICS" },
+			{ "type": "techResearched", "tech": "EXOSKELETONS" },
+		]
+	},
+	{
+		"name": "gunnery_instructor",
+		"role": "CAPTAIN",
+		"img": "NavalOfficer.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "IMPROVISE_MUNITIONS", "EMERGENCY_ORDERS" ],
+		"fleetAccuracyPercent": 30,
+		"experiencePercent": 50,
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+			{ "type": "techResearched", "tech": "HEAVY_CANNON" },
+			{ "type": "techResearched", "tech": "METALLURGY" },
+			{ "type": "techResearched", "tech": "ADVANCED_METALLURGY" },
+			{ "type": "techResearched", "tech": "FASTER_CANNON_RELOAD" },
+			{ "type": "techResearched", "tech": "SAFER_CANNONS" },
+		]
+	},
+	{
+		"name": "alchemist",
+		"role": "CAPTAIN",
+		"img": "X14_alchemist.jpg",
+		"maintenance": 16,
+		"combatAbilities": [ "SMOKESCREEN", "SCAVENGE_FUEL" ],
+		"bonus": "POWERFUL_EXPLOSIVES_HERO",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "bioNestDestroyed", "change": -20, "comment": "alchemist_bionest" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "COMBUSTIBLES" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_JELLY" },
+			{ "type": "techResearched", "tech": "HIGH_TEMPERATURE_JELLY" },
+			{ "type": "techResearched", "tech": "EXPLOSIVES" },
+			{ "type": "techResearched", "tech": "ADVANCED_EXPLOSIVES" },
+			{ "type": "techResearched", "tech": "ADVANCED_ROCKETRY" },
+		]
+	},
+	{
+		"name": "beautiful_and_determined",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "x15-Beautiful-and-Determined.jpg",
+		"maintenance": 0,
+		"singleCombatCost": 500,
+		"combatAbilities": [ "FLANK", "LAST_STAND" ],
+		"accuracyPercent": -20,
+		"fireRatePercent": 50,
+		"fleetSpeedPercent": 60,
+		"hasNemesisEmpire": true,
+		"turnIntoIfNemesisIsGone": "the_revenged",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "anySpyActionAgainstNemesis", "change": 10 },
+					{ "type": "nemesisRelationshipLevelDowngrade", "newLevel": "WAR", "change": 50, "comment": "beautiful_and_determined_nemesis_war" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "TRUCE", "change": -60, "comment": "beautiful_and_determined_nemesis_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT", "change": -90, "comment": "beautiful_and_determined_nemesis_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": -100, "comment": "beautiful_and_determined_nemesis_pact" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": -100, "comment": "beautiful_and_determined_nemesis_pact" },
+				],
+			},
+			{
+				"name": "desire_for_revenge",
+				"startingValue": 40,
+				"leaveOn100": true,
+				"evolveOn0": "the_revenged",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "combatDefeatAgainstNemesis", "change": 10 },
+					{ "type": "demonstrateSubmissionToNemesis", "change": 50 },
+					{ "type": "anySpyActionAgainstNemesis", "change": -5 },
+					{ "type": "combatVictoryAgainstNemesis", "change": -10 },
+					{ "type": "receiveSubmissionFromNemesis", "change": -50 },
+					{ "type": "nemesisDestroyed", "change": -100 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "combatDefeatAgainstNemesis" },
+			{ "type": "combatVictoryAgainstNemesis" },
+			{ "type": "anySpyActionAgainstNemesis" },
+			{ "type": "randomly" }
+		]
+	},
+	{
+		"name": "the_revenged",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X16-Revenged.jpg",
+		"maintenance": 10,
+		"combatAbilities": [ "FLANK", "DOUBLE_TIME", "EMERGENCY_ORDERS", "AIR_SUPPORT" ],
+		"airSupportCrewType": "armoured_ace_rocket_plane",
+		"airSupportNumCrew": 3,
+		"crewSpeedPercent": 20,
+		"fireRatePercent": 30,
+		"fleetSpeedPercent": 50,
+		"stats": [
+			{
+				"name": "fame",
+				"startingValue": 0,
+				"coronationOn100": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 1, "changeDivByCities": 50, "changeMax": 10 },
+					{ "type": "cityGained", "change": 1, "changeDivByCities": 60, "changeMax": 12 },
+					{ "type": "combatDefeat", "change": -5, "changeDivByCities": -300, "changeMin": -30 },
+					{ "type": "cityLost", "change": -10, "changeDivByCities": -300, "changeMin": -40 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" }
+		]
+	},
+	{
+		"name": "warlord",
+		"role": "CAPTAIN",
+		"img": "X17-Warlord-2.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "PERSONAL_GUARD", "DOUBLE_TIME", "TAUNT" ],
+		"fleetFireRatePercent": 25,
+		"guardCrewType": "warlord_guard",
+		"numGuards": 4,
+		"scavengeMoneyToSupply": 0.03,
+		"maxReputation": 45,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 20 },
+					{ "type": "everyMonth", "change": -2 },
+					{ "type": "incident", "tag": "kindness", "change": -30 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "repLevelDowngrade" },
+		]
+	},
+	{
+		"name": "sadist",
+		"role": "CAPTAIN",
+		"img": "Aristocrat-2.jpg",
+		"maintenance": 0,
+		"singleCombatCost": 600,
+		"combatAbilities": [ "TAUNT", "CRIPPLING_SHOT" ],
+		"fireRatePercent": 30,
+		"crewSpeedPercent": -10,
+		"maxReputation": 55,
+		"stats": [
+			{
+				"name": "bloodlust",
+				"startingValue": 20,
+				"evolveOn100": "sadistic_monster",
+				"changers": [
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 10 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 10 },
+					{ "type": "receiveSubmission", "change": 20 },
+					{ "type": "receiveTribute", "change": 20 },
+					{ "type": "everyMonth", "change": -3 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "incident", "tag": "betrayal" },
+			{ "type": "repLevelDowngrade" },
+			{ "type": "upgradeBuilt", "upgradeType": "securityMinistry" },
+		]
+	},
+	{
+		"name": "sadistic_monster",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X19-Monster.jpg",
+		"maintenance": 0,
+		"combatAbilities": [ "TAUNT", "CRIPPLING_SHOT", "FLANK" ],
+		"fireRatePercent": 30,
+		"bonus": "SADIST_HERO",
+		"maxReputation": 35,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 10 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 10 },
+					{ "type": "receiveSubmission", "change": 10 },
+					{ "type": "receiveTribute", "change": 10 },
+					{ "type": "everyMonth", "change": -4 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "incident", "tag": "betrayal" },
+			{ "type": "repLevelDowngrade" },
+			{ "type": "upgradeBuilt", "upgradeType": "securityMinistry" },
+		]
+	},
+	{
+		"name": "bloodless_merc",
+		"role": "CAPTAIN",
+		"img": "X20-BloodlessMerc.jpg",
+		"maintenance": 10,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "DISARMING_SHOT", "DOUBLE_TIME", "SCAVENGE_FUEL" ],
+		"fleetCommandCooldownPercent": -50,
+		"fleetSpeedPercent": 30,
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "techResearched", "tech": "AERIAL_STRATEGY" },
+			{ "type": "techResearched", "tech": "SECURITY" }
+		]
+	},
+	{
+		"name": "band_of_brothers",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X21-BandofBros.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 500,
+		"combatAbilities": [ "TAUNT", "BURST_OF_SPEED" ],
+		"repairAmountPercent": 100,
+		"crewSpeedPercent": 40,
+		"expeditionStrengthPercent": 50,
+		"commandCooldownPercent": -20,
+		"minReputation": 45,
+		"stats": [
+			{
+				"name": "oath_strength",
+				"startingValue": 100,
+				"evolveOn0": "single_brother",
+				"changers": [
+					{ "type": "combatVictory", "change": 10 },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "techResearched", "change": -7 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -10 },
+					{ "type": "incident", "tag": "betrayed", "change": -20 },
+					{ "type": "incident", "tag": "betrayal", "change": -20 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "repLevelUpgrade" },
+			{ "type": "rarely" },
+			{ "type": "incident", "tag": "coop" },
+			{ "type": "incident", "tag": "kindness" },
+		]
+	},
+	{
+		"name": "single_brother",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X22-SurvivingBro.jpg",
+		"maintenance": 3,
+		"combatAbilities": [ "BURST_OF_SPEED" ],
+		"repairAmountPercent": 50,
+		"crewSpeedPercent": -10,
+		"expeditionStrengthPercent": 50,
+		"commandCooldownPercent": -20,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 100,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -4 },
+				],
+			},
+		]
+	},
+	{
+		"name": "starter_strategist",
+		"role": "CAPTAIN",
+		"img": "X23-Strategist.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateSpawnPerEmpire": 0.07,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+		"combatAbilities": [ "BURST_OF_SPEED", "AIR_SUPPORT" ],
+		"airSupportCrewType": "air_hussar",
+		"airSupportNumCrew": 4,
+		"fleetSpeedPercent": 50,
+		"stats": [
+		    {
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "starter_strategist2",
+				"changers": [
+					{ "type": "cityGained", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "supplyDepot", "change": 5 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": 15 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": 20 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "cityGained" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+		]
+	},
+	{
+		"name": "starter_strategist2",
+		"role": "CAPTAIN",
+		"img": "X23-Strategist.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+		"combatAbilities": [ "BURST_OF_SPEED", "AIR_SUPPORT", "FLANK" ],
+		"airSupportCrewType": "ace_triplane",
+		"airSupportNumCrew": 4,
+		"fleetSpeedPercent": 50,
+		"experiencePercent": 50,
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "cityGained" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+		]
+	},
+	{
+		"name": "fighter_ace",
+		"role": "CAPTAIN",
+		"img": "X24-FighterAce.jpg",
+		"maintenance": 8,
+		"combatAbilities": [ "AERIAL_ACE", "TAUNT" ],
+		"repairAmountPercent": 100,
+		"commandCooldownPercent": -40,
+		"aerialAceCrewType": "hero_triplane",
+		"hasNemesisEmpire": true,
+		"turnIntoIfNemesisIsGone": "fighter_ace_revenged",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "receiveTributeFromNemesis", "change": 30 },
+					{ "type": "receiveSubmissionFromNemesis", "change": 30 },
+					{ "type": "nemesisRelationshipLevelDowngrade", "newLevel": "WAR", "change": 30, "comment": "air_ace_nemesis_war" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "TRUCE", "change": -40, "comment": "air_ace_nemesis_friend" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT", "change": -30, "comment": "air_ace_nemesis_friend" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": -40, "comment": "air_ace_nemesis_friend" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": -70, "comment": "air_ace_nemesis_friend" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "HEAVIER_THAN_AIR_FLIGHT" },
+			{ "type": "techResearched", "tech": "AERODYNAMICS" },
+			{ "type": "techResearched", "tech": "ADVANCED_FLIGHT" },
+			{ "type": "techResearched", "tech": "TORPEDO_PLANES" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "fighter_ace_revenged",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X24-FighterAce.jpg",
+		"maintenance": 8,
+		"combatAbilities": [ "AERIAL_ACE", "TAUNT" ],
+		"repairAmountPercent": 100,
+		"commandCooldownPercent": -40,
+		"aerialAceCrewType": "hero_triplane",
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "HEAVIER_THAN_AIR_FLIGHT" },
+			{ "type": "techResearched", "tech": "AERODYNAMICS" },
+			{ "type": "techResearched", "tech": "ADVANCED_FLIGHT" },
+			{ "type": "techResearched", "tech": "TORPEDO_PLANES" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "fresh_officer",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X25-FreshfacedOfficer.jpg",
+		"maintenance": 5,
+		"singleCombatCost": 400,
+		"combatAbilities": [ "FLANK" ],
+		"flammabilityPercent": -50,
+		"commandCooldownPercent": -50,
+		"crewSpeedPercent": -10,
+		"stats": [
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "heroic_officer",
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "combatDefeat", "change": 5 },
+				],
+			},
+			{
+				"name": "pride",
+				"startingValue": 30,
+				"evolveOn100": "proud_officer",
+				"changers": [
+					{ "type": "combatVictory", "change": 10 },
+					{ "type": "receiveTribute", "change": 30, "comment": "fresh_officer_superiority" },
+					{ "type": "receiveSubmission", "change": 40, "comment": "fresh_officer_superiority" },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "combatDefeat", "change": -10 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "cityGained" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+		]
+	},
+	{
+		"name": "proud_officer",
+		"spawnAtStart": false,
+		"interesting": true,
+		"role": "CAPTAIN",
+		"img": "X26-ProudOfficer.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "CRIPPLING_SHOT", "DISARMING_SHOT", "DOUBLE_TIME" ],
+		"fleetCommandCooldownPercent": -60,
+		"crewSpeedPercent": -10,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "receiveTribute", "change": 20 },
+					{ "type": "receiveSubmission", "change": 20 },
+					{ "type": "combatDefeat", "change": -10 },
+					{ "type": "sendTribute", "change": -30 },
+					{ "type": "demonstrateSubmission", "change": -30 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "cityGained" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+		]
+	},
+	{
+		"name": "heroic_officer",
+		"spawnAtStart": false,
+		"interesting": true,
+		"role": "CAPTAIN",
+		"img": "X27-HeroicOfficer.jpg",
+		"maintenance": 9,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "FLANK", "BURST_OF_SPEED", "CRIPPLING_SHOT" ],
+		"fleetCommandCooldownPercent": -40,
+		"fleetCrewSpeedPercent": 25,
+		"experiencePercent": 30,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 80,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": 10 },
+					{ "type": "demonstrateSubmission", "change": -40 },
+					{ "type": "receiveSubmission", "change": -40 },
+					{ "type": "sendTribute", "change": -40 },
+					{ "type": "receiveTribute", "change": -40 },
+				],
+			},
+			{
+				"name": "fame",
+				"startingValue": 0,
+				"coronationOn100": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 1, "changeDivByCities": 68, "changeMax": 10 },
+					{ "type": "combatDefeat", "change": -25 },
+					{ "type": "anySpyAction", "change": -30 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -30 },
+					{ "type": "demonstrateSubmission", "change": -50 },
+					{ "type": "sendTribute", "change": -50 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "cityGained" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+		]
+	},
+	{
+		"name": "bundle_of_rage",
+		"role": "CAPTAIN",
+		"img": "X28-Bundle-of-rage-3.jpg",
+		"maintenance": 7,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "TAUNT", "IMPROVISE_MUNITIONS", "LAST_STAND" ],
+		"fireRatePercent": 40,
+		"surpriseAttack": true,
+		"stats": [
+			{
+				"name": "rage",
+				"startingValue": 50,
+				"leaveOn100": true,
+				"changers": [
+					{ "type": "combatDefeat", "change": 20 },
+					{ "type": "cityLost", "change": 30, "comment": "rager_raging" },
+					{ "type": "demonstrateSubmission", "change": 30, "comment": "rager_raging" },
+					{ "type": "sendTribute", "change": 30, "comment": "rager_raging" },
+					{ "type": "incident", "tag": "betrayed", "change": 30, "comment": "rager_raging" },
+					{ "type": "combatVictory", "change": -5 },
+					{ "type": "nestDestroyed", "nestType": "pirates", "change": -10 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "combatDefeat" },
+			{ "type": "demonstrateSubmission" },
+			{ "type": "sendTribute" },
+			{ "type": "cityLost" },
+			{ "type": "incident", "tag": "betrayed" },
+			{ "type": "nestDestroyed", "nestType": "pirates" },
+		]
+	},
+	{
+		"name": "barbarian",
+		"role": "CAPTAIN",
+		"img": "X29-Barbarian.jpg",
+		"maintenance": 4,
+		"singleCombatCost": 500,
+		"combatAbilities": [ "PERSONAL_GUARD", "BURST_OF_SPEED", "TAUNT" ],
+		"guardCrewType": "warlord_guard",
+		"numGuards": 4,
+		"expeditionStrengthPercent": 100,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 15 },
+					{ "type": "combatDefeat", "change": -15 },
+				],
+			},
+			{
+				"name": "power",
+				"startingValue": 40,
+				"evolveOn0": "integrated_barbarian",
+				"evolveOn100": "barbarian_wizard",
+				"changers": [
+					{ "type": "anyNestDestroyed", "change": 25 },
+					{ "type": "techResearched", "change": -5 },
+					{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace", "change": -50 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "bioNestAppeared" },
+		]
+	},
+	{
+		"name": "barbarian_wizard",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X30-Barbarian-Wizard.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "TAUNT", "PARALYSIS", "EARTHQUAKE" ],
+		"fireRatePercent": 30,
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "bioNestAppeared" },
+		]
+	},
+	{
+		"name": "integrated_barbarian",
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X31-Integrated-Barbarian.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 600,
+		"combatAbilities": [ "TAUNT", "FLANK", "SMOKESCREEN" ],
+		"crewSpeedPercent": 20,
+		"fireRatePercent": 30,
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "randomly" },
+		]
+	},
+	{
+		"name": "cultist_sorcerer",
+		"role": "CAPTAIN",
+		"img": "X32-CultistSorcerer.jpg",
+		"interesting": true,
+		"maintenance": 10,
+		"singleCombatCost": 1200,
+		"combatAbilities": [ "PERSONAL_GUARD", "NECROMANTIC_INCANTATION", "FEAR", "HYSTERICAL_BLINDNESS" ],
+		"guardCrewType": "cultist_guard",
+		"numGuards": 7,
+		"fleetCommandCooldownPercent": -30,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 10 },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "nestDestroyed", "nestType": "cultists", "change": -40, "comment": "cultist_sorcerer_nest" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "nestDestroyed", "nestType": "cultists" },
+			{ "type": "nestAppeared", "nestType": "cultists" },
+			{ "type": "nestDestroyed", "nestType": "shellwalker" },
+			{ "type": "nestAppeared", "nestType": "shellwalker" },
+			{ "type": "nestDestroyed", "nestType": "kraken" },
+			{ "type": "nestAppeared", "nestType": "kraken" },
+			{ "type": "multiNestAppeared", "nestTypes": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14" ] },
+			{ "type": "multiNestDestroyed", "nestTypes": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14" ] },
+		]
+	},
+	{
+		"name": "scary_sorcerer",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X33-ScarySorcerer.jpg",
+		"maintenance": 10,
+		"singleCombatCost": 2000,
+		"combatAbilities": [ "MOMENT_OF_DOUBT", "FEAR", "HIGH_STORM" ],
+		"crewSpeedPercent": -10,
+		"scavengeMoneyToSupply": 0.02,
+		"flammabilityPercent": -100,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "bioNestDestroyed", "change": 20, "comment": "scary_sorcerer_nest" },
+					{ "type": "randomly", "change": -7, "comment": "scary_sorcerer_loyalty_loss" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "bioNestDestroyed" }
+		]
+	},
+	{
+		"name": "druid",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X-34-Druid.jpg",
+		"maintenance": 8,
+		"singleCombatCost": 3000,
+		"departureBonus": "VEX_CURSE",
+		"combatAbilities": [ "EARTHQUAKE", "HIGH_STORM", "AIR_SUPPORT" ],
+		"expeditionStrengthPercent": 50,
+		"airSupportCrewType": "gargoyle",
+		"airSupportNumCrew": 8,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 90,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "nonBioNestDestroyed", "change": 40, "comment": "druid_nonbio_destroyed" },
+					{ "type": "bioNestDestroyed", "change": -60, "comment": "druid_bio_destroyed" },
+					{ "type": "everyMonth", "change": -1 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "repLevelUpgrade" },
+			{ "type": "bioNestAppeared" },
+		]
+	},
+	{
+		"name": "old_magic_sorceress",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X35Old-Magic-Sorceres.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 2500,
+		"combatAbilities": [ "SINKHOLE", "CRASH_ZONE", "EXTINGUISH" ],
+		"expeditionStrengthPercent": 50,
+		"stats": [
+			{
+				"name": "power",
+				"startingValue": 0,
+				"evolveOn100": "grand_sorceress",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "multiNestDestroyed", "nestTypes": ["guardians1", "guardians2", "guardians3", "guardians4", "guardians5", "guardians6", "guardians7", "guardians8", "guardians9", "guardians10", "guardians11", "guardians12", "guardians13", "guardians14" ], "change": 30, "comment": "sorceress_guardians" },
+					{ "type": "nestDestroyed", "nestType": "shellwalker", "change": 30, "comment": "sorceress_shellwalker" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "repLevelUpgrade" },
+			{ "type": "bioNestAppeared" },
+		]
+	},
+	{
+		"name": "grand_sorceress",
+		"interesting": true,
+		"spawnAtStart": false,
+		"role": "CAPTAIN",
+		"img": "X36GrandSorceres.jpg",
+		"maintenance": 15,
+		"combatAbilities": [ "EARTHQUAKE", "CRASH_ZONE", "AIR_SUPPORT" ],
+		"airSupportCrewType": "guardian_sprite_weak",
+		"airSupportNumCrew": 5,
+		"stats": [
+			{
+				"name": "fame",
+				"startingValue": 0,
+				"coronationOn100": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 1, "changeDivByCities": 60, "changeMax": 10 },
+					{ "type": "anyNestDestroyed", "change": 1, "changeDivByCities": 100, "changeMax": 20 },
+					{ "type": "combatDefeat", "change": -20 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "repLevelUpgrade" },
+			{ "type": "bioNestAppeared" },
+		]
+	},
+	{
+		"name": "necromancer_captain",
+		"role": "CAPTAIN",
+		"img": "X37-Necromancer2.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 1200,
+		"combatAbilities": [ "NECROMANTIC_INCANTATION", "MOMENT_OF_DOUBT", "GUST_OF_WIND" ],
+		"crewSpeedPercent": 100,
+		"accuracyPercent": -20,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 70,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "anyNestDestroyed", "change": 8 },
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 8 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 8 },
+					{ "type": "everyMonth", "change": -1 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "anyNestDestroyed" },
+			{ "type": "takeover", "takeoverType": "BRUTAL" },
+			{ "type": "takeover", "takeoverType": "PILLAGE" },
+		]
+	},
+	{
+		"name": "weird_monk",
+		"role": "CAPTAIN",
+		"img": "X38-WeirdMonk.jpg",
+		"maintenance": 0,
+		"singleCombatCost": 900,
+		"combatAbilities": [ "TURNABOUT", "BLINDING_GLIMMER", "SUDDEN_STORM" ],
+		"experiencePercent": 60,
+		"surpriseAttack": true,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 70,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "anyUpgradeBuilt", "change": -30, "comment": "weird_monk_upgrade" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "nonBioNestDestroyed" },
+		]
+	},
+	{
+		"name": "mean_trickster",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "X39-Meantrickster-Alt.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 1200,
+		"combatAbilities": [ "TURNABOUT", "CRASH_ZONE", "CROSSWINDS" ],
+		"experiencePercent": 100,
+		"scavengeMoneyToSupply": 0.05,
+		"surpriseAttack": true,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "everyMonth", "change": -1 },
+					{ "type": "combatDefeat", "change": 10 },
+					{ "type": "spyAction", "spyActionType": "INTRIGUE", "change": 20 },
+					{ "type": "spyAction", "spyActionType": "FOMENT_UNREST", "change": 30 },
+					{ "type": "incident", "tag": "betrayal", "change": 40 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "incident", "tag": "betrayal" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "telepath",
+		"role": "CAPTAIN",
+		"img": "X40-Telepath.jpg",
+		"maintenance": 10,
+		"singleCombatCost": 2000,
+		"combatAbilities": [ "MOMENT_OF_DOUBT", "BLINDING_GLIMMER" ],
+		"fleetAccuracyPercent": 30,
+		"fleetCommandCooldownPercent": -70,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "repLevelUpgrade", "change": 25 },
+					{ "type": "repLevelDowngrade", "change": -50 },
+				],
+			},
+			{
+				"name": "health",
+				"startingValue": 40,
+				"dieOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "nestDestroyed", "nestType": "giantplant", "change": 30 },
+					{ "type": "nestDestroyed", "nestType": "jelly", "change": 30 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "repLevelUpgrade" },
+			{ "type": "incident", "tag": "coop" },
+			{ "type": "incident", "tag": "kindness" },
+		]
+	},
+	{
+		"name": "female_admiral",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "BONUS_Admiral4.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 1200,
+		"combatAbilities": [ "TAUNT", "DISARMING_SHOT", "SUPERCHARGE_SUSPENDIUM" ],
+		"fleetAccuracyPercent": 30,
+		"fleetCommandCooldownPercent": -70,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "everyMonth", "change": 1 },
+					{ "type": "techResearched", "tech": "MARTIAL_CASTE", "change": 20 },
+					{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy", "change": 20 },
+					{ "type": "combatDefeat", "change": -20 },
+					{ "type": "techResearched", "tech": "SAFER_CANNONS", "change": -30 },
+					{ "type": "techResearched", "tech": "SAFER_AMMO_STORAGE", "change": -30 },
+					{ "type": "techResearched", "tech": "SAFETY_FUZES", "change": -30 },
+					{ "type": "techResearched", "tech": "FREE_PRESS", "change": -30 },
+					{ "type": "techResearched", "tech": "GUIDANCE_SYSTEMS", "change": -30 },
+					{ "type": "techResearched", "tech": "ROBOTICS", "change": -30 }
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "techResearched", "tech": "AUTARKY" },
+			{ "type": "techResearched", "tech": "COMBUSTIBLES" },
+			{ "type": "techResearched", "tech": "AERIAL_STRATEGY" },
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+		]
+	},
+	{
+		"name": "mech_knight",
+		"role": "CAPTAIN",
+		"interesting": true,
+		"img": "Bonus_MechMan1.jpg",
+		"maintenance": 6,
+		"hireCost": 500,
+		"techs": ["EXOSKELETONS"],
+		"singleCombatCost": 500,
+		"combatAbilities": ["PERSONAL_GUARD", "SCAVENGE_MATERIALS"],
+		"experiencePercent": 30,
+		"guardCrewType": "waspkiller_marine",
+		"numGuards": 3,
+		"recruitHooks": [
+			{ "type": "nestDestroyed", "nestType": "waspNest" },
+			{ "type": "nestDestroyed", "nestType": "beehive" },
+		]
+	},
+	{
+		"name": "halo_sorcerer",
+		"role": "CAPTAIN",
+		"img": "BONUS_Halo_of_Sticks.jpg",
+		"maintenance": 3,
+		"singleCombatCost": 800,
+		"combatAbilities": [ "FEAR", "SUDDEN_STORM", "HYSTERICAL_BLINDNESS" ],
+		"hasNemesisEmpire": true,
+		"turnIntoIfNemesisIsGone": "halo_sorcerer_revenged",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 30,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "anySpyActionAgainstNemesis", "change": 10 },
+					{ "type": "nemesisRelationshipLevelDowngrade", "newLevel": "WAR", "change": 50, "comment": "halo_sorcerer_war" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "TRUCE", "change": -60, "comment": "halo_sorcerer_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT", "change": -90, "comment": "halo_sorcerer_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": -100, "comment": "halo_sorcerer_pact" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": -100, "comment": "halo_sorcerer_pact" },
+					{ "type": "heroHired", "hero": "warlord", "change": -80, "comment": "halo_sorcerer_complain_warlord" },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "repLevelUpgrade" },
+		]
+	},
+	{
+		"name": "halo_sorcerer_revenged",
+		"role": "CAPTAIN",
+		"img": "BONUS_Halo_of_Sticks.jpg",
+		"spawnAtStart": false,
+		"maintenance": 3,
+		"combatAbilities": [ "FEAR", "SUDDEN_STORM", "HYSTERICAL_BLINDNESS" ],
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "repLevelUpgrade" },
+		]
+	},
+	{
+		"name": "painted_sorceress",
+		"role": "CAPTAIN",
+		"img": "BONUS_PaintedLady2.jpg",
+		"maintenance": 12,
+		"singleCombatCost": 1200,
+		"fleetCrewSpeedPercent": 30,
+		"fleetCommandCooldownPercent": -30,
+		"combatAbilities": [ "PARALYSIS", "TURNABOUT" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 30,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "combatVictory", "change":  10 },
+					{ "type": "everyMonth", "change": -2 },
+				],
+			},
+		],
+		"recruitHooks": [
+			{ "type": "combatVictory" },
+		]
+	},
+	{
+		"name": "sorcerers_apprentice",
+		"role": "CAPTAIN",
+		"img": "BONUS_Sorcerers_apprentice1.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateSpawnPerEmpire": 0.1,
+        "templateFirstNameKey": "NB",
+        "templateFirstNameNum": 6,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "combatAbilities": [ "EXTINGUISH", "GUST_OF_WIND" ],
+        "stats": [
+		    {
+				"name": "power",
+				"startingValue": 0,
+				"evolveOn100": "sorcerers_apprentice2",
+				"changers": [
+				    { "type": "everyMonth", "change": 1 },
+					{ "type": "anyNestDestroyed", "change": 10 },
+				],
+			},
+		],
+        "recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "anyNestDestroyed" },
+		]
+	},
+	{
+		"name": "sorcerers_apprentice2",
+		"role": "CAPTAIN",
+		"img": "BONUS_Sorcerers_apprentice1.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "NB",
+        "templateFirstNameNum": 6,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "combatAbilities": [ "EXTINGUISH", "SUDDEN_STORM", "TURNABOUT", "EARTHQUAKE" ],
+        "recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "anyNestDestroyed" },
+		]
+	},
+]

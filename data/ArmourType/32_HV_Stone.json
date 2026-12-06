@@ -1,0 +1,64 @@
+[
+	{
+		"name": "MASSIVE_STONE_WALL", "deriveFrom": "BRICK_WALL",
+		"sort": 80, "variants": [ "DWARF_FORTRESS_WALL", "DENSE_BRICKS", "BOULDERS" ],
+		"required": "MASSIVE_STONE_WALLS",
+		"placePitch": 0.7,
+        "cost": { "base": 6, "deltas": { "STONE_RUINS": -2 }, "multipliers": { "CHEAP_STONE": 0.5 } },
+		"weight": { "base": 150 },
+        "hp": { "base": 150, "multipliers": { "GRACILE": 0.25 } },
+		"blastDmgAbsorb": { "base": 10, "multipliers": { "STURDY_SHELLS": 1.3 } },
+		"penDmgAbsorb": { "base": 4 },
+		"windowApp": { "src": "armours", "x": 2, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 2, "y": 49 },
+			{ "src": "armours", "x": 2, "y": 50 },
+			{ "src": "armours", "x": 2, "y": 51 },
+			{ "src": "armours", "x": 2, "y": 52 },
+			{ "src": "armours", "x": 2, "y": 53 } ]
+	},
+	{
+		"name": "DWARF_FORTRESS_WALL", "deriveFrom": "MASSIVE_STONE_WALL",
+		"placePitch": 0.75,
+		"windowApp": { "src": "armours", "x": 5, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 5, "y": 49 },
+			{ "src": "armours", "x": 5, "y": 50 },
+			{ "src": "armours", "x": 5, "y": 51 },
+			{ "src": "armours", "x": 5, "y": 52 },
+			{ "src": "armours", "x": 5, "y": 53 } ]
+	},
+	{
+		"name": "DENSE_BRICKS", "deriveFrom": "MASSIVE_STONE_WALL",
+		"placePitch": 0.8,
+		"windowApp": { "src": "armours", "x": 8, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 8, "y": 49 },
+			{ "src": "armours", "x": 8, "y": 50 },
+			{ "src": "armours", "x": 8, "y": 51 },
+			{ "src": "armours", "x": 8, "y": 52 },
+			{ "src": "armours", "x": 8, "y": 53 } ]
+	},
+	{
+		"name": "HV_ROUGH_BRICKS", "deriveFrom": "MASSIVE_STONE_WALL", "hidden": true,
+		"placePitch": 0.73,
+		"windowApp": { "src": "armours", "x": 14, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 14, "y": 49 },
+			{ "src": "armours", "x": 14, "y": 50 },
+			{ "src": "armours", "x": 14, "y": 51 },
+			{ "src": "armours", "x": 14, "y": 52 },
+			{ "src": "armours", "x": 14, "y": 53 } ]
+	},
+	{
+		"name": "BOULDERS", "deriveFrom": "MASSIVE_STONE_WALL",
+		"placePitch": 0.65,
+		"windowApp": { "src": "armours", "x": 17, "y": 48 },
+		"damagedApps": [
+			{ "src": "armours", "x": 17, "y": 49 },
+			{ "src": "armours", "x": 17, "y": 50 },
+			{ "src": "armours", "x": 17, "y": 51 },
+			{ "src": "armours", "x": 17, "y": 52 },
+			{ "src": "armours", "x": 17, "y": 53 } ]
+	}
+]

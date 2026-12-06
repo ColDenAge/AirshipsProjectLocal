@@ -1,0 +1,87 @@
+[
+    {
+        "name": "DHOW_SAIL",
+        "categories": ["PROPULSION"],
+        "availableFor": ["AIRSHIP"],
+        "armourType": "MAST",
+        "isSail": true,
+        "external": true,
+        "w": 8,
+        "h": 8,
+        "appearance": {
+            "src": "normalsail",
+            "x": 10,
+            "y": 46,
+            "w": 8,
+            "h": 8
+        },
+        "mask": {
+            "x": 10,
+            "y": 46,
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 26,
+                    "y": 46,
+                    "w": 8,
+                    "h": 8
+                }
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 34,
+                    "y": 46,
+                    "w": 8,
+                    "h": 8
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 42,
+                    "y": 46,
+                    "w": 8,
+                    "h": 8
+                }
+            }
+        ],
+        "externalSubColor": { "r": 217, "g": 203, "b": 177 },
+        "externalDrawPriority": true,
+        "windows": [],
+        "hp": 220,
+        "fireHP": 80,
+        "moveDelay": 600,
+        "weight": 210,
+        "cost": 70,
+        "propulsion": 0.27,
+        "producesHorizontalDrag": false,
+        "crew": 4,
+        "recommendedCrew": 5,
+		"upDoors": [ 3 ],
+		"leftDoors": [ 0 ],
+		"rightDoors": [ 7 ],
+        "canOccupy": [
+			{ "x": 3, "y": 0 },
+			{ "x": 3, "y": 1 },
+			{ "x": 3, "y": 2 },
+			{ "x": 3, "y": 3 },
+			{ "x": 3, "y": 4 },
+			{ "x": 3, "y": 5 },
+			{ "x": 3, "y": 6 },
+			{ "x": 3, "y": 7 },
+        ]
+    }
+]

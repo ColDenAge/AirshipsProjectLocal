@@ -1,0 +1,182 @@
+[
+	{
+		"name": "STONE_FLOATER_TOP",
+		"sort": -360,
+		"removeCost": 6,
+		"addCost": 8,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.8,
+		"hp": 10,
+		"armour": 35,
+		"weight": 300,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 37, "y": 8, "w": 1, "h": 2 },
+					{ "x": 38, "y": 8, "w": 1, "h": 2 },
+					{ "x": 39, "y": 8, "w": 1, "h": 2 },
+					{ "x": 40, "y": 8, "w": 1, "h": 2 },
+					{ "x": 37, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 38, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 39, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 40, "y": 8, "w": 1, "h": 2, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 37, "y": 8, "w": 1, "h": 2 },
+					{ "x": 38, "y": 8, "w": 1, "h": 2 },
+					{ "x": 39, "y": 8, "w": 1, "h": 2 },
+					{ "x": 40, "y": 8, "w": 1, "h": 2 },
+					{ "x": 37, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 38, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 39, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 40, "y": 8, "w": 1, "h": 2, "flipped": true }
+				]
+			},
+		},
+		"externalTopApps": {
+			"snow": {
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 33, "y": 0 },
+						{ "x": 34, "y": 0 },
+						{ "x": 35, "y": 0 },
+						{ "x": 36, "y": 0 },
+						{ "x": 33, "y": 0, "flipped": true },
+						{ "x": 34, "y": 0, "flipped": true },
+						{ "x": 35, "y": 0, "flipped": true },
+						{ "x": 36, "y": 0, "flipped": true }
+					]
+				}
+			},
+		},
+		"snowParticleEmitter": {
+			"type": "falling_snow",
+			"emitProbability": 0.0001
+		}
+	},
+	{
+		"name": "STONE_FLOATER_MIDDLE",
+		"sort": -359,
+		"removeCost": 6,
+		"addCost": 8,
+		"canPlace": false,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": true,
+		"damageMultiplier": 0.8,
+		"hp": 10,
+		"armour": 35,
+		"weight": 300,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["rock0", "rock1", "rock2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 37, "y": 8, "w": 1, "h": 2 },
+					{ "x": 38, "y": 8, "w": 1, "h": 2 },
+					{ "x": 39, "y": 8, "w": 1, "h": 2 },
+					{ "x": 40, "y": 8, "w": 1, "h": 2 },
+					{ "x": 37, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 38, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 39, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 40, "y": 8, "w": 1, "h": 2, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 37, "y": 8, "w": 1, "h": 2 },
+					{ "x": 38, "y": 8, "w": 1, "h": 2 },
+					{ "x": 39, "y": 8, "w": 1, "h": 2 },
+					{ "x": 40, "y": 8, "w": 1, "h": 2 },
+					{ "x": 37, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 38, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 39, "y": 8, "w": 1, "h": 2, "flipped": true },
+					{ "x": 40, "y": 8, "w": 1, "h": 2, "flipped": true }
+				]
+			},
+		},
+		"externalTopApps": {
+			"snow": {
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 37, "y": 10 },
+						{ "x": 38, "y": 10 },
+						{ "x": 39, "y": 10 },
+						{ "x": 40, "y": 10 },
+						{ "x": 37, "y": 10, "flipped": true },
+						{ "x": 38, "y": 10, "flipped": true },
+						{ "x": 39, "y": 10, "flipped": true },
+						{ "x": 40, "y": 10, "flipped": true }
+					]
+				}
+			},
+		},
+		"snowParticleEmitter": {
+			"type": "falling_snow",
+			"emitProbability": 0.00005
+		}
+	}
+]

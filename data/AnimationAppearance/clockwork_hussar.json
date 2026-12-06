@@ -1,0 +1,99 @@
+[
+    {
+        "name": "clockwork_hussar",
+        "frameAnimationBoundingBoxWidth": 35,
+        "frameAnimationBoundingBoxHeight": 12,
+        "frameAnimations": {
+            "FLY_RIGHT": {
+                "interval": 180,
+                "dx": 1,
+                "dy": -7,
+                "src": "modules",
+                "frames": [
+                    { "x": 422, "y": 322, "w": 35, "h": 12 },
+                    { "x": 422, "y": 338, "w": 35, "h": 12 },
+                ],
+                "emitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.001,
+                        "x": 7,
+                        "y": -7,
+                        "scale": 0.6
+                    }
+                ]
+            },
+            "FLY_LEFT": {
+                "interval": 180,
+                "dx": 1,
+                "dy": -7,
+                "src": "modules",
+                "frames": [
+                    { "x": 422, "y": 322, "w": 35, "h": 12, "flipped": true },
+                    { "x": 422, "y": 338, "w": 35, "h": 12, "flipped": true },
+                ],
+                "emitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.001,
+                        "x": 30,
+                        "y": -7,
+                        "scale": 0.6
+                    }
+                ]
+            },
+            "FLY_INJURED_RIGHT": {
+                "interval": 180,
+                "dx": 1,
+                "dy": -7,
+                "src": "modules",
+                "frames": [
+                    { "x": 422, "y": 354, "w": 35, "h": 12 },
+                    { "x": 422, "y": 370, "w": 35, "h": 12 },
+                ],
+                "emitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.001,
+                        "x": 7,
+                        "y": -7,
+                        "scale": 0.6
+                    },
+                    {
+                        "type": "smoke",
+                        "freq": 0.001,
+                        "x": 16,
+                        "y": 0,
+                        "scale": 2.1
+                    }
+                ]
+            },
+            "FLY_INJURED_LEFT": {
+                "interval": 180,
+                "dx": 1,
+                "dy": -7,
+                "src": "modules",
+                "frames": [
+                    { "x": 422, "y": 354, "w": 35, "h": 12, "flipped": true },
+                    { "x": 422, "y": 370, "w": 35, "h": 12, "flipped": true },
+                ],
+                "emitters": [
+                    {
+                        "type": "smoke",
+                        "freq": 0.001,
+                        "x": 30,
+                        "y": -7,
+                        "scale": 0.6
+                    },
+                    {
+                        "type": "smoke",
+                        "freq": 0.001,
+                        "x": 17,
+                        "y": 0,
+                        "scale": 2.1
+                    }
+                ]
+            }
+        }
+    }
+]

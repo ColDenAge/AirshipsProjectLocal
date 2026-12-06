@@ -1,0 +1,28 @@
+[
+    {
+        "name": "EARLY_DETECTION",
+        "requiresBonus": "AGE_OF_PLAGUE",
+        "sort": 900,
+        "tier": 1,
+        "bonuses": [ "EARLY_DETECTION" ],
+        "img": { "src": "tech", "x": 192, "y": 384, "w": 64, "h": 64 }
+    },
+    {
+        "name": "GERM_THEORY",
+        "requiresBonus": "AGE_OF_PLAGUE",
+        "sort": 1900,
+        "tier": 2,
+        "bonuses": [ "GERM_THEORY" ],
+        "img": { "src": "tech", "x": 128, "y": 384, "w": 64, "h": 64 },
+        "dependencies": [ "EARLY_DETECTION" ]
+    },
+    {
+        "name": "VACCINATION",
+        "requiresBonus": "AGE_OF_PLAGUE",
+        "sort": 2900,
+        "tier": 3,
+        "img": { "src": "tech", "x": 64, "y": 384, "w": 64, "h": 64 },
+        "bonuses": [ "VACCINATION" ],
+        "dependencies": [ "GERM_THEORY" ]
+    }
+]

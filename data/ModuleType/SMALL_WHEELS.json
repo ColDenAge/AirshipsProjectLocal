@@ -1,0 +1,86 @@
+[
+    {
+        "name": "WHEEL",
+        "sort": -22,
+        "variants": ["STEEL_WHEEL"],
+        "categories": ["BASIC", "PROPULSION"],
+        "availableFor": ["LANDSHIP"],
+        "w": 2,
+        "h": 1,
+        "appearance": {
+            "src": "modules",
+            "x": 15, "y": 55, "w": 2
+        },
+        "externalSubColor": { "r": 88, "g": 92, "b": 96 },
+        "externalSubBaseColor": { "r": 88, "g": 92, "b": 96 },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 1,
+                "appearance": {
+                    "src": "modules",
+                     "x": 15, "y": 57, "w": 2, "h": 1
+                }
+            },
+        ],
+        "hp": 60,
+        "fireHP": 10,
+        "moveDelay": 10000,
+        "canOccupy": [],
+        "weight": 20,
+        "cost": 10,
+        "bottomOnly": true,
+        "springs": [
+        	{
+                "xOffset": -0.7,
+                "length": 22,
+                "minCompressedLength": 11,
+                "k": 0.02
+            },
+            {
+                "xOffset": 1,
+                "length": 32,
+                "minCompressedLength": 25,
+                "k": 0.014
+            },
+            {
+                "xOffset": 2.7,
+                "length": 22,
+                "minCompressedLength": 11,
+                "k": 0.02
+            },
+        ],
+        "wheels": [
+            {
+                "xOffset": 1,
+                "maxYOffset": 17,
+                "radius": 15,
+                "wheel": {
+                    "src": "wheels_and_legs",
+                    "x": 0,
+                    "y": 94,
+                    "w": 32,
+                    "h": 32
+                },
+            }
+        ]
+    },
+    {
+        "name": "STEEL_WHEEL",
+        "deriveFrom": "WHEEL",
+        "wheels": [
+            {
+                "xOffset": 0.96875,
+                "maxYOffset": 17,
+                "radius": 15,
+                "wheel": {
+                    "src": "wheels_and_legs",
+                    "x": 62,
+                    "y": 175,
+                    "w": 33,
+                    "h": 33
+                },
+            }
+        ]
+    }
+]

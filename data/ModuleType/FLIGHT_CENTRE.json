@@ -1,0 +1,51 @@
+[
+    {
+        "name": "FLIGHT_CENTRE",
+        "categories": ["AIRCRAFT"],
+        "required": "FLIGHT_CENTRES",
+        "w": 7,
+        "h": 1,
+        "appearance": {
+            "src": "spritesheet",
+            "x": 40,
+            "y": 63,
+            "w": 7,
+            "h": 1
+        },
+        "mask": {
+            "x": 47,
+            "y": 63
+        },
+        "externalAppearances": [
+            {
+                "x": 0, "y": 0,
+                "appearance": { "src": "spritesheet", "x": 41, "y": 62, "w": 2, "h": 1 }
+            },
+            {
+                "x": 5, "y": 0,
+                "appearance": { "src": "spritesheet", "x": 42, "y": 62, "w": 2, "h": 1 }
+            }
+        ],
+        "drawExternalsBelowDecals": true,
+		"frontOnly": true,
+		"backOnly": true,
+        "hp": 350,
+        "fireHP": 100,
+        "moveDelay": 600,
+        "weight": 120,
+        "cost": 150,
+		"planeLaunchSpeedBonus": 2,
+		"canGivePlaneCommands": true,
+        "crew": 5,
+        "recommendedCrew": 5,
+        "recommendedGuards": 2,
+		"upDoors": [ 3 ],
+        "canOccupy": [
+            { "x": 5, "y": 0 },
+            { "x": 1, "y": 0 },
+			{ "x": 2, "y": 0 },
+            { "x": 3, "y": 0 },
+			{ "x": 4, "y": 0 },
+        ]
+    }
+]

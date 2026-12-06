@@ -1,0 +1,76 @@
+[
+    {
+        "name": "AIR",
+        "sort": -1000,
+        "solid": false,
+        "opaque": false,
+        "removeCost": 0,
+        "addCost": 0,
+        "canPlace": true,
+        "canPlaceInMissionEditor": true,
+        "canOverhang": true,
+        "damageMultiplier": 0,
+        "hp": 0,
+        "armour": 0,
+        "weight": 0
+    },
+	{
+		"name": "BEDROCK",
+		"sort": -800,
+		"removeCost": 0,
+		"addCost": 0,
+		"canPlace": false,
+		"canPlaceInMissionEditor": false,
+		"canOverhang": true,
+		"damageMultiplier": 1,
+		"hp": 0,
+		"armour": 0,
+		"weight": 400,
+		"landFormationRemoveStopper": true,
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 22, "y": 17 },
+					{ "x": 23, "y": 17 },
+					{ "x": 24, "y": 17 },
+					{ "x": 25, "y": 17 },
+					{ "x": 22, "y": 17, "flipped": true },
+					{ "x": 23, "y": 17, "flipped": true },
+					{ "x": 24, "y": 17, "flipped": true },
+					{ "x": 25, "y": 17, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 22, "y": 17 },
+					{ "x": 23, "y": 17 },
+					{ "x": 24, "y": 17 },
+					{ "x": 25, "y": 17 },
+					{ "x": 22, "y": 17, "flipped": true },
+					{ "x": 23, "y": 17, "flipped": true },
+					{ "x": 24, "y": 17, "flipped": true },
+					{ "x": 25, "y": 17, "flipped": true }
+				]
+			},
+		},
+		"externalTopApps": {
+			"snow": {
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 33, "y": 0 },
+						{ "x": 34, "y": 0 },
+						{ "x": 35, "y": 0 },
+						{ "x": 36, "y": 0 },
+						{ "x": 33, "y": 0, "flipped": true },
+						{ "x": 34, "y": 0, "flipped": true },
+						{ "x": 35, "y": 0, "flipped": true },
+						{ "x": 36, "y": 0, "flipped": true }
+					]
+				}
+			},
+		},
+	}
+]

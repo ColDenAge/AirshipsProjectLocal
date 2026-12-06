@@ -1,0 +1,214 @@
+[
+    {
+        "name": "FLIPPED_MECHANICAL_TENTACLE",
+        "flippedFrom": "MECHANICAL_TENTACLE"
+    },
+    {
+        "name": "MECHANICAL_TENTACLE",
+        "categories": ["WEAPONS"],
+        "required": "MECH_TENTACLES",
+        "sort": 52,
+        "w": 4,
+        "h": 2,
+        "appearance": {
+            "src": "spritesheet",
+            "interval": 300,
+            "frames": [
+                { "x": 54, "y": 51, "w": 4, "h": 2 },
+                { "x": 60, "y": 50, "w": 4, "h": 2 },
+            ]
+        },
+        "externalAppearances": [
+            {
+                "x": 4,
+                "y": 0,
+                "appearance": {
+                    "src": "spritesheet",
+                    "x": 50,
+                    "y": 44,
+                    "w": 1,
+                    "h": 2
+                }
+            }
+        ],
+        "externalSubColor": { "r": 88, "g": 92, "b": 96 },
+        "externalSubBaseColor": { "r": 88, "g": 92, "b": 96 },
+        "externalDrawPriority": true,
+        "hp": 300,
+        "fireHP": 100,
+        "moveDelay": 800,
+        "weight": 350,
+        "cost": 250,
+        "crew": 2,
+        "frontOnly": true,
+        "coalReload": 5000,
+        "emitters": [
+			{
+				"x": 2.53, "y": 1.5,
+				"type": "ember",
+				"emitProbability": 0.004,
+				"inside": true
+			}
+		],
+		"lights": [ {
+			"r": 255, "g": 90, "b": 10,
+			"radius": 60,
+			"x": 2.53, "y": 1.5
+		} ],
+        "tentacles": [
+            {
+                "numSegments": 40,
+                "baseAngle": 0.3,
+                "baseXOffset": 4.8,
+                "baseYOffset": 1,
+                "baseStiffness": 0.7,
+                "tipStiffness": 0.4,
+                "baseLength": 12,
+                "tipLength": 6,
+                "baseWidth": 12,
+                "tipWidth": 6,
+                "speed": 0.15,
+                "snatchesCrew": true,
+                "mouthXOffset": 11,
+                "mouthYOffset": -5,
+                "attacksHull": true,
+                "wavesAround": false,
+                "attackPenDmg": 30,
+                "attackBlastDmg": 0,
+                "suckerDirection": false,
+                "segmentImg": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "segmentImgVerticallyFlipped": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "imgLength": 14,
+                "minNextTargetPause": 300,
+                "maxNextTargetPause": 1200,
+				"snatchSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"attackSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"segmentImgOverrides": [
+					{
+						"index": 39,
+		                "img": { "src": "monsters", "x": 912, "y": 816, "w": 24, "h": 16 },
+		                "imgVerticallyFlipped": { "src": "monsters", "x": 912, "y": 816, "w": 24, "h": 16 }
+					}
+				]
+            },
+            {
+                "numSegments": 40,
+                "baseAngle": -0.3,
+                "baseXOffset": 4.8,
+                "baseYOffset": 1,
+                "baseStiffness": 0.7,
+                "tipStiffness": 0.4,
+                "baseLength": 12,
+                "tipLength": 6,
+                "baseWidth": 12,
+                "tipWidth": 6,
+                "speed": 0.15,
+                "snatchesCrew": true,
+                "mouthXOffset": 11,
+                "mouthYOffset": -5,
+                "attacksHull": true,
+                "wavesAround": false,
+                "attackPenDmg": 30,
+                "attackBlastDmg": 0,
+                "suckerDirection": false,
+                "segmentImg": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "segmentImgVerticallyFlipped": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "imgLength": 14,
+                "minNextTargetPause": 300,
+                "maxNextTargetPause": 1200,
+				"snatchSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"attackSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"segmentImgOverrides": [
+					{
+						"index": 39,
+		                "img": { "src": "monsters", "x": 912, "y": 816, "w": 24, "h": 16 },
+		                "imgVerticallyFlipped": { "src": "monsters", "x": 912, "y": 816, "w": 24, "h": 16 }
+					}
+				]
+            },
+            {
+                "numSegments": 40,
+                "baseAngle": 0,
+                "baseXOffset": 4.8,
+                "baseYOffset": 1,
+                "baseStiffness": 0.7,
+                "tipStiffness": 0.4,
+                "baseLength": 12,
+                "tipLength": 6,
+                "baseWidth": 12,
+                "tipWidth": 6,
+                "speed": 0.15,
+                "snatchesCrew": true,
+                "mouthXOffset": 11,
+                "mouthYOffset": -5,
+                "attacksHull": true,
+                "wavesAround": false,
+                "attackPenDmg": 30,
+                "attackBlastDmg": 0,
+                "suckerDirection": false,
+                "segmentImg": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "segmentImgVerticallyFlipped": { "src": "monsters", "x": 896, "y": 818, "w": 16, "h": 12 },
+                "imgLength": 14,
+                "minNextTargetPause": 300,
+                "maxNextTargetPause": 1200,
+				"snatchSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_grab0", "tentacle_grab1", "tentacle_grab2"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"attackSound": {
+				    "layers": [
+				        {
+				            "variations": ["tentacle_whack0", "tentacle_whack1", "tentacle_whack2", "tentacle_whack3"],
+				            "volume": { "min": 0.8, "max": 1.25 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				},
+				"segmentImgOverrides": [
+					{
+						"index": 39,
+		                "img": { "src": "monsters", "x": 912, "y": 816, "w": 24, "h": 16 },
+		                "imgVerticallyFlipped": { "src": "monsters", "x": 912, "y": 816, "w": 24, "h": 16 }
+					}
+				]
+            }
+        ]
+    }
+]

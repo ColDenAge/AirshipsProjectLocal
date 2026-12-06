@@ -1,0 +1,167 @@
+[
+    {
+        "name": "TURTLEDOVE",
+        "categories": [],
+        "required": "MONSTERS",
+        "external": true,
+        "armourType": "NONE",
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "canParticlesStick": false,
+        "destructionLength": 200,
+        "createsExceptionalCombatEventAfterMs": 10000,
+        "w": 12,
+        "h": 5,
+        "appearance": {
+            "src": "monsters5",
+            "x": 52, "y": 0, "w": 12, "h": 5
+        },
+        "externalAppearances": [
+            {
+                "x": -9,
+                "y": -1,
+                "appearance": {
+                    "src": "monsters5",
+                    "interval": 5000,
+                    "frames": [
+                        { "x": 3, "y": 44, "w": 28, "h": 12 },
+                        { "x": 32, "y": 31, "w": 28, "h": 12 }
+                    ]
+                }
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": -9,
+                "y": -1,
+                "appearance": {
+                    "src": "monsters5",
+                    "x": 3,
+                    "y": 31,
+                    "w": 28,
+                    "h": 12
+                }
+            }
+        ],
+        "damagedEmitters": [
+            {
+                "x": -5.7,
+                "y": 2.8,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": -8.2,
+                "y": 1.4,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": -4,
+                "y": 2.6,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": -2.9,
+                "y": 2,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": -1,
+                "y": 2.4,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 1.4,
+                "y": 4.8,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 7.2,
+                "y": 9.4,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 12.5,
+                "y": 3.8,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 12.8,
+                "y": 2.3,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 13.4,
+                "y": 1.4,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 14.4,
+                "y": 2.5,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 16.56,
+                "y": 1.6,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 16.8,
+                "y": 3.1,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 17.7,
+                "y": 1.75,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            },
+            {
+                "x": 18.3,
+                "y": 1.9,
+                "type": "squid_blood_drip",
+                "emitProbability": 0.001
+            }
+        ],
+        "destructionSound": {
+            "layers": [
+                {
+                    "variations": [ "turtledeath" ],
+                    "volume": { "min": 6.0, "max": 8.0 },
+                    "pitch": { "min": 0.9, "max": 1.1 }
+                }
+            ]
+        },
+        "fragmentsDensity": 1.0,
+        "command": 1,
+        "lift": 20000,
+        "propulsion": 0.3,
+        "hp": 22000,
+        "collisionDamageReceivedMult": 0.2,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 10000,
+        "countsAsActiveCrew": true,
+        "canOccupy": [],
+        "externalDrawPriority": true,
+        "destroyedHP": 0,
+        "hasGenericDestructionFragments": false,
+        "destructionParticle": "dragon_blood_spray",
+		"destructionParticleDensity": 10,
+        "isWeapon": false,
+        "cost": 200,
+        "maintenanceCost": 1
+    }
+]

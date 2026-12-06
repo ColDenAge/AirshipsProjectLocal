@@ -1,0 +1,67 @@
+[
+    {
+        "name": "GUARDIAN_TRAPEZE_HEAD",
+		"collisionDamageReceivedMult": 0.1,
+        "categories": [],
+        "required": "MONSTERS",
+        "availableFor": ["LANDSHIP"],
+        "external": true,
+        "destroyedHP": 0,
+        "destroyEntireShipOnDestruction": true,
+        "destructionParticle": "stone_blocks",
+		"destructionParticleDensity": 2,
+        "w": 12,
+        "h": 6,
+        "appearance": {
+            "src": "monsters8",
+            "x": 52,
+            "y": 52,
+            "w": 12,
+            "h": 6
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 8,
+                    "w": 12,
+                    "h": 6
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 8,
+                    "w": 12,
+                    "h": 6
+                }
+            }
+        ],
+        "hp": 30000,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 4000,
+        "cost": 8000,
+        "topOnly": true,
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "hasGenericDestructionFragments": false,
+        "armourType": "NONE",
+        "canOccupy": [
+            { "x": 5, "y": 3 },
+            { "x": 6, "y": 3 },
+            { "x": 7, "y": 3 },
+            { "x": 8, "y": 3 },
+        ],
+        "quarters": 5,
+        "quartersType": "guardian_sprite",
+    }
+]

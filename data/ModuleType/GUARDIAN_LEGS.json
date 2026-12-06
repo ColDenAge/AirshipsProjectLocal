@@ -1,0 +1,220 @@
+[
+    {
+        "name": "GUARDIAN_LEGS",
+		"collisionDamageReceivedMult": 0.1,
+        "categories": [],
+        "required": "MONSTERS",
+        "availableFor": ["LANDSHIP"],
+        "external": true,
+        "destroyEntireShipOnDestruction": true,
+        "destroyedHP": 0,
+        "w": 12,
+        "h": 8,
+        "appearance": {
+            "src": "monsters8",
+            "x": 52,
+            "y": 52,
+            "w": 12,
+            "h": 8
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 0,
+                    "w": 12,
+                    "h": 8
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 0,
+                    "w": 12,
+                    "h": 8
+                }
+            }
+        ],
+        "destructionSound": {
+            "layers": [
+                {
+                    "variations": [ "stones" ],
+                    "volume": { "min": 6.0, "max": 8.0 },
+                    "pitch": { "min": 0.8, "max": 1.0 }
+                }
+            ]
+        },
+        "destructionParticle": "stone_blocks",
+		"destructionParticleDensity": 2,
+        "hp": 30000,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 4000,
+        "cost": 1000,
+        "propulsion": 1.5,
+        "bottomOnly": true,
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "hasGenericDestructionFragments": false,
+        "preventsSurrender": true,
+        "command": 1,
+        "countsAsActiveCrew": true,
+        "armourType": "NONE",
+        "createsExceptionalCombatEventAfterMs": 3000,
+        "canOccupy": [],
+        "legs": [
+            {
+                "back": false,
+                "xOffset": 1,
+                "yOffset": -1,
+                "limbLength": 150,
+                "footWidth": 80,
+                "footHeight": 40,
+                "stepLength": 70,
+                "maxStepTime": 30000,
+                "bendForwards": false,
+                "spring": {
+                    "xOffset": 0,
+                    "length": 250,
+                    "minCompressedLength": 165,
+                    "k": 0.4
+                },
+                "upperLeg": { "src": "wheels_and_legs", "x": 597, "y": 1, "w": 300, "h": 54 },
+                "lowerLeg": { "src": "wheels_and_legs", "x": 597, "y": 82, "w": 300, "h": 42 },
+                "foot": { "src": "wheels_and_legs", "x": 942, "y": 41, "w": 80, "h": 82 },
+                "footDownSound": {
+                    "layers": [
+                        {
+                            "variations": [ "step0", "step1", "step2" ],
+                            "volume": {
+                                "min": 4.8,
+                                "max": 5.2
+                            },
+                            "pitch": {
+                                "min": 0.7,
+                                "max": 0.8
+                            }
+                        }
+                    ]
+                },
+                "minFootY": -50
+            },
+            {
+                "back": false,
+                "xOffset": 11,
+                "yOffset": -1,
+                "limbLength": 150,
+                "footWidth": 80,
+                "footHeight": 40,
+                "stepLength": 70,
+                "maxStepTime": 30000,
+                "bendForwards": true,
+                "spring": {
+                    "xOffset": 0,
+                    "length": 250,
+                    "minCompressedLength": 165,
+                    "k": 0.4
+                },
+                "upperLeg": { "src": "wheels_and_legs", "x": 597, "y": 1, "w": 300, "h": 54 },
+                "lowerLeg": { "src": "wheels_and_legs", "x": 597, "y": 82, "w": 300, "h": 42 },
+                "foot": { "src": "wheels_and_legs", "x": 942, "y": 41, "w": 80, "h": 82 },
+                "footDownSound": {
+                    "layers": [
+                        {
+                            "variations": [ "step0", "step1", "step2" ],
+                            "volume": {
+                                "min": 4.8,
+                                "max": 5.2
+                            },
+                            "pitch": {
+                                "min": 0.7,
+                                "max": 0.8
+                            }
+                        }
+                    ]
+                },
+                "minFootY": -50
+            },
+            {
+                "back": true,
+                "xOffset": 1,
+                "yOffset": -1,
+                "limbLength": 150,
+                "footWidth": 80,
+                "footHeight": 40,
+                "stepLength": 70,
+                "maxStepTime": 30000,
+                "bendForwards": false,
+                "spring": {
+                    "xOffset": 0,
+                    "length": 250,
+                    "minCompressedLength": 165,
+                    "k": 0.4
+                },
+                "upperLeg": { "src": "wheels_and_legs", "x": 597, "y": 1, "w": 300, "h": 54 },
+                "lowerLeg": { "src": "wheels_and_legs", "x": 597, "y": 82, "w": 300, "h": 42 },
+                "foot": { "src": "wheels_and_legs", "x": 942, "y": 41, "w": 80, "h": 82 },
+                "footDownSound": {
+                    "layers": [
+                        {
+                            "variations": [ "step0", "step1", "step2" ],
+                            "volume": {
+                                "min": 4.8,
+                                "max": 5.2
+                            },
+                            "pitch": {
+                                "min": 0.7,
+                                "max": 0.8
+                            }
+                        }
+                    ]
+                },
+                "minFootY": -50
+            },
+            {
+                "back": true,
+                "xOffset": 11,
+                "yOffset": -1,
+                "limbLength": 150,
+                "footWidth": 80,
+                "footHeight": 40,
+                "stepLength": 70,
+                "maxStepTime": 30000,
+                "bendForwards": true,
+                "spring": {
+                    "xOffset": 0,
+                    "length": 250,
+                    "minCompressedLength": 165,
+                    "k": 0.4
+                },
+                "upperLeg": { "src": "wheels_and_legs", "x": 597, "y": 1, "w": 300, "h": 54 },
+                "lowerLeg": { "src": "wheels_and_legs", "x": 597, "y": 82, "w": 300, "h": 42 },
+                "foot": { "src": "wheels_and_legs", "x": 942, "y": 41, "w": 80, "h": 82 },
+                "footDownSound": {
+                    "layers": [
+                        {
+                            "variations": [ "step0", "step1", "step2" ],
+                            "volume": {
+                                "min": 4.8,
+                                "max": 5.2
+                            },
+                            "pitch": {
+                                "min": 0.7,
+                                "max": 0.8
+                            }
+                        }
+                    ]
+                },
+                "minFootY": -50
+            }
+        ]
+    }
+]

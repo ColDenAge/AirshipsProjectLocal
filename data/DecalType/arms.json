@@ -1,0 +1,63 @@
+[
+	{
+		"name": "MICRO_COA",
+		"variants": ["TINY_COA", "SMALL_COA", "MEDIUM_COA", "LARGE_COA"], "variantType": "SIZES",
+		"categories": ["HERALDRY"], "sort": 1,
+		"w": 1, "h": 1,
+		"arms": { "size": 16 }
+	},
+	{
+		"name": "TINY_COA",
+		"w": 2, "h": 2,
+		"arms": { "size": 32 }
+	},
+	{
+		"name": "SMALL_COA",
+		"w": 3, "h": 3,
+		"arms": { "size": 48 }
+	},
+	{
+		"name": "MEDIUM_COA",
+		"w": 4, "h": 4,
+		"arms": { "size": 64 }
+	},
+	{
+		"name": "LARGE_COA",
+		"w": 5, "h": 5,
+		"arms": { "size": 80 }
+	},
+	{
+		"name": "TINY_ORNATE_COA",
+		"variants": ["SMALL_ORNATE_COA", "ORNATE_COA"], "variantType": "SIZES",
+		"categories": ["HERALDRY"], "sort": 10,
+		"w": 1, "h": 1,
+		"appearances": [ { "appearance": { "src": "modules", "x": 45, "y": 50 } } ],
+		"subColor": { "r": 245, "g": 228, "b": 116 },
+		"subBaseColor": { "r": 88, "g": 92, "b": 96 },
+		"arms": { "x": 4, "y": 4, "size": 8 }
+	},
+	{
+		"name": "SMALL_ORNATE_COA",
+		"w": 2, "h": 2,
+		"flipWithShip": true,
+		"appearances": [
+			{ "appearance": { "src": "modules", "x": 45, "y": 51, "h": 2 } },
+			{ "x": 16, "appearance": { "src": "modules", "x": 45, "y": 51, "h": 2, "flipped": true } }
+		],
+		"subColor": { "r": 245, "g": 228, "b": 116 },
+		"subBaseColor": { "r": 88, "g": 92, "b": 96 },
+		"arms": { "x": 8, "y": 8, "size": 16 }
+	},
+	{
+		"name": "ORNATE_COA",
+		"w": 3, "h": 3,
+		"flipWithShip": true,
+		"appearances": [
+			{ "appearance": { "src": "modules", "x": 46, "y": 50, "w": 2, "h": 3 } },
+			{ "x": 16, "appearance": { "src": "modules", "x": 46, "y": 50, "w": 2, "h": 3, "flipped": true } }
+		],
+		"subColor": { "r": 245, "g": 228, "b": 116 },
+		"subBaseColor": { "r": 88, "g": 92, "b": 96 },
+		"arms": { "x": 8, "y": 8, "size": 32 }
+	}
+]

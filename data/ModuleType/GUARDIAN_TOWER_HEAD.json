@@ -1,0 +1,98 @@
+[
+    {
+        "name": "GUARDIAN_TOWER_HEAD",
+		"collisionDamageReceivedMult": 0.1,
+        "categories": [],
+        "required": "MONSTERS",
+        "availableFor": ["LANDSHIP"],
+        "external": true,
+        "destroyedHP": 0,
+        "destroyEntireShipOnDestruction": true,
+        "destructionParticle": "stone_blocks",
+		"destructionParticleDensity": 2,
+        "w": 12,
+        "h": 20,
+        "appearance": {
+            "src": "monsters8",
+            "x": 52,
+            "y": 44,
+            "w": 12,
+            "h": 20
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 14,
+                    "w": 12,
+                    "h": 20
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "monsters8",
+                    "x": 0,
+                    "y": 14,
+                    "w": 12,
+                    "h": 20
+                }
+            }
+        ],
+        "hp": 40000,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 4000,
+        "cost": 8000,
+        "topOnly": true,
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "hasGenericDestructionFragments": false,
+        "armourType": "NONE",
+        "canOccupy": [],
+        "tentacles": [
+            {
+                "numSegments": 40,
+                "baseAngle": -1.570795,
+                "baseXOffset": 6,
+                "baseYOffset": 0,
+                "baseStiffness": 0.7,
+                "tipStiffness": 0.4,
+                "baseLength": 100,
+                "tipLength": 40,
+                "baseWidth": 50,
+                "tipWidth": 8,
+                "speed": 0.05,
+                "snatchesCrew": false,
+                "mouthXOffset": 0,
+                "mouthYOffset": 0,
+                "attacksHull": true,
+				"attackBlastDmg": 800,
+				"attackPenDmg": 0,
+                "wavesAround": true,
+                "suckerDirection": false,
+                "segmentImg": { "src": "monsters8", "x": 511, "y": 511, "w": 1, "h": 1 },
+                "segmentImgVerticallyFlipped": { "src": "monsters8", "x": 511, "y": 511, "w": 1, "h": 1 },
+                "tipEmitter": { "type": "gu", "emitProbability": 0.1, "numParticles": 3 },
+                "imgLength": 60,
+                "minNextTargetPause": 300,
+                "maxNextTargetPause": 1200,
+				"attackSound": {
+				    "layers": [
+				        {
+				            "variations": ["magic"],
+				            "volume": { "min": 3, "max": 4 },
+                            "pitch": { "min": 0.8, "max": 1.25 }
+				        }
+				    ]
+				}
+            }
+        ]
+    }
+]

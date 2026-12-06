@@ -1,0 +1,306 @@
+[
+	{
+		"name": "CREW_STARTING_XP",
+		"value": {
+			"base": 0,
+			"deltas": {
+				"FLEET_ACADEMY": 0.05,
+				"MILITIA": -0.1
+			}
+		}
+	},
+	{
+		"name": "CREW_MAX_XP",
+		"value": {
+			"base": 0.2,
+			"deltas": {
+				"ELITE_CREW": 0.1
+			}
+		}
+	},
+	{
+		"name": "CREW_XP_PER_COMBAT",
+		"value": {
+			"base": 0.01,
+			"multipliers": {
+				"ELITE_CREW": 2
+			}
+		}
+	},
+	{
+        "name": "INACCURACY_MULT",
+        "value": {
+            "base": 1,
+            "multipliers": {
+                "OPIUM_STUPOR": 1.33,
+                "LIGHTHOUSE": 0.7
+            }
+        }
+    },
+    {
+        "name": "RELOAD_MULT",
+        "value": 1
+    },
+    {
+    	"name": "AIRSHIP_MAINTENANCE_MULTIPLIER",
+    	"value": {
+    		"base": 1,
+    		"multipliers": {
+    			"MILITIA": 0.8,
+    			"AXE": 0.7
+			}
+    	}
+    },
+    {
+    	"name": "LANDSHIP_MAINTENANCE_MULTIPLIER",
+    	"value": {
+    		"base": 0.8,
+    		"multipliers": {
+    			"WOLFPACK": 0.7,
+    			"MILITIA": 0.8
+			}
+    	}
+    },
+    {
+    	"name": "BUILDING_MAINTENANCE_MULTIPLIER",
+    	"value": {
+    		"base": 1,
+    		"multipliers": {
+    			"MILITIA": 0.8,
+    			"ISOLATIONIST": 0.5
+			}
+    	}
+    },
+    {
+        "name": "TRADE_TREATY_INCOME_GAINED_PERCENTAGE",
+        "value": {
+            "base": 10,
+            "deltas": {
+                "TRADERS": 10,
+                "TRADING": 4,
+                "TRADING_HUB": 4,
+                "OPIUM": 4,
+                "SILK": 2,
+                "WINE": 2,
+                "FLOATHONEY": 4,
+                "FROST_WURMS": 4,
+                "INCENSE": 2,
+                "TEA": 2,
+                "COFFEE": 2,
+                "AGE_OF_COMMERCE": 5,
+                "EXPEDITION_SEEDS": 4,
+                "PUSHY_MERCHANTS": 5
+            }
+        }
+    },
+    {
+        "name": "TOWN_BASE_UNREST",
+        "value": {
+            "base": -20,
+            "deltas": {
+                "AGE_OF_UNREST": 30,
+                "AGE_OF_MADNESS": 30,
+                "QUIET_AGE": -20,
+                "LONG_SUMMER": 20,
+                "AGE_OF_PIETY": -10,
+                "SECURITY_MINISTRY": -15,
+                "BUREAUCRACY_LESS_UNREST": -5,
+                "IRON_FIST": -20,
+                "OPIUM": -10,
+                "SILK": -5,
+                "WINE": -5,
+                "FLOATHONEY": -10,
+                "FROST_WURMS": -5,
+                "INCENSE": -5,
+                "VEX_CURSE": 15,
+                "CYNICAL_LORDLING_HERO": 15,
+                "ASCENDED_LORDLING_HERO": -10,
+                "HEART": -15
+            }
+        }
+    },
+    {
+        "name": "CITY_BASE_UNREST",
+        "value": {
+            "base": 10,
+            "deltas": {
+            	"SMALL_UNDERGROUND_PRESS": 10,
+            	"LARGE_UNDERGROUND_PRESS": 15,
+                "AGE_OF_UNREST": 30,
+                "AGE_OF_MADNESS": 30,
+                "QUIET_AGE": -20,
+                "LONG_SUMMER": 20,
+                "AGE_OF_PIETY": -10,
+                "INDUSTRIAL_REVOLUTION": 20,
+                "SECURITY_MINISTRY": -15,
+                "BUREAUCRACY_LESS_UNREST": -5,
+                "IRON_FIST": -20,
+                "OPIUM": -10,
+                "SILK": -5,
+                "WINE": -5,
+                "FLOATHONEY": -10,
+                "FROST_WURMS": -5,
+                "INCENSE": -5,
+                "VEX_CURSE": 15,
+                "CYNICAL_LORDLING_HERO": 15,
+                "ASCENDED_LORDLING_HERO": -10,
+                "HEART": -15
+            }
+        }
+    },
+    {
+        "name": "ESPIONAGE_SUCCESS_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+            	"AGE_OF_UNREST": 30,
+                "MASTER_SPIES": 50,
+				"PROSELYTISATION": 30,
+                "HATED": -20,
+                "DISLIKED": -10,
+                "LIKED": 10,
+                "LOVED": 20,
+                "SOCIAL_CAPITAL": 30,
+                "POSTAL_OFFICE": 15,
+                "SPYMASTER_HERO": 20,
+                "HERO_MOB_BOSS_ESPIONAGE": 40
+            }
+        }
+    },
+    {
+        "name": "ESPIONAGE_DEFENCE_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+            	"SECRET_SIGNS_AND_RITUALS": 30,
+                "HATED": -30,
+                "DISLIKED": -15,
+                "LIKED": 15,
+                "LOVED": 30,
+                "SECURITY_MINISTRY": 15,
+                "SURVEILLANCE_STATE": 10,
+                "POSTAL_OFFICE": 15,
+                "PARANOID": 50,
+                "AUTARKY": 5,
+                "SPYMASTER_HERO": 20,
+                "SADIST_HERO": 20,
+                "CHRONICLER_HERO": 10,
+                "BROKE": -30
+        	}
+        }
+    },
+    {
+        "name": "RESUPPLY_TOWN",
+        "value": {
+            "base": 4,
+            "multipliers": {
+                "AUTOMATED_SUPPLY_SYSTEMS": 1.5,
+                "AGE_OF_PLENTY": 2,
+                "LONG_WINTER": 0.5,
+                "LONG_SUMMER": 0.75,
+                "BREADBASKET": 1.5,
+                "WURM_HERDS": 1.5,
+                "QUARTERMASTER_HERO": 1.25,
+                "BROKE": 0.5
+            }
+        }
+    },
+	{
+        "name": "RESUPPLY_NEST",
+        "value": {
+            "base": 4,
+            "multipliers": {
+                "AUTOMATED_SUPPLY_SYSTEMS": 1.5,
+                "AGE_OF_PLENTY": 2,
+                "LONG_WINTER": 0.5,
+                "LONG_SUMMER": 0.75,
+                "BREADBASKET": 1.5,
+                "WURM_HERDS": 1.5,
+                "QUARTERMASTER_HERO": 1.25,
+                "BROKE": 0.5
+            }
+        }
+    },
+	{
+        "name": "RESUPPLY_CITY",
+        "value": {
+            "base": 8,
+            "multipliers": {
+                "AUTOMATED_SUPPLY_SYSTEMS": 1.5,
+                "AGE_OF_PLENTY": 2,
+                "LONG_WINTER": 0.5,
+                "LONG_SUMMER": 0.75,
+                "BREADBASKET": 1.5,
+                "WURM_HERDS": 1.5,
+                "QUARTERMASTER_HERO": 1.25,
+                "BROKE": 0.5
+            }
+        }
+    },
+    {
+        "name": "CORRUPTABLE_LOYALTY",
+        "value": 25
+    },
+    {
+        "name": "BRIBED_GOVERNOR_SPY_BONUS",
+        "value": 30
+    },
+    {
+        "name": "CITY_PRODUCTION",
+        "value": {
+            "base": 3,
+            "multipliers": {
+                "OPIUM_STUPOR": 0.68,
+                "CYNICAL_LORDLING_HERO": 2
+            }
+        }
+    },
+    {
+        "name": "BASE_RESEARCH_COST",
+        "value": {
+			"base": 400,
+            "multipliers": {
+                "RESEARCHERS": 0.75,
+                "AGE_OF_REASON": 0.75,
+                "DARK_AGE": 2,
+                "SECURITY_MINISTRY": 1.3,
+                "FREE_PRESS": 0.85,
+                "SPIRE_OF_LEARNING": 0.85,
+                "COFFEE": 0.9,
+                "BROKE": 2,
+                "OCCULT_BOOK": 0.9
+            }
+		}
+    },
+    {
+        "name": "HERO_INJURY_TIME_MIN_WEEKS",
+        "value": {
+            "base": 8,
+            "MASTER_DOCTOR": 1
+        }
+    },
+    {
+        "name": "HERO_INJURY_TIME_MAX_WEEKS",
+        "value": {
+            "base": 24,
+            "MASTER_DOCTOR": 3
+        }
+    },
+    {
+        "name": "CITY_INCOME_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+                "EXTRA_INCOME": 15,
+                "AGE_OF_PLENTY": 15,
+                "LONG_WINTER": -15,
+                "LONG_SUMMER": -10,
+                "AGE_OF_STORMS": -10,
+                "GREATER_CULT": 15,
+                "AUTARKY": 5,
+                "TEA": 5,
+                "CYNICAL_LORDLING_HERO": 20
+            }
+        }
+    },
+]

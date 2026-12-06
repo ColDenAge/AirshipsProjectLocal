@@ -1,0 +1,67 @@
+[
+    {
+        "name": "CULT_ORGANISATION",
+        "requiresBonus": "WORM_EYE_CULT",
+        "sort": -1000,
+        "tier": 0,
+        "choices": [
+            {
+                "name": "SECRET_SIGNS_AND_RITUALS",
+                "bonuses": [ "SECRET_SIGNS_AND_RITUALS" ],
+                "img": { "src": "tech", "x": 704, "y": 384, "w": 64, "h": 64 }
+            },
+            {
+                "name": "PROSELYTISATION",
+                "bonuses": [ "PROSELYTISATION" ],
+                "img": { "src": "tech", "x": 704, "y": 320, "w": 64, "h": 64 }
+            }
+        ],
+        "aliases": [ "ACOLYTE_RECRUITMENT" ]
+    },
+    {
+        "name": "CULT_PROMISE",
+        "requiresBonus": "WORM_EYE_CULT",
+        "sort": 0,
+        "tier": 1,
+        "choices": [
+            {
+                "name": "PROMISE_OF_LIBERATION",
+                "bonuses": [ "PROMISE_OF_LIBERATION" ],
+                "img": { "src": "tech", "x": 640, "y": 320, "w": 64, "h": 64 }
+            },
+            {
+                "name": "PROMISE_OF_POWER",
+                "bonuses": [ "PROMISE_OF_POWER" ],
+                "img": { "src": "tech", "x": 640, "y": 384, "w": 64, "h": 64 }
+            }
+        ],
+        "dependencies": [ "CULT_ORGANISATION" ]
+    },
+    {
+        "name": "SECRETS_OF_DEATH",
+        "requiresBonus": "WORM_EYE_CULT",
+        "sort": 1000,
+        "tier": 2,
+        "bonuses": [ "SECRETS_OF_DEATH", "PLACES_OF_POWER" ],
+        "img": { "src": "tech", "x": 576, "y": 320, "w": 64, "h": 64 },
+        "dependencies": [ "CULT_PROMISE" ]
+    },
+    {
+        "name": "KRAKEN_AWAKENING",
+        "requiresBonus": "WORM_EYE_CULT",
+        "sort": 2000,
+        "tier": 3,
+        "bonuses": [ "KRAKEN_AWAKENING" ],
+        "img": { "src": "tech", "x": 576, "y": 384, "w": 64, "h": 64 },
+        "dependencies": [ "SECRETS_OF_DEATH" ]
+    },
+    {
+        "name": "FINAL_RITUAL",
+        "requiresBonus": "WORM_EYE_CULT",
+        "sort": 3000,
+        "tier": 4,
+        "bonuses": [ "FINAL_RITUAL" ],
+        "dependencies": [ "KRAKEN_AWAKENING" ],
+        "img": { "src": "tech", "x": 768, "y": 320, "w": 64, "h": 64 }
+    },
+]

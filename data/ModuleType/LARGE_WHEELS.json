@@ -1,0 +1,98 @@
+[
+    {
+        "name": "LARGE_WHEEL",
+        "sort": -20,
+        "variants": ["LARGE_STEEL_WHEEL"],
+        "categories": ["BASIC", "PROPULSION"],
+        "availableFor": ["LANDSHIP"],
+        "w": 4,
+        "h": 1,
+        "appearance": {
+            "src": "modules",
+            "x": 13, "y": 55, "w": 4
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 1,
+                "appearance": {
+                    "src": "modules",
+                     "x": 13, "y": 56, "w": 4, "h": 1
+                }
+            },
+        ],
+        "hp": 100,
+        "fireHP": 20,
+        "moveDelay": 10000,
+        "canOccupy": [],
+        "weight": 70,
+        "cost": 45,
+        "bottomOnly": true,
+        "externalSubColor": { "r": 88, "g": 92, "b": 96 },
+        "externalSubBaseColor": { "r": 88, "g": 92, "b": 96 },
+        "springs": [
+            {
+                "xOffset": 1.25,
+                "length": 43,
+                "minCompressedLength": 13,
+                "k": 0.0072
+            },
+            {
+                "xOffset": 1.8,
+                "length": 60,
+                "minCompressedLength": 30,
+                "k": 0.006
+            },
+            {
+                "xOffset": 2,
+                "length": 60,
+                "minCompressedLength": 30,
+                "k": 0.006
+            },
+            {
+                "xOffset": 2.2,
+                "length": 60,
+                "minCompressedLength": 30,
+                "k": 0.006
+            },
+            {
+                "xOffset": 2.75,
+                "length": 43,
+                "minCompressedLength": 13,
+                "k": 0.0072
+            }
+        ],
+        "wheels": [
+            {
+                "xOffset": 2,
+                "maxYOffset": 30,
+                "radius": 30,
+                "wheel": {
+                    "src": "wheels_and_legs",
+                    "x": 0,
+                    "y": 176,
+                    "w": 62,
+                    "h": 62
+                },
+            }
+        ]
+    },
+    {
+        "name": "LARGE_STEEL_WHEEL",
+        "deriveFrom": "LARGE_WHEEL",
+        "wheels": [
+            {
+                "xOffset": 2,
+                "maxYOffset": 30,
+                "radius": 30,
+                "wheel": {
+                    "src": "wheels_and_legs",
+                    "x": 0,
+                    "y": 237,
+                    "w": 62,
+                    "h": 62
+                },
+            }
+        ]
+    }
+]

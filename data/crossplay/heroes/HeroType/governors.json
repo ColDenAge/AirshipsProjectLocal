@@ -1,0 +1,1437 @@
+[
+	{
+		"name": "architect",
+		"role": "GOVERNOR",
+		"img": "32-Architect.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateSpawnPerEmpire": 0.07,
+        "templateFirstNameKey": "F",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "upgradeCostPercent": -40,
+        "upgradeSpeedPercent": 50,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 70,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "anyUpgradeBuilt", "change": 5 },
+					{ "type": "anySpyAction", "change": -10 },
+				]
+			},
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "architect2",
+				"changers": [
+					{ "type": "anyUpgradeBuilt", "change": 10 },
+				]
+			}
+		],
+		"recruitHooks": [
+		    { "type": "anyUpgradeBuilt" },
+		    { "type": "techResearched", "tech": "FORTIFICATIONS" },
+		    { "type": "techResearched", "tech": "MACHINING" },
+		]
+	},
+	{
+		"name": "architect2",
+		"role": "GOVERNOR",
+		"img": "32-Architect.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "F",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "upgradeCostPercent": -60,
+        "upgradeSpeedPercent": 100,
+        "unrest": -20,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 70,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "anyUpgradeBuilt", "change": 5 },
+					{ "type": "anySpyAction", "change": -10 },
+				]
+			}
+		],
+		"recruitHooks": [
+		    { "type": "anyUpgradeBuilt" },
+		    { "type": "techResearched", "tech": "FORTIFICATIONS" },
+		    { "type": "techResearched", "tech": "MACHINING" },
+		]
+	},
+	{
+		"name": "disciplinarian",
+		"role": "GOVERNOR",
+		"img": "2-Disciplinarian.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "templateSpawnPerEmpire": 0.07,
+        "unrest": -30,
+        "incomePercent": -10,
+		"edicts": [ "martial_law" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "policeStation", "change": 10 },
+					{ "type": "nestDestroyed", "nestType": "pirates", "change": 10 },
+					{ "type": "takeover", "takeoverType": "GENTLE", "change": -10 },
+					{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace", "change": -30, "comment": "disciplinarian_pleasurePalace" },
+				]
+			},
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "disciplinarian2",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+				]
+			}
+		],
+		"recruitHooks": [
+		    { "type": "takeover", "takeoverType": "BRUTAL" },
+		    { "type": "cityGained" },
+		    { "type": "techResearched", "tech": "SECURITY" },
+		    { "type": "techResearched", "tech": "BUREAUCRACY" },
+		]
+	},
+	{
+		"name": "disciplinarian2",
+		"role": "GOVERNOR",
+		"img": "2-Disciplinarian.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "unrest": -50,
+        "productionPercent": 50,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "policeStation", "change": 10 },
+					{ "type": "nestDestroyed", "nestType": "pirates", "change": 10 },
+					{ "type": "takeover", "takeoverType": "GENTLE", "change": -10 },
+					{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace", "change": -30, "comment": "disciplinarian_pleasurePalace" },
+				]
+			}
+		],
+		"recruitHooks": [
+		    { "type": "takeover", "takeoverType": "BRUTAL" },
+		    { "type": "cityGained" },
+		    { "type": "techResearched", "tech": "SECURITY" },
+		    { "type": "techResearched", "tech": "BUREAUCRACY" },
+		]
+	},
+	{
+		"name": "squeezer",
+		"role": "GOVERNOR",
+		"img": "3-Squeeze-em-3.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateSpawnPerEmpire": 0.07,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "productionPercent": 80,
+        "unrest": -10,
+        "stats": [
+            {
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "squeezer2",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "tradeTreaty", "change": 15 },
+				]
+			}
+        ],
+        "recruitHooks": [
+		    { "type": "takeover", "takeoverType": "BRUTAL" },
+		    { "type": "cityGained" },
+		    { "type": "techResearched", "tech": "SECURITY" },
+		    { "type": "techResearched", "tech": "BUREAUCRACY" },
+		    { "type": "upgradeBuilt", "upgradeType": "largeShipyard" },
+		]
+	},
+	{
+		"name": "squeezer2",
+		"role": "GOVERNOR",
+		"img": "3-Squeeze-em-3.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "M",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "productionPercent": 80,
+        "incomePercent": 30,
+        "unrest": -10,
+        "edicts": [ "forced_labour" ],
+        "recruitHooks": [
+		    { "type": "takeover", "takeoverType": "BRUTAL" },
+		    { "type": "cityGained" },
+		    { "type": "techResearched", "tech": "SECURITY" },
+		    { "type": "techResearched", "tech": "BUREAUCRACY" },
+		    { "type": "upgradeBuilt", "upgradeType": "largeShipyard" },
+		]
+	},
+	{
+		"name": "bloodless_admin",
+		"role": "GOVERNOR",
+		"img": "4-Bloodless_administrator-2.jpg",
+		"maintenance": 8,
+        "incomePercent": 50,
+		"edicts": [ "martial_law" ],
+		"techs": [ "BUREAUCRACY" ],
+		"stats": [
+            {
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "bloodless_admin2",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "anyUpgradeBuilt", "change": 5 },
+				]
+			}
+        ],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "policeStation" },
+			{ "type": "upgradeBuilt", "upgradeType": "port" },
+			{ "type": "upgradeBuilt", "upgradeType": "market" },
+			{ "type": "upgradeBuilt", "upgradeType": "garrison" },
+			{ "type": "upgradeBuilt", "upgradeType": "supplyDepot" },
+			{ "type": "upgradeBuilt", "upgradeType": "logisticsCenter" },
+			{ "type": "techResearched", "tech": "SURVEILLANCE_STATE" },
+		]
+	},
+	{
+		"name": "bloodless_admin2",
+		"role": "GOVERNOR",
+		"img": "4-Bloodless_administrator-2.jpg",
+		"spawnAtStart": false,
+		"maintenance": 12,
+        "incomePercent": 50,
+        "productionPercent": 50,
+        "unrest": -30,
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "policeStation" },
+			{ "type": "upgradeBuilt", "upgradeType": "port" },
+			{ "type": "upgradeBuilt", "upgradeType": "market" },
+			{ "type": "upgradeBuilt", "upgradeType": "garrison" },
+			{ "type": "upgradeBuilt", "upgradeType": "supplyDepot" },
+			{ "type": "upgradeBuilt", "upgradeType": "logisticsCenter" },
+			{ "type": "techResearched", "tech": "SURVEILLANCE_STATE" },
+		]
+	},
+	{
+		"name": "murderous_spymaster",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "5-Murderous_Spymaster-3.jpg",
+		"maintenance": 12,
+        "bonus": "SPYMASTER_HERO",
+        "edicts": [ "hunt_spies" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 30,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "spyAgency", "change": 15 },
+					{ "type": "upgradeBuilt", "upgradeType": "securityMinistry", "change": 25 },
+					{ "type": "heroLeft", "hero": "party_gal", "change": 30 },
+					{ "type": "heroHired", "hero": "party_gal", "change": -40, "comment": "murderous_spymaster_complain_party_gal" },
+					{ "type": "repLevelDowngrade", "change": -25 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "anySpyAction" },
+			{ "type": "upgradeBuilt", "upgradeType": "securityMinistry" },
+			{ "type": "upgradeBuilt", "upgradeType": "spyAgency" },
+			{ "type": "techResearched", "tech": "STATE_SECURITY" },
+			{ "type": "techResearched", "tech": "SURVEILLANCE_STATE" },
+			{ "type": "incident", "tag": "betrayal" },
+		]
+	},
+	{
+		"name": "sage",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "6-Sage_2.jpg",
+		"maintenance": 0,
+        "unrest": -25,
+        "productionPercent": -25,
+        "clearableNests": [ "pirates", "brigands", "cultists" ],
+        "nestClearStat": "health",
+        "nestClearStatChange": -20,
+        "moveableNests": [ "wolfSpiderNest", "blackWidowNest", "beehive" ],
+        "nestMoveStat": "health",
+        "nestMoveStatChange": -20,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "GENTLE", "change": 5 },
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": -20 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -20 },
+					{ "type": "upgradeBuilt", "upgradeType": "policeStation", "change": -20 },
+					{ "type": "upgradeBuilt", "upgradeType": "garrison", "change": -20 },
+				]
+			},
+			{
+				"name": "health",
+				"startingValue": 100,
+				"dieOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -3 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "SAFER_CANNONS" },
+			{ "type": "techResearched", "tech": "SAFER_AMMO_STORAGE" },
+			{ "type": "incident", "tag": "kindness" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "flashy_magician",
+		"role": "GOVERNOR",
+		"img": "7-Flashy-Magician.jpg",
+		"maintenance": 10,
+        "unrest": -30,
+        "clearableNests": [ "waspNest", "clockcubes" ],
+        "nestClearStat": "boredom",
+        "nestClearStatChange": -30,
+        "edicts": [ "magnificent_party" ],
+		"stats": [
+			{
+				"name": "boredom",
+				"startingValue": 30,
+				"leaveOn100": true,
+				"changers": [
+					{ "type": "everyMonth", "change": 5 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "rarely" },
+			{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace" }
+		]
+	},
+	{
+		"name": "evil_magician",
+		"role": "GOVERNOR",
+		"interesting": true,		
+		"img": "8-Evil_Magician-2.jpg",
+		"maintenance": 10,
+        "unrest": 20,
+        "productionPercent": 100,
+        "spyDefence": 50,
+        "edicts": [ "season_of_darkness" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 30,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -1 },
+				]
+			},
+			{
+				"name": "power",
+				"startingValue": 0,
+				"evolveOn100": "grand_wizard",
+				"changers": [
+					{ "type": "nestDestroyed", "nestType": "cultists", "change": 20, "comment": "evil_magician_cultists" },
+					{ "type": "nestDestroyed", "nestType": "shellwalker", "change": 30, "comment": "evil_magician_shellwalker" },
+					{ "type": "nestDestroyed", "nestType": "cultistsSquid", "change": 40, "comment": "evil_magician_cultists" },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "nestAppeared", "nestType": "guardians1" },
+			{ "type": "nestAppeared", "nestType": "guardians2" },
+			{ "type": "nestAppeared", "nestType": "guardians3" },
+			{ "type": "nestAppeared", "nestType": "guardians4" },
+			{ "type": "nestAppeared", "nestType": "guardians5" },
+			{ "type": "nestAppeared", "nestType": "guardians6" },
+			{ "type": "nestAppeared", "nestType": "guardians7" },
+			{ "type": "nestAppeared", "nestType": "guardians8" },
+			{ "type": "nestAppeared", "nestType": "guardians9" },
+			{ "type": "nestAppeared", "nestType": "guardians10" },
+			{ "type": "nestAppeared", "nestType": "guardians11" },
+			{ "type": "nestAppeared", "nestType": "guardians12" },
+			{ "type": "nestAppeared", "nestType": "guardians13" },
+			{ "type": "nestAppeared", "nestType": "guardians14" },
+			{ "type": "repLevelDowngrade", "level": "DISLIKED" },
+			{ "type": "repLevelDowngrade", "level": "HATED" },
+			{ "type": "rarely" },
+			{ "type": "incident", "tag": "betrayal" },
+		]
+	},
+	{
+		"name": "grand_wizard",
+		"spawnAtStart": false,
+		"interesting": true,
+		"role": "GOVERNOR",
+		"img": "10-Grand_Wizard-2.jpg",
+		"maintenance": 25,
+        "unrest": -100,
+        "bonus": "MAGICAL_FOCUS_HERO",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 100,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "upgradeBuilt", "upgradeType": "magicalFocus", "change": 5 },
+					{ "type": "everyMonth", "change": -1 },
+				]
+			},
+			{
+				"name": "power",
+				"startingValue": 0,
+				"winOn100": true,
+				"victoryMessage": "victory_zotullah",
+				"defeatMessage": "defeat_zotullah",
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "magicalFocus", "change": 0, "changeDivByCities": 100, "changeMin": 5, "changeMax": 20 },
+					{ "type": "nestDestroyed", "nestType": "cultists", "change": 5 },
+					{ "type": "nestDestroyed", "nestType": "shellwalker", "change": 10 },
+					{ "type": "nestDestroyed", "nestType": "cultistsSquid", "change": 10 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "repLevelDowngrade", "level": "DISLIKED" },
+			{ "type": "repLevelDowngrade", "level": "HATED" },
+			{ "type": "incident", "tag": "betrayal" },
+		]
+	},
+	{
+		"name": "mad_doctor",
+		"role": "GOVERNOR",
+		"img": "10-Mad-Doctor.jpg",
+		"maintenance": 8,
+        "unrest": 20,
+        "researchPercent": 100,
+        "edicts": [ "unethical_experiments" ],
+		"stats": [
+			{
+				"name": "sanity",
+				"startingValue": 50,
+				"dieOn0": "true",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "rarely", "change": -25 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "madScienceLab" },
+			{ "type": "upgradeBuilt", "upgradeType": "hospital" },
+			{ "type": "upgradeBuilt", "upgradeType": "doctor" },
+			{ "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "researchTreaty" }
+		]
+	},
+	{
+		"name": "party_gal",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "Bonus_Mask_Girl.jpg",
+		"maintenance": 12,
+		"unrest": -10,
+        "upgradeCostPercent": -40,
+        "spyDefence": -30,
+        "edicts": [ "masked_ball" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": "true",
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace", "change": 20 },
+					{ "type": "heroLeft", "hero": "murderous_spymaster", "change": 30 },
+					{ "type": "anySpyAction", "change": -20 },
+					{ "type": "heroHired", "hero": "murderous_spymaster", "change": -40, "comment": "party_gal_complain_murderous_spymaster" },
+				]
+			},
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "grand_dame",
+				"changers": [
+					{ "type": "relationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT", "change": 6, "changeDivByCities": 50 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": 6, "changeDivByCities": 50 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": 15, "changeDivByCities": 100 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "relationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE" },
+		]
+	},
+	{
+		"name": "grand_dame",
+		"spawnAtStart": false,
+		"interesting": true,
+		"role": "GOVERNOR",
+		"img": "12-Grand-Dame-2.jpg",
+		"maintenance": 20,
+		"unrest": -20,
+        "upgradeCostPercent": -60,
+        "spyDefence": 30,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 60,
+				"leaveOn0": "true",
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace", "change": 20 },
+					{ "type": "heroLeft", "hero": "murderous_spymaster", "change": 30 },
+					{ "type": "anySpyAction", "change": -20 },
+					{ "type": "heroHired", "hero": "murderous_spymaster", "change": -40, "comment": "party_gal_complain_murderous_spymaster" },
+				]
+			},
+			{
+				"name": "fame",
+				"startingValue": 0,
+				"coronationOn100": true,
+				"changers": [
+					{ "type": "everyMonth", "change": 1, "changeDivByCities": 30, "changeMax": 4 }
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "relationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE" },
+		]
+	},
+	{
+		"name": "science_admin",
+		"role": "GOVERNOR",
+		"img": "13-Science-admin-2.jpg",
+		"maintenance": 8,
+		"researchPercent": 30,
+        "edicts": [ "symposium" ],
+		"bonus": "SCIENCE_ADMIN_HERO",
+        "hasHomeCity": true,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 80,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "university", "change": 20 },
+					{ "type": "cityLost", "change": -5 },
+					{ "type": "cityGained", "change": -5 },
+					{ "type": "homeCityLost", "change": -60 },
+					{ "type": "homeCityGained", "change": -60 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "techResearched", "tech": "EMPIRICISM" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "researchTreaty" }
+		]
+	},
+	{
+		"name": "reformer",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "14-Reformer-2.jpg",
+		"maintenance": 5,
+		"upgradeCostPercent": -50,
+		"unrest": -20,
+		"minReputation": 40,
+        "edicts": [ "reconstruction" ],
+		"stats": [
+			{
+				"name": "stress",
+				"startingValue": 0,
+				"evolveOn100": "burned_out_reformer",
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "combatDefeat", "change": 5 },
+					{ "type": "cityLost", "change": 5 },
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 5 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 5 },
+				]
+			},
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "ascended_reformer",
+				"changers": [
+					{ "type": "techResearched", "change": 6 },
+					{ "type": "anyUpgradeBuilt", "change": 10 },
+					{ "type": "incident", "tag": "coop", "change": 15 }
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "incident", "tag": "coop" },
+			{ "type": "techResearched", "tech": "FREE_PRESS" },
+			{ "type": "techResearched", "tech": "BUREAUCRACY" },
+			{ "type": "techResearched", "tech": "UNIVERSAL_CONSCRIPTION" },
+			{ "type": "techResearched", "tech": "FORTIFICATIONS" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "MACHINING" },
+		]
+	},
+	{
+		"name": "burned_out_reformer",
+		"spawnAtStart": false,
+		"role": "GOVERNOR",
+		"img": "15-BurnedoutReformer-2.jpg",
+		"maintenance": 8,
+		"upgradeCostPercent": -20,
+		"unrest": -40,
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "ascended_reformer",
+		"spawnAtStart": false,
+		"interesting": true,
+		"role": "GOVERNOR",
+		"img": "16-Ascended-reformer.jpg",
+		"maintenance": 10,
+		"upgradeCostPercent": -50,
+		"unrest": -30,
+		"minReputation": 55,
+		"edicts": [ "reconstruction2" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 70,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": -20 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -20 },
+					{ "type": "repLevelDowngrade", "change": -50 }
+				]
+			},
+			{
+				"name": "fame",
+				"startingValue": 0,
+				"coronationOn100": true,
+				"changers": [
+					{ "type": "techResearched", "change": 5 },
+					{ "type": "anyUpgradeBuilt", "change": 1, "changeDivByCities": 40 },
+					{ "type": "incident", "tag": "coop", "change": 15 },
+					{ "type": "repLevelUpgrade", "change": 30 },
+					{ "type": "repLevelDowngrade", "change": -30 }
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "incident", "tag": "coop" },
+			{ "type": "techResearched", "tech": "FREE_PRESS" },
+			{ "type": "techResearched", "tech": "BUREAUCRACY" },
+			{ "type": "techResearched", "tech": "UNIVERSAL_CONSCRIPTION" },
+			{ "type": "techResearched", "tech": "FORTIFICATIONS" },
+			{ "type": "relationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "MACHINING" }
+		]
+	},
+	{
+		"name": "smarmy",
+		"role": "GOVERNOR",
+		"img": "17-Smarmy.jpg",
+		"maintenance": 5,
+		"upgradeCostPercent": -20,
+		"upgradeSpeedPercent": 100,
+		"spyDefence": -10,
+		"instabuild": [ "supplyDepot" ],
+		"stats": [
+			{
+				"name": "boredom",
+				"startingValue": 30,
+				"leaveOn100": true,
+				"changers": [
+					{ "type": "everyMonth", "change": 5 },
+					{ "type": "combatVictory", "change": -10 },
+					{ "type": "combatDefeat", "change": -10 },
+					{ "type": "anySpyAction", "change": -10 },
+					{ "type": "incident", "tag": "betrayal", "change": -20 },
+				]
+			},
+		],
+		"recruitHooks": [
+			{ "type": "incident", "tag": "betrayal" },
+			{ "type": "techResearched", "tech": "TRADING" },
+			{ "type": "techResearched", "tech": "BUREAUCRACY" },
+			{ "type": "upgradeBuilt", "upgradeType": "port" },
+			{ "type": "upgradeBuilt", "upgradeType": "market" },
+			{ "type": "upgradeBuilt", "upgradeType": "largePort" },
+			{ "type": "upgradeBuilt", "upgradeType": "supplyDepot" },
+		]
+	},
+	{
+		"name": "beast_tamer",
+		"role": "GOVERNOR",
+		"img": "18-Beast-Tamer-3.jpg",
+		"maintenance": 8,
+		"researchpercent": 50,
+		"unrest": 5,
+		"moveableNests": [ "wolfSpiderNest", "blackWidowNest", "beehive", "dragonNest", "jelly" ],
+        "nestMoveStat": "loyalty",
+        "nestMoveStatChange": 10,
+        "bonus": "DRAGONS_HERO",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "zoo", "change": 50 },
+					{ "type": "heroHired", "hero": "animal_researcher", "change": 40 },
+					{ "type": "heroLeft", "hero": "animal_researcher", "change": -40 },
+					{ "type": "heroHired", "hero": "monster_hunter", "change": -40, "comment": "beast_tamer_complain_monster_hunter" },
+					{ "type": "heroLeft", "hero": "monster_hunter", "change": 40 },
+					{ "type": "bioNestDestroyed", "change": -15, "comment": "beast_tamer_nest_destruction" },
+				]
+			},
+		],
+		"recruitHooks": [
+			{ "type": "bioNestAppeared" },
+			{ "type": "rarely" },
+			{ "type": "upgradeBuilt", "upgradeType": "zoo" },
+		]
+	},
+	{
+		"name": "oppressor",
+		"role": "GOVERNOR",
+		"img": "19-opressor.jpg",
+		"hasNemesisEmpire": true,
+		"turnIntoIfNemesisIsGone": "oppressor_revenged",
+		"maintenance": 6,
+		"productionPercent": 100,
+		"unrest": 10,
+		"edicts": [ "forced_labour" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "anyNestDestroyed", "change": 10 },
+					{ "type": "cityLost", "change": -10 },
+					{ "type": "nemesisRelationshipLevelDowngrade", "newLevel": "WAR", "change": 30, "comment": "oppressor_nemesis_war" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "TRUCE", "change": -30, "comment": "oppressor_nemesis_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT", "change": -40, "comment": "oppressor_nemesis_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": -60, "comment": "oppressor_nemesis_truce" },
+					{ "type": "nemesisRelationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": -100, "comment": "oppressor_nemesis_truce" },
+				]
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "AUTARKY" },
+			{ "type": "upgradeBuilt", "upgradeType": "garrison" },
+			{ "type": "nemesisRelationshipLevelDowngrade", "newLevel": "WAR" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "oppressor_revenged",
+		"role": "GOVERNOR",
+		"img": "19-opressor.jpg",
+		"spawnAtStart": false,
+		"maintenance": 6,
+		"productionPercent": 100,
+		"unrest": 10,
+		"edicts": [ "forced_labour" ],
+		"stats": [
+		    {
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "oppressor2",
+				"changers": [
+				    { "type": "upgradeBuilt", "upgradeType": "garrison", "change": 25 },
+				    { "type": "upgradeBuilt", "upgradeType": "policeStation", "change": 25 },
+				]
+			},
+		],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "AUTARKY" },
+			{ "type": "upgradeBuilt", "upgradeType": "garrison" },
+			{ "type": "upgradeBuilt", "upgradeType": "policeStation" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "oppressor2",
+		"role": "GOVERNOR",
+		"img": "19-opressor.jpg",
+		"spawnAtStart": false,
+		"maintenance": 6,
+		"productionPercent": 100,
+		"bonus": "OPPRESSOR2_HERO",
+		"edicts": [ "forced_labour" ],
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "techResearched", "tech": "AUTARKY" },
+			{ "type": "upgradeBuilt", "upgradeType": "garrison" },
+			{ "type": "upgradeBuilt", "upgradeType": "policeStation" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "animal_researcher",
+		"role": "GOVERNOR",
+		"img": "20-animal-researcher-3.jpg",
+		"interesting": true,
+		"maintenance": 8,
+		"researchPercent": 100,
+		"instabuild": [ "fieldStation" ],
+		"stats": [
+			{
+				"name": "stress",
+				"startingValue": 0,
+				"dieOn100": true,
+				"changers": [
+					{ "type": "everyMonth", "change": 1 },
+					{ "type": "bioNestDestroyed", "change": 30 },
+				]
+			},
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "senior_animal_researcher",
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "fieldStation", "change": 10 },
+					{ "type": "bioNestDestroyed", "change": 30 },
+					{ "type": "heroHired", "hero": "beast_tamer", "change": 30 },
+				]
+			},
+		],
+		"recruitHooks": [
+			{ "type": "bioNestAppeared" },
+			{ "type": "upgradeBuilt", "upgradeType": "fieldStation" },
+			{ "type": "rarely" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+		]
+	},
+	{
+		"name": "senior_animal_researcher",
+		"spawnAtStart": false,
+		"role": "GOVERNOR",
+		"img": "21-Senior-animal-researcher2.jpg",
+		"maintenance": 15,
+		"researchPercent": 200,
+		"research": 5,
+		"instabuild": [ "fieldStation", "university" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "fieldStation", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "university", "change": 5 },
+					{ "type": "bioNestDestroyed", "change": -20 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "secret_heretic",
+		"role": "GOVERNOR",
+		"img": "22-Heretic2.jpg",
+		"maintenance": 8,
+		"defenceBudget": 20,
+		"bonus": "INDOCTRINATE_UNLOCK_HERO",
+		"moveableNests": [ "cultists" ],
+        "nestMoveStat": "loyalty",
+        "nestMoveStatChange": -10,
+        "aiTakeoverMethod": "INDOCTRINATION",
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "takeover", "takeoverType": "INDOCTRINATION", "change": 10 },
+					{ "type": "relationshipLevelDowngradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "WAR", "change": -20 },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "NON_AGGRESSION_PACT", "change": 10 },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "DEFENSIVE_PACT", "change": 20 },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "ALLIANCE", "change": 40 },
+					{ "type": "heroHired", "hero": "inquisitor", "change": -60, "comment": "secret_heretic_complain_inquisitor" },
+					{ "type": "heroLeft", "hero": "inquisitor", "change": 30 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "nestAppeared", "nestType": "cultists" },
+			{ "type": "nestAppeared", "nestType": "moonDiskNest" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "lordling",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "23-Lordling.jpg",
+		"maintenance": 5,
+		"defenceBudget": 20,
+        "clearableNests": [ "pirates", "clockcubes", "scienceNestF", "scienceNestSquid" ],
+        "nestClearStat": "experience",
+        "nestClearStatChange": 10,
+        "nestClearRep": 3,
+		"stats": [
+			{
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "ascended_lordling",
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "combatDefeat", "change": 5 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "NON_AGGRESSION_PACT", "change": 5 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "DEFENSIVE_PACT", "change": 5 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": 10 },
+				]
+			},
+			{
+				"name": "idealism",
+				"startingValue": 70,
+				"evolveOn0": "cynical_lordling",
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "university", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "hospital", "change": 5 },
+					{ "type": "incident", "tag": "coop", "change": 30 },
+					{ "type": "incident", "tag": "kindness", "change": 30 },
+					{ "type": "everyMonth", "change": -2 },
+					{ "type": "anySpyAction", "change": -5 },
+					{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace", "change": -10 },
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": -10 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -10 },
+					{ "type": "incident", "tag": "betrayal", "change": -20, "comment": "lordling_betrayal" },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "techResearched", "tech": "AERIAL_STRATEGY" },
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "cynical_lordling",
+		"spawnAtStart": false,
+		"role": "GOVERNOR",
+		"img": "24-Cynical-Lordling3.jpg",
+		"maintenance": 15,
+		"defenceBudget": 30,
+		"instabuild": [ "garrison" ],
+		"bonus": "CYNICAL_LORDLING_HERO",
+		"fireable": false,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "combatVictory", "change": 5 },
+					{ "type": "cityGained", "change": 5 },
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": 5 },
+					{ "type": "combatDefeat", "change": -10 },
+					{ "type": "cityLost", "change": -10 }
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "pleasurePalace" },
+			{ "type": "upgradeBuilt", "upgradeType": "fleetAcademy" },
+			{ "type": "techResearched", "tech": "OFFICER_TRAINING" },
+			{ "type": "techResearched", "tech": "AERIAL_CORPS" },
+			{ "type": "techResearched", "tech": "AERIAL_STRATEGY" },
+			{ "type": "techResearched", "tech": "MARTIAL_CASTE" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "ascended_lordling",
+		"spawnAtStart": false,
+		"interesting": true,
+		"role": "GOVERNOR",
+		"img": "25-Ascended-Lordling.jpg",
+		"maintenance": 15,
+		"defenceBudget": 30,
+		"bonus": "ASCENDED_LORDLING_HERO",
+        "clearableNests": [ "pirates", "clockcubes", "scienceNestF", "scienceNestSquid", "shellwalker", "dragonNest", "giantplant" ],
+        "nestClearStat": "fame",
+        "nestClearStatChange": 10,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 80,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "incident", "tag": "coop", "change": 20 },
+					{ "type": "cityGained", "change": -10 },
+					{ "type": "takeover", "takeoverType": "BRUTAL", "change": -10 },
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": -10 }
+				]
+			},
+			{
+				"name": "fame",
+				"startingValue": 0,
+				"coronationOn100": true,
+				"changers": [
+					{ "type": "randomly", "change": 5 },
+					{ "type": "cityGained", "change": 1, "changeDivByCities": 100, "changeMax": 10 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE", "change": 10, "changeDivByCities": 200, "changeMax": 30 },
+				]
+			}
+		],
+		"recruitHooks": [
+		    { "type": "relationshipLevelUpgrade", "newLevel": "ALLIANCE" },
+		    { "type": "incident", "tag": "coop" }
+		]
+	},
+	{
+		"name": "monster_hunter",
+		"role": "GOVERNOR",
+		"img": "26-Monster-hunter.jpg",
+		"maintenance": 5,
+		"landshipSpeedPercent": 100,
+		"defenceBudget": 15,
+        "clearableNests": [ "wolfSpiderNest", "blackWidowNest", "beehive", "jelly", "dragonNest", "giantplant", "anemoneNest" ],
+        "nestClearMoney": -500,
+        "nestClearRep": 3,
+        "edicts": [
+            "monster_exhibition"
+        ],
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "nestAppeared", "nestType": "wolfSpiderNest" },
+			{ "type": "nestAppeared", "nestType": "blackWidowNest" },
+			{ "type": "nestAppeared", "nestType": "beehive" },
+			{ "type": "nestAppeared", "nestType": "jelly" },
+			{ "type": "nestAppeared", "nestType": "dragonNest" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "inquisitor",
+		"role": "GOVERNOR",
+		"img": "27-Inquisitor.jpg",
+		"maintenance": 0,
+		"defenceBudget": 20,
+		"unrest": -20,
+		"researchPercent": -50,
+        "clearableNests": [ "heretics", "cultists" ],
+        "nestClearStat": "loyalty",
+        "nestClearStatChange": 10,
+        "blockers": ["WORM_EYE_CULT"],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "relationshipLevelDowngradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "WAR", "change": 20, "comment": "inquisitor_heretics_war" },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "TRUCE", "change": -20 },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "NON_AGGRESSION_PACT", "change": -20, "comment": "inquisitor_heretics" },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "DEFENSIVE_PACT", "change": -50, "comment": "inquisitor_heretics" },
+					{ "type": "relationshipLevelUpgradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "ALLIANCE", "change": -100, "comment": "inquisitor_heretics" },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "nestDestroyed", "nestType": "cultists", "change": 10 },
+					{ "type": "heroHired", "hero": "secret_heretic", "change": -40, "comment": "inquisitor_complain_secret_heretic" },
+					{ "type": "heroLeft", "hero": "secret_heretic", "change": 20 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "relationshipLevelDowngradeWithBonusEmpire", "bonus": "WORM_EYE_CULT", "newLevel": "WAR" },
+			{ "type": "nestAppeared", "nestType": "cultists" },
+			{ "type": "nestAppeared", "nestType": "heretics" },
+			{ "type": "upgradeBuilt", "upgradeType": "monastery" },
+			{ "type": "techResearched", "tech": "STATE_SECURITY" },
+			{ "type": "techResearched", "tech": "SURVEILLANCE_STATE" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "scientist",
+		"role": "GOVERNOR",
+		"img": "28-Scientist.jpg",
+		"maintenance": 12,
+		"researchPercent": 200,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 50,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "techResearched", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "fieldStation", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "university", "change": 10 },
+					{ "type": "everyMonth", "change": -1 },
+					{ "type": "upgradeBuilt", "upgradeType": "garrison", "change": -10 },
+					{ "type": "upgradeBuilt", "upgradeType": "policeStation", "change": -10 },
+					{ "type": "upgradeBuilt", "upgradeType": "securityMinistry", "change": -50, "comment": "scientist_complain_securityMinistry" },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "fieldStation" },
+			{ "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "techResearched", "tech": "FREE_PRESS" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "scared_chronicler",
+		"role": "GOVERNOR",
+		"img": "29-scared-chronicler2.jpg",
+		"maintenance": 5,
+		"researchPercent": 50,
+		"bonus": "CHRONICLER_HERO",
+		"hireCost": 300,
+		"techs": [ "CARTOGRAPHY" ],
+		"stats": [
+			{
+				"name": "fear",
+				"startingValue": 30,
+				"leaveOn100": true,
+				"changers": [
+					{ "type": "anyNestAppeared", "change": 10 },
+					{ "type": "relationshipLevelDowngrade", "newLevel": "WAR", "change": 10 },
+					{ "type": "relationshipLevelUpgrade", "newLevel": "TRUCE", "change": -5 },
+					{ "type": "incident", "tag": "kindnessReceived", "change": -20 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "anyNestAppeared" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "wheeler_dealer",
+		"role": "GOVERNOR",
+		"img": "30-Wheeler-dealer.jpg",
+		"maintenance": 0,
+		"incomePercent": 30,
+		"spyDefence": -30,
+		"moveableNests": [ "pirates" ],
+        "nestMoveMoney": -500,
+        "edicts": [ "scam" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "upgradeBuilt", "upgradeType": "market", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "port", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "largePort", "change": 5 },
+					{ "type": "cityLost", "change": -10 },
+					{ "type": "relationshipLevelDowngrade", "newLevel": "WAR", "change": -20 },
+					{ "type": "incident", "tag": "betrayed", "change": -30, "comment": "wheeler_dealer_betrayed" },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "market" },
+			{ "type": "upgradeBuilt", "upgradeType": "port" },
+			{ "type": "upgradeBuilt", "upgradeType": "largePort" },
+			{ "type": "techResearched", "tech": "BUREAUCRACY" },
+			{ "type": "techResearched", "tech": "TRADING" },
+			{ "type": "techResearched", "tech": "MERCANTILISM" },
+		]
+	},
+	{
+		"name": "slaver",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"maxReputation": 50,
+		"img": "31-Slaver.jpg",
+		"maintenance": 0,
+		"productionPercent": 50,
+		"unrest": 10,
+		"edicts": [ "forced_labour", "enslave" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 20,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 10 },
+					{ "type": "takeover", "takeoverType": "GENTLE", "change": -20, "comment": "slaver_gentle_takeover" },
+					{ "type": "upgradeBuilt", "upgradeType": "university", "change": -10 },
+					{ "type": "upgradeBuilt", "upgradeType": "fieldStation", "change": -10 },
+					{ "type": "incident", "tag": "kindness", "change": -30 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "takeover", "takeoverType": "PILLAGE" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "nun",
+		"role": "GOVERNOR",
+		"img": "Nun-2.jpg",
+		"maintenance": 0,
+		"defenceBudget": 10,
+		"buildingSpeedPercent": 100,
+		"minReputation": 50,
+		"unrest": -10,
+		"stats": [],
+		"recruitHooks": [
+			{ "type": "upgradeBuilt", "upgradeType": "monastery" },
+			{ "type": "incident", "tag": "kindness" },
+			{ "type": "cityLost" }
+		]
+	},
+	{
+		"name": "mob_boss",
+		"role": "GOVERNOR",
+		"img": "BONUS_GangsterBoss2.jpg",
+		"maintenance": 0,
+        "unrest": -30,
+        "incomePercent": -10,
+        "maxReputation": 75,
+        "bonus": "HERO_MOB_BOSS_ESPIONAGE",
+        "moveableNests": [ "pirates" ],
+		"recruitHooks": [
+			{ "type": "nestAppeared", "nestType": "pirates" },
+			{ "type": "upgradeBuilt", "upgradeType": "port" },
+			{ "type": "upgradeBuilt", "upgradeType": "market" },
+			{ "type": "upgradeBuilt", "upgradeType": "supplyDepot" },
+		]
+	},
+	{
+		"name": "reclusive_researcher",
+		"role": "GOVERNOR",
+		"img": "BONUS_Reclusive2.jpg",
+		"maintenance": 5,
+        "research": 10,
+		"recruitHooks": [
+            { "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "techResearched", "tech": "EMPIRICISM" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+		]
+	},
+	{
+		"name": "science_starter",
+		"role": "GOVERNOR",
+		"img": "BONUS_Scientist4.jpg",
+		"maintenance": 5,
+        "isTemplate": true,
+        "isStarter": true,
+        "templateSpawnPerEmpire": 0.07,
+        "templateFirstNameKey": "F",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "researchPercent": 50,
+        "unrest": -15,
+        "upgradeCostPercent": -20,
+        "stats": [
+            {
+				"name": "experience",
+				"startingValue": 0,
+				"evolveOn100": "science_starter2",
+				"changers": [
+					{ "type": "techResearched", "change": 5 },
+					{ "type": "upgradeBuilt", "upgradeType": "fieldStation", "change": 15 },
+					{ "type": "upgradeBuilt", "upgradeType": "university", "change": 25 },
+				]
+			}
+        ],
+        "recruitHooks": [
+            { "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "techResearched", "tech": "EMPIRICISM" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "science_starter2",
+		"role": "GOVERNOR",
+		"img": "BONUS_Scientist4.jpg",
+		"maintenance": 10,
+        "isTemplate": true,
+        "templateFirstNameKey": "F",
+        "templateFirstNameNum": 26,
+        "templateLastNameKey": "B",
+        "templateLastNameNum": 26,
+        "researchPercent": 100,
+        "unrest": -30,
+        "upgradeCostPercent": -30,
+        "instabuild": [ "fieldStation" ],
+        "recruitHooks": [
+            { "type": "upgradeBuilt", "upgradeType": "university" },
+			{ "type": "techResearched", "tech": "EMPIRICISM" },
+			{ "type": "techResearched", "tech": "HIGH_PRESSURE_SUSPENDIUM" },
+			{ "type": "techResearched", "tech": "EXPERIMENTAL_RESEARCH" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "beautiful_sorceress",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "BONUS_Beautiful_Sorceress2.jpg",
+		"maintenance": 15,
+        "unrest": -50,
+        "minReputation": 55,
+        "bonus": "BETTER_BRUTAL_TAKEOVER",
+        "edicts": [ "ritual_of_praise" ],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "takeover", "takeoverType": "BRUTAL", "change": 10 },
+					{ "type": "everyMonth", "change": -1 },
+				]
+			},
+			{
+				"name": "power",
+				"startingValue": 0,
+				"evolveOn100": "powerful_sorceress",
+				"changers": [
+					{ "type": "everyMonth", "change": 2 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "repLevelUpgrade", "level": "LIKED" },
+			{ "type": "repLevelUpgrade", "level": "LOVED" },
+			{ "type": "rarely" },
+		]
+	},
+	{
+		"name": "powerful_sorceress",
+		"spawnAtStart": false,
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "BONUS_Terrifying_Sorceress.jpg",
+		"maintenance": 30,
+        "unrest": -100,
+        "bonus": "PERFECTED_BRUTAL_TAKEOVER",
+        "aiTakeoverMethod": "BRUTAL",
+        "minReputation": 55,
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 40,
+				"leaveOn0": true,
+				"changers": [
+				    { "type": "takeover", "takeoverType": "BRUTAL", "change": 5 },
+				    { "type": "upgradeBuilt", "upgradeType": "sorceressShrine", "change": 10 },
+					{ "type": "everyMonth", "change": -1 },
+				]
+			},
+			{
+				"name": "power",
+				"startingValue": 0,
+				"winOn100": true,
+				"victoryMessage": "victory_lilith",
+				"defeatMessage": "defeat_lilith",
+				"changers": [
+				    { "type": "everyMonth", "change": 1 },
+					{ "type": "upgradeBuilt", "upgradeType": "sorceressShrine", "change": 0, "changeDivByCities": 100, "changeMin": 5, "changeMax": 20 },
+				]
+			}
+		],
+		"recruitHooks": [
+			{ "type": "repLevelUpgrade", "level": "LIKED" },
+			{ "type": "repLevelUpgrade", "level": "LOVED" },
+		]
+	},
+	{
+		"name": "forge_maiden",
+		"role": "GOVERNOR",
+		"interesting": true,
+		"img": "OlgaPortrait_Extra.jpg",
+		"maintenance": 9,
+		"maxReputation": 70,
+		"minReputation": 20,
+        "unrest": 10,
+        "airshipSpeedPercent": 100,
+        "bonus": "FORGE_MAIDEN_HERO",
+        "edicts": ["blood_sacrifice"],
+		"stats": [
+			{
+				"name": "loyalty",
+				"startingValue": 80,
+				"leaveOn0": true,
+				"changers": [
+					{ "type": "takeover", "takeoverType": "PILLAGE", "change": 10 },
+					{ "type": "everyMonth", "change": -2 },
+				]
+			},
+		],
+		"recruitHooks": [
+		    { "type": "takeover", "takeoverType": "PILLAGE" },
+			{ "type": "techResearched", "tech": "METALLURGY" },
+			{ "type": "techResearched", "tech": "ADVANCED_METALLURGY" },
+			{ "type": "techResearched", "tech": "ELITE_INFANTRY" },
+			{ "type": "techResearched", "tech": "EXOSKELETONS" },
+			{ "type": "techResearched", "tech": "RETICULATED_PLATING" },
+			{ "type": "techResearched", "tech": "SHAPED_HULLS" },
+			{ "type": "rarely" },
+		]
+	},
+]

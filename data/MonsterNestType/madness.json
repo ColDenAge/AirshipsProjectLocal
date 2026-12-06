@@ -1,0 +1,58 @@
+[
+    {
+        "name": "cultistsMadness",
+        "heraldicStyle": "cultist",
+        "img": "cultists",
+        "spawnWeight": { "base": 0, "AGE_OF_MADNESS": 120 },
+        "needsRoad": false,
+        "income": 80,
+        "specialTextWithBonuses": ["WORM_EYE_CULT"],
+        "mapImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Cultist Tower I", "Cultist Tower I", "Cultist Tower IV"],
+        "additionalConstructions": ["Cultist Tower I", "Cultist Tower II", "Cultist Tower III", "Cultist Tower IV"],
+        "minDifficultyLevel": "EASY",
+        "rewards": [
+            {
+                "name": "cultistsDefeated",
+                "money": 500,
+				"supplies": 50,
+                "rep": 2
+            }
+        ],
+        "shipsCanJoin": true,
+    },
+    
+    {
+        "name": "hereticsMadness",
+        "img": "temple",
+        "heraldicStyle": "heretic",
+        "spawnWeight": 0,
+        "needsRoad": false,
+        "income": 0,
+        "mapImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "mapFleetImage": { "src": "ui", "x": 528, "y": 432, "w": 16, "h": 16 },
+        "mapFleetBackground": { "src": "ui", "x": 544, "y": 432, "w": 16, "h": 16 },
+        "largeMapImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetImage": { "src": "ui", "x": 592, "y": 288, "w": 32, "h": 32 },
+        "largeMapFleetBackground": { "src": "ui", "x": 624, "y": 288, "w": 32, "h": 32 },
+        "baseConstructions": ["Heretic Tower"],
+        "additionalConstructions": [],
+        "rewards": [
+            {
+                "name": "hereticsDefeated",
+                "money": 200,
+				"supplies": 10,
+				"rep": 1
+            }
+        ],
+    },
+]

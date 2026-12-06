@@ -1,0 +1,116 @@
+[
+    {
+        "name": "WHITE_DRAGON",
+        "categories": [],
+        "required": "MONSTERS",
+        "external": true,
+        "armourType": "WHITE_DRAGON_SKIN",
+        "doesCreak": false,
+        "preventsBoarding": true,
+        "canParticlesStick": false,
+        "destructionLength": 400,
+        "createsExceptionalCombatEventAfterMs": 4000,
+        "w": 6,
+        "h": 1,
+        "appearance": {
+            "src": "monsters3",
+            "x": 0, "y": 0, "w": 6, "h": 1
+        },
+        "externalAppearances": [
+            {
+                "x": -3,
+                "y": -3,
+                "appearance": {
+                    "src": "monsters3",
+                    "interval": 60,
+                    "frames": [
+                        { "x": 30, "y": 1, "w": 9, "h": 7 },
+                        { "x": 30, "y": 8, "w": 9, "h": 7 },
+                        { "x": 30, "y": 15, "w": 9, "h": 7 },
+                        { "x": 30, "y": 22, "w": 9, "h": 7 },
+                        { "x": 30, "y": 29, "w": 9, "h": 7 },
+                        { "x": 30, "y": 36, "w": 9, "h": 7 },
+                        { "x": 30, "y": 43, "w": 9, "h": 7 },
+                        { "x": 30, "y": 50, "w": 9, "h": 7 }
+                    ]
+                },
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": -2,
+                "y": -2,
+                "appearance": {
+                    "src": "monsters3",
+                    "interval": 100,
+                    "frames": [
+                        { "x": 21, "y": 7, "w": 9, "h": 5 },
+                        { "x": 21, "y": 12, "w": 9, "h": 5 },
+                        { "x": 21, "y": 17, "w": 9, "h": 6 },
+                        { "x": 21, "y": 23, "w": 9, "h": 6 }
+                    ]
+                },
+            }
+        ],
+        "command": 4,
+        "lift": 3000,
+        "propulsion": 0.9,
+        "hp": 1500,
+        "collisionDamageReceivedMult": 0.2,
+        "fireHP": 0,
+        "moveDelay": 10000,
+        "weight": 800,
+        "countsAsActiveCrew": true,
+        "canOccupy": [],
+        "externalDrawPriority": true,
+        "destroyedHP": 0,
+        "hasGenericDestructionFragments": false,
+        "destructionParticle": "dragon_blood_spray",
+		"destructionParticleDensity": 10,
+		"destructionSound": {
+            "layers": [
+                {
+                    "variations": [ "dragon0", "dragon1", "dragon2" ],
+                    "volume": { "min": 5.0, "max": 7.0 },
+                    "pitch": { "min": 0.9, "max": 1.1 }
+                }
+            ]
+        },
+        "isWeapon": true,
+        "cost": 1800,
+        "maintenanceCost": 5,
+        "muzzleFlash": false,
+        "maxXRange": 400,
+        "shotSpeed": 0.24,
+        "jitterMerge": 0.75,
+        "reload": 50,
+        "clip": 0,
+        "inaccuracy": 0.0025,
+        "blastDmg": 2,
+        "blastSplashRadius": 0,
+        "penDmg": 0,
+        "directDmg": 1,
+        "setFireMultiplier": 8,
+        "fireArc": { "direction": "forwards", "degrees": 110 },
+        "muzzleCenterX": 6,
+        "muzzleCenterY": 0.63,
+        "muzzleLength": 0,
+        "optimumRange": 120,
+        "shootTroopsRange": 350,
+        "fixedInaccuracyVsTroops": 0,
+        "fireSound": {
+            "layers": [
+                {
+                    "variations": [ "flamethrower0" ],
+                    "volume": 1.3,
+                    "pitch": 1.0
+                }
+            ]
+        },
+        "soundEvery": 8,
+        "weaponAppearance": {
+            "shot": { "src": "spritesheet", "x": 224, "y": 304, "w": 11, "h": 11 },
+            "shotEmitter": { "type": "flame", "emitProbability": 0.015 }
+        }
+    }
+]

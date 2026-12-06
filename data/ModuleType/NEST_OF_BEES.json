@@ -1,0 +1,73 @@
+[
+    {
+        "name": "NEST_OF_BEES",
+        "categories": ["WEAPONS"],
+        "isWeapon": true,
+        "sort": 13,
+        "w": 1,
+        "h": 1,
+        "appearance": {
+            "src": "modules",
+            "x": 39,
+            "y": 18,
+            "w": 1,
+            "h": 1
+        },
+        "hp": 30,
+        "fireHP": 20,
+        "moveDelay": 600,
+        "weight": 30,
+        "cost": 20,
+        "crew": 1,
+        "recommendedCrew": 2,
+        "windows": [
+            { "x": 0, "y": 0 }
+        ],
+        "topOnly": true,
+        "shotSpeed": 0.45,
+        "maxRange": 1050,
+        "shootTroopsRange": 0,
+        "reload": 400,
+        "clip": 30,
+        "ammoPerClip": 3,
+        "inaccuracy": 0.007,
+        "clipReloadTime": 1500,
+        "blastDmg": {
+            "base": 7,
+            "multipliers": {
+				"POWERFUL_EXPLOSIVES": 1.3,
+				"NITRE_CAVERNS": 1.15,
+                "POWERFUL_EXPLOSIVES_HERO": 1.2
+			}
+        },
+        "blastSplashRadius": 0,
+        "penDmg": 0,
+        "setFireMultiplier": 1.5,
+        "fireArc": { "direction": "up", "degrees": 160 },
+        "muzzleCenterX": 0.5,
+        "muzzleCenterY": 0.5,
+        "muzzleLength": 0,
+        "muzzleFlash": false,
+        "optimumRange": 100,
+        "fireSound": "rocket",
+        "fireSoundCount": 6,
+        "explodeHP": 15,
+        "explodeDmg": 40,
+        "weaponAppearance": {
+            "shot": { "src": "modules", "x": 658, "y": 295, "w": 9, "h": 3 },
+            "barrel": { "src": "modules", "x": 640, "y": 294, "w": 11, "h": 7 },
+            "barrelX": 2.5,
+            "barrelY": 4.5,
+            "shotEmitter": { "type": "trailing_smoke", "emitProbability": 0.003 },
+            "exhaust": {
+                "type": "rocket_exhaust",
+                "p": 0.01,
+                "backOffset": 1,
+                "angleRange": 0.2,
+                "randomOffset": 1,
+                "speedMin": 1.5,
+                "speedMax": 2.5
+            }
+        }
+    }
+]

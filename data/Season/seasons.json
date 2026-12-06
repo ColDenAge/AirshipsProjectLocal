@@ -1,0 +1,69 @@
+[
+    {
+        "sort": 0,
+        "name": "SPRING",
+        "lengthInDays": 91,
+        "timesOfDay": {
+            "base": [ "DAY", "NIGHT", "DAWN", "DUSK", "RAIN", "FOG", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "OVERCAST" ],
+            "AGE_OF_STORMS": [ "STORM", "NIGHT", "RAIN", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "HAILSTORM", "SNOWSTORM" ],
+            "LONG_WINTER": [ "WINTER_DAWN", "WINTER_DUSK", "WINTER_DAY", "SNOW", "SNOWY_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "HAILSTORM", "SNOWSTORM" ],
+            "LONG_SUMMER": [ "DAY", "NIGHT", "DAWN", "DUSK", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM" ]
+        },
+        "defaultTimeOfDay": {
+            "base": ["DAY", "DAY_DESERT"],
+            "AGE_OF_STORMS": ["STORM", "DAY_DESERT"],
+            "LONG_WINTER": ["WINTER_DAY", "DAY_DESERT"],
+        },
+        "icon": { "src": "ui", "x": 384, "y": 384 }
+    },
+    {
+        "sort": 10,
+        "name": "SUMMER",
+        "lengthInDays": 91,
+        "timesOfDay": {
+            "base": [ "DAY", "NIGHT", "DAWN", "DUSK", "STORM", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "STORMY_NIGHT" ],
+            "AGE_OF_STORMS": [ "STORM", "NIGHT", "RAIN", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "HAILSTORM", "STORMY_NIGHT" ],
+            "LONG_WINTER": [ "WINTER_DAWN", "WINTER_DUSK", "WINTER_DAY", "SNOW", "SNOWY_NIGHT", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "HAILSTORM" ]
+        },
+        "defaultTimeOfDay": {
+            "base": ["DAY", "DAY_DESERT"],
+            "AGE_OF_STORMS": ["STORM", "DAY_DESERT"],
+            "LONG_WINTER": ["WINTER_DAY", "DAY_DESERT"],
+        },
+        "icon": { "src": "ui", "x": 320, "y": 384 }
+    },
+    {
+        "sort": 20,
+        "name": "AUTUMN",
+        "lengthInDays": 91,
+        "timesOfDay": {
+            "base": [ "NIGHT", "DAWN", "DUSK", "RAIN", "FOG", "STORM", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "OVERCAST", "STORMY_NIGHT" ],
+            "AGE_OF_STORMS": [ "STORM", "NIGHT", "RAIN", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "HAILSTORM", "STORMY_NIGHT" ],
+            "LONG_WINTER": [ "WINTER_DAWN", "WINTER_DUSK", "WINTER_DAY", "SNOW", "SNOWY_NIGHT", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "SNOWSTORM" ],
+            "LONG_SUMMER": [ "DAY", "NIGHT", "DAWN", "DUSK", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM" ]
+        },
+        "defaultTimeOfDay": {
+            "base": ["RAIN", "DAY_DESERT"],
+            "AGE_OF_STORMS": ["STORM", "DAY_DESERT"],
+            "LONG_WINTER": ["WINTER_DAY", "DAY_DESERT"],
+            "LONG_SUMMER": ["DAY", "DAY_DESERT"],
+        },
+        "icon": { "src": "ui", "x": 288, "y": 416 }
+    },
+    {
+        "sort": 30,
+        "name": "WINTER",
+        "lengthInDays": 91,
+        "timesOfDay": {
+            "base": [ "WINTER_DAWN", "WINTER_DUSK", "WINTER_DAY", "SNOW", "SNOWY_NIGHT", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "SNOWSTORM" ],
+            "AGE_OF_STORMS": [ "SNOWY_NIGHT", "SNOW", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "SNOWSTORM" ],
+            "LONG_SUMMER": [ "DAY", "NIGHT", "DAWN", "DUSK", "DAY_DESERT", "DESERT_NIGHT", "DAWN_DESERT", "DUSK_DESERT", "SANDSTORM", "HAILSTORM" ]
+        },
+        "defaultTimeOfDay": {
+            "base": ["WINTER_DAY", "DAY_DESERT"],
+            "AGE_OF_STORMS": ["SNOWSTORM", "DAY_DESERT"],
+            "LONG_SUMMER": ["DAY", "DAY_DESERT"],
+        },
+        "icon": { "src": "ui", "x": 304, "y": 416 }
+    }
+]

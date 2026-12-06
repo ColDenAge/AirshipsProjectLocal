@@ -1,0 +1,101 @@
+[
+	{
+		"name": "SQUID_SKIN",
+		"required": "MONSTERS",
+		"hidden": true,
+		"cost": { "base": 0 },
+		"weight": { "base": 0 },
+		"hp": { "base": 24 },
+		"blastDmgAbsorb": { "base": 0 },
+		"penDmgAbsorb": { "base": 4 },
+		"damagedApps": [],
+		"smallHitSound": { "layers": [ {
+			"variations": [ "tentacle_grab0", "tentacle_grab1", "tentacle_grab2", "tentacle_whack2", "tentacle_whack3", "deathsplat", "splatlaunch0", "splatlaunch1" ],
+			"volume": { "min": 0.3, "max": 0.4 },
+			"pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "tentacle_grab0", "tentacle_grab1", "tentacle_grab2", "tentacle_whack2", "tentacle_whack3", "deathsplat", "splatlaunch0", "splatlaunch1" ],
+			"volume": { "min": 0.7, "max": 1.0 },
+			"pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "tentacle_grab0", "tentacle_grab1", "tentacle_grab2", "tentacle_whack2", "tentacle_whack3", "deathsplat", "splatlaunch0", "splatlaunch1" ],
+			"volume": { "min": 1.5, "max": 2.4 },
+			"pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	},
+	{
+		"name": "MOON_DISK",
+        "deriveFrom": "SQUID_SKIN",
+		"hp": { "base": 100 },
+		"blastDmgAbsorb": { "base": 40 },
+		"penDmgAbsorb": { "base": 30 },
+		"smallHitSound": { "layers": [ {
+			"variations": [ "hit_stone_1", "hit_stone_2", "hit_stone_3", "hit_stone_4" ],
+			"volume": { "min": 0.3, "max": 0.4 },
+			"pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "hit_stone_1", "hit_stone_2", "hit_stone_3", "hit_stone_4" ],
+			"volume": { "min": 0.7, "max": 1.0 },
+			"pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_stone_1", "hit_stone_2", "hit_stone_3", "hit_stone_4" ],
+			"volume": { "min": 1.5, "max": 2.4 },
+			"pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	},
+	{
+		"name": "BEESWAX",
+        "deriveFrom": "SQUID_SKIN",
+		"hp": { "base": 30 },
+		"blastDmgAbsorb": { "base": 0 },
+		"penDmgAbsorb": { "base": 40 },
+		"smallHitSound": { "layers": [ {
+			"variations": [ "step0", "step1", "step2" ],
+			"volume": { "min": 0.3, "max": 0.4 },
+			"pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "step0", "step1", "step2" ],
+			"volume": { "min": 0.7, "max": 1.0 },
+			"pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "step0", "step1", "step2" ],
+			"volume": { "min": 1.5, "max": 2.4 },
+			"pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	},
+	{
+	    "name": "TARANTULA_SKIN",
+	    "deriveFrom": "BEESWAX",
+	    "hp": 100,
+	    "blastDmgAbsorb": 70,
+	    "penDmgAbsorb": 5
+	},
+	{
+		"name": "CLOCKWORK_BRASS",
+        "deriveFrom": "SQUID_SKIN",
+		"hp": { "base": 60 },
+		"blastDmgAbsorb": { "base": 30 },
+		"penDmgAbsorb": { "base": 5 },
+		"smallHitSound": { "layers": [ {
+			"variations": [ "hit_metal_hollow_1", "hit_metal_hollow_2", "hit_metal_hollow_3", "hit_metal_hollow_4" ],
+			"volume": { "min": 0.3, "max": 0.4 },
+			"pitch": { "min": 1.05, "max": 1.15 }
+		} ] },
+		"largeHitSound": { "layers": [ {
+			"variations": [ "hit_metal_hollow_1", "hit_metal_hollow_2", "hit_metal_hollow_3", "hit_metal_hollow_4" ],
+			"volume": { "min": 0.7, "max": 1.0 },
+			"pitch": { "min": 0.95, "max": 1.05 }
+		} ] },
+		"brokenSound": { "layers": [ {
+			"variations": [ "hit_metal_hollow_1", "hit_metal_hollow_2", "hit_metal_hollow_3", "hit_metal_hollow_4" ],
+			"volume": { "min": 1.5, "max": 2.4 },
+			"pitch": { "min": 0.9, "max": 0.95 }
+		} ] }
+	}
+]

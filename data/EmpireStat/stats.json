@@ -1,0 +1,1211 @@
+[
+    {
+        "name": "CITY_INCOME_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+                "EXTRA_INCOME": 15,
+                "AGE_OF_PLENTY": 15,
+                "LONG_WINTER": -15,
+                "LONG_SUMMER": -10,
+                "AGE_OF_STORMS": -10,
+                "GREATER_CULT": 15,
+                "AUTARKY": 5,
+                "TEA": 5
+            }
+        }
+    },
+    {
+        "name": "BASE_RESEARCH_COST",
+        "value": {
+			"base": 400,
+            "multipliers": {
+                "RESEARCHERS": 0.75,
+                "AGE_OF_REASON": 0.75,
+                "DARK_AGE": 2,
+                "SECURITY_MINISTRY": 1.3,
+                "FREE_PRESS": 0.85,
+                "SPIRE_OF_LEARNING": 0.85,
+                "COFFEE": 0.9,
+                "BROKE": 2
+            }
+		}
+    },
+    {
+        "name": "RESEARCH_COST_MULTIPLIER",
+        "value": {
+			"base": 1,
+            "cases": [
+            	{
+            		"bonuses": [ "WORM_EYE_CULT", "OCCULT_LIBRARY" ],
+            		"value": 0.7
+            	},
+            	{
+            		"bonuses": [ "OCCULT_LIBRARY" ],
+            		"value": 0.95
+            	}
+            ]
+		}
+    },
+    {
+        "name": "RESEARCH_COST_EXPONENT",
+        "value": 1.4
+    },
+    {
+        "name": "STARTING_REPUTATION",
+        "value": {
+            "base": 50,
+            "deltas": {
+                "RIGHTFUL_KING": 25,
+                "WORM_EYE_CULT": -20
+            }
+        }
+    },
+    {
+        "name": "FIRE_QUENCH_AMOUNT",
+        "value": {
+            "base": 6,
+            "FIREFIGHTERS": 1000
+        }
+    },
+    {
+        "name": "REPAIR_AMOUNT",
+        "value": {
+            "base": 20,
+            "EXPERT_REPAIRS": 60
+        }
+    },
+    {
+        "name": "ESPIONAGE_SUCCESS_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+            	"AGE_OF_UNREST": 30,
+                "MASTER_SPIES": 50,
+				"PROSELYTISATION": 30,
+                "HATED": -20,
+                "DISLIKED": -10,
+                "LIKED": 10,
+                "LOVED": 20,
+                "SOCIAL_CAPITAL": 30,
+                "POSTAL_OFFICE": 15
+            }
+        }
+    },
+    {
+        "name": "ESPIONAGE_DEFENCE_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+            	"SECRET_SIGNS_AND_RITUALS": 30,
+                "HATED": -10,
+                "DISLIKED": -5,
+                "LIKED": 15,
+                "LOVED": 30,
+                "SECURITY_MINISTRY": 15,
+                "SURVEILLANCE_STATE": 10,
+                "POSTAL_OFFICE": 15,
+                "PARANOID": 50,
+                "AUTARKY": 5,
+                "BROKE": -30
+        	}
+        }
+    },
+    {
+        "name": "PRODUCTION_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+                "INDUSTRIOUS": 100,
+				"PROMISE_OF_POWER": 50,
+                "GREATER_CULT": 50,
+                "INDUSTRIAL_AUTOMATION": 50,
+                "OPIUM": -10,
+                "FLOATHONEY": -10
+            }
+        }
+    },
+    {
+        "name": "REVOLTING_CITIES_JOIN_EMPIRE",
+        "value": {
+            "base": false,
+            "REVOLUTION": true
+        }
+    },
+    {
+        "name": "INACCURACY_MULT",
+        "value": {
+            "base": 1,
+            "multipliers": {
+                "FLEET_ACADEMY": 0.9,
+                "LIGHTHOUSE": 0.7
+            }
+        }
+    },
+    {
+        "name": "RELOAD_MULT",
+        "value": {
+            "base": 1,
+            "FLEET_ACADEMY": 0.9
+        }
+    },
+    {
+        "name": "BIO_MONSTER_RESEARCH_MULT",
+        "value": {
+            "base": 1,
+            "deltas": {
+                "MONSTER_HUNTERS": 1,
+                "UNIVERSITY": 1,
+                "ANATOMY_INSTITUTE": 1
+            }
+        }
+    },
+    {
+        "name": "BIO_MONSTER_MONEY_MULT",
+        "value": {
+            "base": 1,
+            "deltas": {
+                "MONSTER_HUNTERS": 1
+            }
+        }
+    },
+    {
+        "name": "BIO_MONSTER_EXTRA_MONEY",
+        "value": {
+            "base": 0,
+            "deltas": {
+                "ORGAN_MARKET": 2000
+            }
+        }
+    },
+    {
+        "name": "DAYS_PER_MONTH",
+        "value": {
+            "base": 28,
+            "WORM_EYE_CULT": 30
+        }
+    },
+    {
+        "name": "STARTING_DAY",
+        "value": {
+            "base": 147056,
+            "WORM_EYE_CULT": 4267
+        }
+    },
+    {
+        "name": "CALENDAR_NAME",
+        "value": {
+            "base": "lunar_calendar",
+            "WORM_EYE_CULT": "cultist_calendar"
+        }
+    },
+    {
+        "name": "MONTHS",
+        "value": {
+            "base": [
+                { "name": "Nisanu" },
+                { "name": "Aru" },
+                { "name": "Simanu" },
+                { "name": "Dumuzu" },
+                { "name": "Abu" },
+                { "name": "Ululu" },
+                { "name": "Tisritum" },
+                { "name": "Samnu" },
+                { "name": "Kislimu" },
+                { "name": "Tebetum" },
+                { "name": "Sabatu" },
+                { "name": "Addaru" },
+                { "name": "Makarusa" }
+            ],
+            "WORM_EYE_CULT": [
+                { "name": "Month of Foals" },
+                { "name": "Month of Teeth" },
+                { "name": "Month of Leeches" },
+                { "name": "Month of Grapes" },
+                { "name": "Month of Skulls" },
+                { "name": "Month of Hives" },
+                { "name": "Undertow Month" },
+                { "name": "Month of Thorns" },
+                { "name": "Month of Beaks" },
+                { "name": "Month of Altars" },
+                { "name": "Month of Whips" },
+                { "name": "Month of Secrets" }
+            ],
+        }
+    },
+	{
+        "name": "SUPPLY_PER_DIST",
+        "value": {
+            "base": 0.03,
+            "multipliers": {
+                "AGE_OF_STORMS": 2
+            }
+        }
+    },
+    {
+        "name": "AIRSHIP_MAP_SPEED_MULT",
+        "value": {
+            "base": 1,
+            "deltas": {
+                "AGE_OF_STORMS": -0.5,
+                "METEOROLOGICAL_INSTITUTE": 0.3,
+                "CARTOGRAPHY": 0.4,
+                "NAVIGATORS": 0.5
+            }
+        }
+    },
+    {
+        "name": "LANDSHIP_MAP_SPEED_MULT",
+        "value": {
+            "base": 1,
+            "multipliers": {
+                "WINGED_WHEEL": 2
+            }
+        }
+    },
+	{
+        "name": "FRIENDLY_TO_FRIENDLY_CITY_SUPPLY_MULT",
+        "value": 0.75
+    },
+	{
+        "name": "MIN_SHIP_SUPPLY_COST",
+        "value": 1
+    },
+	{
+        "name": "NON_ADJACENT_MOVE_SUPPLY_MULT",
+        "value": 1.5
+    },
+	{
+        "name": "CHANGE_COURSE_SUPPLY_PENALTY",
+        "value": 0.75
+    },
+	{
+        "name": "LANDSHIP_MOVE_SUPPLY_MULT",
+        "value": {
+            "base": 0.5,
+            "multipliers": {
+                "AGE_OF_STORMS": 0.25
+            }
+        }
+    },
+	{
+        "name": "SHIP_SUPPLY_MULT",
+        "value": { "base": 3, "QUARTERMASTERS": 6 }
+    },
+	{
+        "name": "RESUPPLY_TOWN",
+        "value": {
+            "base": 4,
+            "multipliers": {
+                "AUTOMATED_SUPPLY_SYSTEMS": 1.5,
+                "AGE_OF_PLENTY": 2,
+                "LONG_WINTER": 0.5,
+                "QUIET_AGE": 0.5,
+                "LONG_SUMMER": 0.75,
+                "BREADBASKET": 1.5,
+                "WURM_HERDS": 1.5,
+                "BROKE": 0.5,
+                "BRIDGE": 1.8
+            }
+        }
+    },
+	{
+        "name": "RESUPPLY_NEST",
+        "value": {
+            "base": 4,
+            "multipliers": {
+                "AUTOMATED_SUPPLY_SYSTEMS": 1.5,
+                "AGE_OF_PLENTY": 2,
+                "LONG_WINTER": 0.5,
+                "QUIET_AGE": 0.5,
+                "LONG_SUMMER": 0.75,
+                "BREADBASKET": 1.5,
+                "WURM_HERDS": 1.5,
+                "BROKE": 0.5,
+                "BRIDGE": 1.8
+            }
+        }
+    },
+	{
+        "name": "RESUPPLY_CITY",
+        "value": {
+            "base": 8,
+            "multipliers": {
+                "AUTOMATED_SUPPLY_SYSTEMS": 1.5,
+                "AGE_OF_PLENTY": 2,
+                "LONG_WINTER": 0.5,
+                "QUIET_AGE": 0.5,
+                "LONG_SUMMER": 0.75,
+                "BREADBASKET": 1.5,
+                "WURM_HERDS": 1.5,
+                "BROKE": 0.5,
+                "BRIDGE": 1.8
+            }
+        }
+    },
+    {
+        "name": "MAINTENANCE_COST_PER_SUPPLY",
+        "value": 0.5
+    },
+    
+    {
+        "name": "MAX_SPIES",
+        "value": {
+            "base": 1,
+            "deltas": {
+                "EARLY_GAME": 1,
+                "MID_GAME": 2,
+                "LATE_GAME": 3,
+                "END_GAME": 3
+            },
+            "multipliers": {
+            	"SPY_NETWORK": 2
+            }
+        }
+    },
+    {
+        "name": "SPY_NETWORK_INCREASE_LEVEL_TIME",
+        "value": {
+            "base": 1600,
+            "multipliers": {
+                "AGE_OF_INTRIGUE": 0.25,
+                "SPY_AGENCY": 0.67,
+                "AGE_OF_UNREST": 0.8
+            }
+        }
+    },
+        {
+        "name": "SPY_NETWORK_INCREASE_LEVEL_TIME_PER_LEVEL",
+        "value": {
+            "base": 2600,
+            "multipliers": {
+                "AGE_OF_INTRIGUE": 0.25,
+                "SPY_AGENCY": 0.67,
+                "AGE_OF_UNREST": 0.8
+            }
+        }
+    },
+    {
+        "name": "MAX_SPY_NETWORK_LEVEL",
+        "value": 60
+    },
+    {
+        "name": "CAPTURED_SPY_NETWORK_BONUS",
+        "value": {
+            "base": 10,
+            "AGE_OF_INTRIGUE": 40
+        }
+    },
+    {
+        "name": "RESEARCH",
+        "value": {
+            "base": 15,
+            "deltas": {
+                "MID_GAME": 5,
+                "LATE_GAME": 10,
+                "END_GAME": 15
+            }
+        }
+    },
+    {
+        "name": "CITY_PRODUCTION",
+        "value": 3
+    },
+    {
+        "name": "TOWN_PRODUCTION",
+        "value": 1
+    },
+    {
+        "name": "CITY_UPGRADE_COST",
+        "value": 600
+    },
+    {
+        "name": "TOWN_UPGRADE_COST",
+        "value": 300
+    },
+    {
+        "name": "UPGRADE_COST_EXPONENT",
+        "value": {
+            "base": 0.5,
+            "CITY_PLANNERS": 0
+        }
+    },
+    {
+        "name": "UPGRADE_SPEED_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+                "GOLDEN_AGE": 100,
+                "DARK_AGE": -50,
+                "FASTER_UPGRADE_CONSTRUCTION": 50,
+            }
+        }
+    },
+    {
+        "name": "MONSTER_NEST_MIN_TIME_EMPTY",
+        "value": {
+            "base": 72800,
+            "multipliers": {
+                "AGE_OF_MONSTERS": 0.5,
+                "AGE_OF_MADNESS": 0.5,
+                "AGE_OF_PIRACY": 0.5
+            }
+        }
+    },
+    {
+        "name": "MONSTER_NEST_RESPAWN_CHANCE_MULT",
+        "value": {
+            "base": 1,
+            "multipliers": {
+                "AGE_OF_MONSTERS": 1000,
+                "AGE_OF_MADNESS": 1000,
+                "AGE_OF_PIRACY": 1000,
+            }
+        }
+    },
+    {
+        "name": "TOWN_BASE_UNREST",
+        "value": {
+            "base": -20,
+            "deltas": {
+                "AGE_OF_UNREST": 30,
+                "AGE_OF_MADNESS": 30,
+                "QUIET_AGE": -10,
+                "LONG_SUMMER": 20,
+                "AGE_OF_PIETY": -10,
+                "SECURITY_MINISTRY": -15,
+                "BUREAUCRACY_LESS_UNREST": -5,
+                "IRON_FIST": -20,
+                "OPIUM": -10,
+                "SILK": -5,
+                "WINE": -5,
+                "FLOATHONEY": -10,
+                "FROST_WURMS": -5,
+                "INCENSE": -5,
+                "HEART": -15
+            }
+        }
+    },
+    {
+        "name": "CITY_BASE_UNREST",
+        "value": {
+            "base": 10,
+            "deltas": {
+                "AGE_OF_UNREST": 30,
+                "AGE_OF_MADNESS": 30,
+                "QUIET_AGE": -10,
+                "LONG_SUMMER": 20,
+                "AGE_OF_PIETY": -10,
+                "INDUSTRIAL_REVOLUTION": 20,
+                "SECURITY_MINISTRY": -15,
+                "BUREAUCRACY_LESS_UNREST": -5,
+                "IRON_FIST": -20,
+                "OPIUM": -10,
+                "SILK": -5,
+                "WINE": -5,
+                "FLOATHONEY": -10,
+                "FROST_WURMS": -5,
+                "INCENSE": -5,
+                "HEART": -15
+            }
+        }
+    },
+    {
+    	"name": "CITY_REP_UNREST",
+    	"value": {
+    		"base": 0,
+			"cases": [
+    			{
+    				"bonuses": [ "REIGN_OF_TERROR", "HATED" ],
+    				"value": -15
+    			},
+    			{
+    				"bonuses": [ "REIGN_OF_TERROR", "DISLIKED" ],
+    				"value": -8
+    			},
+    			{
+    				"bonuses": [ "PILLAR", "LOVED" ],
+    				"value": -30
+    			},
+    			{
+    				"bonuses": [ "PILLAR", "LIKED" ],
+    				"value": -15
+    			},
+    			{
+    				"bonuses": [ "LOVED" ],
+    				"value": -10
+    			},
+    			{
+    				"bonuses": [ "LIKED" ],
+    				"value": -5
+    			}
+    		]
+    	}
+    },
+    {
+    	"name": "UNREST_MAP_SIZE_OFFSET",
+    	"value": 9
+    },
+    {
+        "name": "CITY_UNREST",
+        "value": {
+            "base": 190,
+            "deltas": {
+            	"ISOLATIONIST": 50,
+                "MID_GAME": -50,
+                "LATE_GAME": -110,
+                "END_GAME": -140,
+                "LONG_WINTER": 100
+            }
+        }
+    },
+    {
+        "name": "TOWN_UNREST",
+        "value": {
+            "base": 65,
+            "deltas": {
+            	"ISOLATIONIST": 30,
+                "MID_GAME": -30,
+                "LATE_GAME": -40,
+                "END_GAME": -65,
+                "LONG_WINTER": -65
+            }
+        }
+    },
+    {
+        "name": "POST_RAID_UNREST",
+        "value": 20
+    },
+    {
+        "name": "STRIKE_UNREST",
+        "value": 20
+    },
+    {
+        "name": "POST_RAID_UNREST_TIME",
+        "value": 56000
+    },
+    {
+        "name": "DISCONNECTED_FROM_CAPITAL_UNREST",
+        "value": 25
+    },
+    {
+        "name": "UNREST_REDUCTION_PER_DEFENCES_MAINTENANCE",
+        "value": 2.0
+    },
+    {
+        "name": "UNREST_REDUCTION_PER_GARRISON_MAINTENANCE",
+        "value": 2.0
+    },
+    {
+        "name": "FOMENTING_UNREST_UNREST",
+        "value": 30
+    },
+    {
+        "name": "FOMENTING_UNREST_TIME",
+        "value": 67200
+    },
+    {
+        "name": "NO_TAKEOVER_SELECTED_UNREST",
+        "value": 20
+    },
+    {
+        "name": "ECON_DAMAGE_RECOVERY_TIME",
+        "value": {
+            "base": 180000,
+            "QUIET_AGE": 90000
+        }
+    },
+    {
+        "name": "EXPEDITION_MS",
+        "value": 56000,
+    },
+    {
+        "name": "CAN_SEE_EVERYTHING",
+        "value": {
+        	"base": false,
+        	"INFORMANTS": true
+        },
+    },
+    {
+        "name": "SPY_CAN_SEE_LOCAL_INSIDES",
+        "value": 20,
+    },
+    {
+        "name": "SPY_CAN_INSPECT_FLEETS",
+        "value": 30,
+    },
+    {
+        "name": "SPY_CAN_VIEW_ALL_CITIES",
+        "value": 40,
+    },
+    {
+        "name": "SPY_CAN_SEE_ALL_INSIDES",
+        "value": 50,
+    },
+	{
+        "name": "CORONATION_REPUTATION",
+        "value": 80
+    },
+    {
+        "name": "CORONATION_TIME",
+        "value": 180000
+    },
+    {
+        "name": "CORONATION_COST_PER_CITY",
+        "value": 15
+    },
+    {
+        "name": "RITUAL_COST_PER_SITE",
+        "value": 7
+    },
+    {
+        "name": "TIME_PER_REP_DECAY",
+        "value": 120000
+    },
+    
+    {
+        "name": "RECENT_LEVEL_CHANGE_TIMEOUT",
+        "value": 240000
+    },
+    {
+        "name": "TRUCE_TIME",
+        "value": 145600
+    },
+    {
+        "name": "RESEARCH_TREATY_BREAK_COST",
+        "value": 6
+    },
+    {
+        "name": "TRADE_TREATY_BREAK_COST",
+        "value": 5
+    },
+    {
+        "name": "TRIBUTE_BREAK_COST",
+        "value": 6
+    },
+    {
+        "name": "TRIBUTE_CANCEL_COST",
+        "value": 3
+    },
+    {
+        "name": "WAR_BREAK_COST",
+        "value": 0
+    },
+    {
+        "name": "TRUCE_BREAK_COST",
+        "value": 5
+    },
+    {
+        "name": "PEACE_BREAK_COST",
+        "value": 0
+    },
+    {
+        "name": "NON_AGGRESSION_PACT_BREAK_COST",
+        "value": 8
+    },
+    {
+        "name": "DEFENSIVE_PACT_BREAK_COST",
+        "value": 12
+    },
+    {
+        "name": "ALLIANCE_BREAK_COST",
+        "value": 20
+    },
+    {
+        "name": "CANCELLED_ULTIMATUM_COST",
+        "value": 3
+    },
+    {
+        "name": "FAILED_FALSE_ULTIMATUM_COST",
+        "value": 6
+    },
+    {
+        "name": "MIN_ULTIMATUM_REPUTATION",
+        "value": 20
+    },
+    {
+        "name": "ORIGINAL_OWNER_CLAIM_STRENGTH",
+        "value": 12
+    },
+    {
+        "name": "DISTANCE_TO_NEAREST_TOWN_CLAIM_BASE",
+        "value": 8
+    },
+    {
+        "name": "DISTANCE_TO_NEAREST_TOWN_CLAIM_MULTIPLIER",
+        "value": 0.2
+    },
+    {
+        "name": "FLEET_STRENGTH_CLAIM_DIVIDER",
+        "value": 1000
+    },
+    {
+        "name": "MAX_FLEET_STRENGTH_CLAIM_STRENGTH",
+        "value": 20
+    },
+    {
+        "name": "PREVIOUSLY_AWARDED_CLAIM_STRENGTH",
+        "value": -5
+    },
+    {
+        "name": "BESIEGED_CITY_INCOME_REDUCTION_PERCENTAGE",
+        "value": 25
+    },
+    {
+        "name": "TRIBUTE_INCOME_PAID_PERCENTAGE",
+        "value": {
+        	"base": 10,
+        	"multipliers": {
+        		"OVERLORDS": 2
+        	}
+        }
+    },
+    {
+        "name": "DEFENSIVE_PACT_INCOME_GAINED_PERCENTAGE",
+        "value": {
+            "base": 0,
+            "COOPERATION": 15
+        }
+    },
+    {
+        "name": "ALLIANCE_INCOME_GAINED_PERCENTAGE",
+        "value": {
+            "base": 0,
+            "COOPERATION": 15
+        }
+    },
+    {
+        "name": "TRADE_TREATY_INCOME_GAINED_PERCENTAGE",
+        "value": {
+            "base": 10,
+            "deltas": {
+                "TRADERS": 10,
+                "TRADING": 4,
+                "TRADING_HUB": 4,
+                "OPIUM": 4,
+                "SILK": 2,
+                "WINE": 2,
+                "FLOATHONEY": 4,
+                "FROST_WURMS": 4,
+                "INCENSE": 2,
+                "TEA": 2,
+                "COFFEE": 2,
+                "AGE_OF_COMMERCE": 5,
+                "EXPEDITION_SEEDS": 4
+            }
+        }
+    },
+    {
+        "name": "RESEARCH_TREATY_RESEARCH_GAINED_PERCENTAGE",
+        "value": {
+        	"base": 15,
+        	"JOINT_EFFORTS": 30
+        }
+    },
+    {
+        "name": "RESEARCH_COST_DECREASE_PERCENT_FOR_TREATY",
+        "value": 40
+    },
+    {
+    	"name": "AIRSHIP_CONSTRUCTION_SPEED_PERCENTAGE_BONUS",
+    	"value": 0
+    },
+    {
+    	"name": "LANDSHIP_CONSTRUCTION_SPEED_PERCENTAGE_BONUS",
+    	"value": 0
+    },
+    {
+        "name": "BUILDING_CONSTRUCTION_SPEED_PERCENTAGE_BONUS",
+        "value": {
+            "base": 0,
+            "deltas": {
+                "FASTER_BUILDING_CONSTRUCTION": 50,
+            }
+        }
+    },
+    {
+    	"name": "AIRSHIP_COST_MULTIPLIER",
+    	"value": {
+    		"base": 1,
+    		"multipliers": {
+    			"CHEAP_WOOD": 0.85,
+    			"DEEP_MINES": 0.95,
+    			"GREAT_FORESTS": 0.9,
+    			"CHEAP_STEEL": 0.9
+			}
+    	}
+    },
+    {
+    	"name": "LANDSHIP_COST_MULTIPLIER",
+    	"value": {
+    		"base": 0.75,
+    		"multipliers": {
+    			"WOLFPACK": 0.7,
+    			"CHEAP_WOOD": 0.85,
+    			"CHEAP_STEEL": 0.9,
+    			"WINGED_WHEEL": 0.7
+			}
+    	}
+    },
+    {
+        "name": "BUILDING_COST_MULTIPLIER",
+        "value": {
+        	"base": 0.5,
+        	"multipliers": {
+        		"CHEAP_STONE": 0.8,
+        		"STONE_RUINS": 0.9,
+        		"ISOLATIONIST": 0.5,
+        		"CASTLE": 0.8
+        	}
+        }
+    },
+    {
+    	"name": "AIRSHIP_MAINTENANCE_MULTIPLIER",
+    	"value": {
+    	    "base": 1,
+    	    "multipliers": {
+    	        "AXE": 0.7
+    	    }
+    	}
+    },
+    {
+    	"name": "LANDSHIP_MAINTENANCE_MULTIPLIER",
+    	"value": {
+    		"base": 0.8,
+    		"multipliers": {
+    			"WOLFPACK": 0.7
+			}
+    	}
+    },
+    {
+        "name": "BUILDING_MAINTENANCE_MULTIPLIER",
+        "value": {
+        	"base": 0.8,
+        	"multipliers": {
+        		"ISOLATIONIST": 0.5
+        	}
+        }
+    },
+    {
+        "name": "CAN_SEE_RITUAL_SITES",
+        "value": {
+            "base": false,
+            "PLACES_OF_POWER": true
+        }
+    },
+    {
+        "name": "CAN_DO_FINAL_RITUAL",
+        "value": {
+            "base": false,
+            "FINAL_RITUAL": true
+        }
+    },
+    {
+        "name": "CAN_EVENTUALLY_DO_FINAL_RITUAL",
+        "value": {
+            "base": false,
+            "WORM_EYE_CULT": true
+        }
+    },
+    {
+        "name": "CAN_CORONATE",
+        "value": {
+            "base": true,
+            "WORM_EYE_CULT": false
+        }
+    },
+    {
+        "name": "FINAL_RITUAL_TIME",
+        "value": 180000
+    },
+    {
+        "name": "DELEGATION_SNUB_GRIEVANCES",
+        "value": 10
+    },
+    {
+        "name": "DELEGATION_SNUB_REP_LOSS",
+        "value": 4
+    },
+    {
+        "name": "UNANSWERED_INSULT_GRIEVANCES",
+        "value": 10
+    },
+    {
+        "name": "UNANSWERED_INSULT_REP_LOSS",
+        "value": 4
+    },
+    {
+        "name": "NO_GRIEVANCES_DELEGATION_SENDER_REP_GAIN",
+        "value": {
+        	"base": 4,
+        	"MAGNIFICENT": 8
+        }
+    },
+    {
+        "name": "NO_GRIEVANCES_DELEGATION_RECEIVER_REP_GAIN",
+        "value": 2
+    },
+    {
+        "name": "SENDER_GRIEVANCES_DELEGATION_SENDER_REP_GAIN",
+        "value": {
+        	"base": 2,
+        	"MAGNIFICENT": 4
+        }
+    },
+    {
+        "name": "SENDER_GRIEVANCES_DELEGATION_SENDER_GRIEVANCES_LOSS",
+        "value": 10
+    },
+    {
+        "name": "RECEIVER_GRIEVANCES_DELEGATION_SENDER_REP_GAIN",
+        "value": {
+        	"base": 2,
+        	"MAGNIFICENT": 4
+        }
+    },
+    {
+        "name": "RECEIVER_GRIEVANCES_DELEGATION_RECEIVER_REP_GAIN",
+        "value": 4
+    },
+    {
+        "name": "RECEIVER_GRIEVANCES_DELEGATION_RECEIVER_GRIEVANCES_LOSS",
+        "value": 10
+    },
+    {
+        "name": "ANSWERED_INSULT_GRIEVANCES",
+        "value": 10
+    },
+    {
+        "name": "ANSWERED_INSULT_REP_LOSS",
+        "value": 4
+    },
+    {
+        "name": "SEND_CHALLENGE_INTERVAL",
+        "value": 291200
+    },
+    {
+    	"name": "INSULT_1_PREFIX",
+    	"value": {
+    		"base": "INSULT_1_",
+    		"WORM_EYE_CULT": "CULTIST_INSULT_1_"
+    	}
+    },
+    {
+    	"name": "INSULT_1_NUM",
+    	"value": {
+    		"base": 13,
+    		"WORM_EYE_CULT": 7
+    	}
+    },
+    {
+    	"name": "INSULT_2_PREFIX",
+    	"value": {
+    		"base": "INSULT_2_",
+    		"WORM_EYE_CULT": "CULTIST_INSULT_2_"
+    	}
+    },
+    {
+    	"name": "INSULT_2_NUM",
+    	"value": {
+    		"base": 37,
+    		"WORM_EYE_CULT": 6
+    	}
+    },
+    {
+    	"name": "DELEGATION_PREFIX",
+    	"value": {
+    		"base": "DELEGATION_",
+    		"WORM_EYE_CULT": "CULTIST_DELEGATION_"
+    	}
+    },
+    {
+    	"name": "DELEGATION_NUM",
+    	"value": {
+    		"base": 27,
+    		"WORM_EYE_CULT": 9
+    	}
+    },
+    {
+    	"name": "DELEGATION_ACCEPTED_PREFIX",
+    	"value": "DELEGATION_ACCEPTED_"
+    },
+    {
+    	"name": "DELEGATION_ACCEPTED_NUM",
+    	"value": 5
+    },
+    {
+    	"name": "DELEGATION_REJECTED_PREFIX",
+    	"value": {
+    		"base": "DELEGATION_REJECTED_",
+    		"cases": [
+    			{
+    				"bonuses": [ "WORM_EYE_CULT" ],
+    				"value": "CULTIST_DELEGATION_REJECTED_"
+    			},
+    			{
+    				"bonuses": [ "REVOLUTION" ],
+    				"value": "REVOLUTIONARY_DELEGATION_REJECTED_"
+    			}
+    		]
+    	}
+    },
+    {
+    	"name": "DELEGATION_REJECTED_NUM",
+    	"value": {
+    		"base": 22,
+    		"cases": [
+    			{
+    				"bonuses": [ "WORM_EYE_CULT" ],
+    				"value": 3
+    			},
+    			{
+    				"bonuses": [ "REVOLUTION" ],
+    				"value": 3
+    			}
+    		]
+    	}
+    },
+    {
+    	"name": "SUBMISSION_REP_LOSS",
+    	"value": 6
+    },
+    {
+    	"name": "SUBMISSION_REP_GAIN",
+    	"value": 3
+    },
+    {
+    	"name": "CONQUER_HATED_CITY_REP_GAIN",
+    	"value": 3
+    },
+    {
+    	"name": "CONQUER_LOVED_CITY_REP_LOSS",
+    	"value": 3
+    },
+    {
+    	"name": "TOWN_DEFENCE_BUDGET",
+    	"value": {
+    	    "base": 7,
+    	    "multipliers": {
+    	        "AXE": 0,
+    	        "CASTLE": 2
+    	    }
+    	}
+    },
+    {
+    	"name": "CITY_DEFENCE_BUDGET",
+    	"value": {
+    	    "base": 15,
+    	    "multipliers": {
+    	        "AXE": 0,
+    	        "CASTLE": 2
+    	    }
+    	}
+    },
+    {
+        "name": "CAPITAL_EXTRA_DEFENCE_BUDGET",
+        "value": {
+    	    "base": 10,
+    	    "multipliers": {
+    	        "AXE": 0,
+    	        "CASTLE": 2
+    	    }
+    	}
+    },
+    {
+    	"name": "EMPIRE_BASE_INCOME",
+    	"value": {
+    		"base": 0,
+    		"WEALTHY": 20
+    	}
+    },
+    {
+        "name": "CAN_DO_INTRIGUE",
+        "value": {
+            "base": false,
+            "AGENTS_OF_CHAOS": true
+        }
+    },
+    {
+        "name": "INTRIGUE_FAILURE_RATE",
+        "value": {
+            "base": 70,
+            "AGENTS_OF_CHAOS": 50
+        }
+    },
+    {
+        "name": "MAX_UNREST_REDUCTION_FROM_DEFENCES",
+        "value": 30
+    },
+    {
+        "name": "CREW_XP_FROM_MONSTER_NESTS",
+        "value": {
+            "base": 1,
+            "LOST_FLOTILLA": 5
+        }
+    },
+    {
+        "name": "VICTORY_MESSAGE",
+        "value": {
+            "base": "victory_loved",
+            "REVOLUTION": "victory_REVOLUTION"
+        }
+    },
+    { "name": "VICTORY_IMAGE", "value": "victory" },
+    {
+        "name": "LOVED_VICTORY_MESSAGE",
+        "value": {
+            "base": "victory_normal",
+            "REVOLUTION": "victory_REVOLUTION"
+        }
+    },
+    { "name": "LOVED_VICTORY_IMAGE", "value": "victory" },
+    {
+        "name": "HATED_VICTORY_MESSAGE",
+        "value": {
+            "base": "victory_hated",
+            "REVOLUTION": "victory_REVOLUTION"
+        }
+    },
+    { "name": "HATED_VICTORY_IMAGE", "value": "victory" },
+    { "name": "ALLIANCE_VICTORY_MESSAGE", "value": "victory_alliance" },
+    { "name": "ALLIANCE_VICTORY_IMAGE", "value": "victory" },
+    { "name": "LOVED_ALLIANCE_VICTORY_MESSAGE", "value": "victory_alliance_loved" },
+    { "name": "LOVED_ALLIANCE_VICTORY_IMAGE", "value": "victory" },
+    { "name": "HATED_ALLIANCE_VICTORY_MESSAGE", "value": "victory_alliance_hated" },
+    { "name": "HATED_ALLIANCE_VICTORY_IMAGE", "value": "victory" },
+    { "name": "CORONATION_VICTORY_MESSAGE", "value": "victory_coronation" },
+    { "name": "CORONATION_VICTORY_IMAGE", "value": "victory" },
+    { "name": "RITUAL_VICTORY_MESSAGE", "value": "victory_ritual" },
+    { "name": "RITUAL_VICTORY_IMAGE", "value": "victory" },
+    {
+        "name": "DEFEAT_MESSAGE",
+        "value": {
+            "base": "defeat_normal",
+            "REVOLUTION": "defeat_REVOLUTION"
+        }
+    },
+    { "name": "DEFEAT_IMAGE", "value": "defeat" },
+    {
+        "name": "CORONATION_DEFEAT_MESSAGE",
+        "value": {
+            "base": "defeat_coronation",
+            "REVOLUTION": "defeat_coronation_REVOLUTION"
+        }
+    },
+    { "name": "CORONATION_DEFEAT_IMAGE", "value": "defeat" },
+    {
+        "name": "RITUAL_DEFEAT_MESSAGE",
+        "value": {
+            "base": "defeat_ritual",
+            "WORM_EYE": "defeat_ritual_WORM_EYE"
+        }
+    },
+    { "name": "RITUAL_DEFEAT_IMAGE", "value": "defeat" },
+    {
+        "name": "SHOT_FLAMMABILITY",
+        "value": {
+            "base": 1,
+            "EFFIGY": 4
+        }
+    }
+]

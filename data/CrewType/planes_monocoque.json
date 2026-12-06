@@ -1,0 +1,573 @@
+[
+     {
+        "name": "monocoque_triplane",
+        "shipWeaponsDodge": 46,
+        "ammoCapacity": 100,
+        "rearmTime": 3000,
+        "isMachine": true,
+        "doesWork": false,
+        "doesGuard": false,
+        "canBoard": false,
+        "shootsShips": true,
+        "canFly": true,
+        "crashesOnDeath": true,
+        "canWalk": false,
+        "airXMinSpeed": 0.3,
+        "airXTopSpeed": 0.91,
+        "airUpTopSpeed": 0.26,
+        "airDownTopSpeed": 0.26,
+        "airXAcceleration": 0.00013,
+        "airUpAcceleration": 0.000065,
+        "airDownAcceleration": 0.00065,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": 0.3,
+        "launchMaxXSpeed": 0.3,
+        "launchMinYSpeed": -0.06,
+        "launchMaxYSpeed": -0.04,
+        "launchLength": 1500,
+        "popOutDelayMin": 1800,
+        "popOutDelayRange": 300,
+        "strafeOvershoot": 200,
+        "penDmg": 11,
+        "weaponReload": 150,
+        "barrelX": 64,
+        "barrelY": 11,
+        "shotSpeed": 0.7,
+        "inaccuracy": 0.004,
+        "maxRange": 450,
+        "shootTroopsRange": 300,
+        "interceptTroops": false,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 23,
+        "minWorkingHP": 1,
+        "returnToRepairHP": 9,
+        "msPerHPRepaired": 2000,
+        "animLook": "triplane",
+        "simpleLookImg": {
+            "src": "spritesheet",
+            "x": 742,
+            "y": 390,
+            "w": 67,
+            "h": 37
+        },
+        "recolorOriginalA": { "r": 217, "g": 213, "b": 203 },
+        "recolorReplacementA": "COA_2",
+        "recolorOriginalB": { "r": 187, "g": 66, "b": 29 },
+        "recolorReplacementB": "COA_1",
+        "supplyCost": 2,
+        "shot": { "src": "spritesheet", "x": 48, "y": 304, "w": 1, "h": 1 },
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticleExternal": "damaged_spark",
+        "explosionSize": 1.8,
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["gatling0", "gatling5", "gatling6"],
+                    "volume": {
+                        "min": 0.5,
+                        "max": 0.6
+                    },
+                    "pitch": {
+                        "min": 0.7,
+                        "max": 0.8
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "launchSnd": {
+            "layers": [
+                {
+                    "variations": ["plane"],
+                    "volume": 1,
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+    },
+    
+    {
+        "name": "monocoque_bomber",
+        "ammoCapacity": 12,
+        "shipWeaponsDodge": 26,
+        "rearmTime": 8000,
+        "isMachine": true,
+        "doesWork": false,
+        "doesGuard": false,
+        "canBoard": false,
+        "shootsShips": true,
+        "canFly": true,
+        "crashesOnDeath": true,
+        "canWalk": false,
+        "airXMinSpeed": 0.25,
+        "airXTopSpeed": 0.78,
+        "airUpTopSpeed": 0.13,
+        "airDownTopSpeed": 0.13,
+        "airXAcceleration": 0.000104,
+        "airUpAcceleration": 0.000039,
+        "airDownAcceleration": 0.00039,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": 0.3,
+        "launchMaxXSpeed": 0.3,
+        "launchMinYSpeed": -0.03,
+        "launchMaxYSpeed": -0.02,
+        "launchLength": 1500,
+        "popOutDelayMin": 3000,
+        "popOutDelayRange": 300,
+        "strafeOvershoot": 200,
+        "blastDmg": 70,
+        "blastSplashRadius": 40,
+        "hitExplosionSize": 1.5,
+        "missExplosionSize": 0.7,
+        "weaponReload": 1300,
+        "barrelX": 69,
+        "barrelY": 34,
+        "shotSpeed": 0.25,
+        "inaccuracy": 0.005,
+        "maxRange": 700,
+        "bombs": true,
+        "shootTroopsRange": 0,
+        "interceptTroops": false,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 36,
+        "minWorkingHP": 1,
+        "returnToRepairHP": 12,
+        "msPerHPRepaired": 1000,
+        "animLook": "bomber",
+        "simpleLookImg": {
+            "src": "spritesheet",
+            "x": 822,
+            "y": 430,
+            "w": 103,
+            "h": 40
+        },
+        "recolorOriginalA": { "r": 135, "g": 160, "b": 96 },
+        "recolorReplacementA": "COA_2",
+        "recolorOriginalB": { "r": 217, "g": 203, "b": 177 },
+        "recolorReplacementB": "COA_1",
+        "supplyCost": 3,
+        "shot": { "src": "spritesheet", "x": 641, "y": 81, "w": 12, "h": 5 },
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticleExternal": "damaged_spark",
+        "explosionSize": 3.8,
+        "launchSnd": {
+            "layers": [
+                {
+                    "variations": ["plane"],
+                    "volume": 1.3,
+                    "pitch": {
+                        "min": 0.75,
+                        "max": 0.85
+                    }
+                }
+            ]
+        },
+    },
+    
+    {
+        "name": "monocoque_rocket_plane",
+        "ammoCapacity": 12,
+        "shipWeaponsDodge": 52,
+        "rearmTime": 4000,
+        "isMachine": true,
+        "doesWork": false,
+        "doesGuard": false,
+        "canBoard": false,
+        "shootsShips": true,
+        "canFly": true,
+        "crashesOnDeath": true,
+        "canWalk": false,
+        "airXMinSpeed": 0.4,
+        "airXTopSpeed": 1.04,
+        "airUpTopSpeed": 0.585,
+        "airDownTopSpeed": 0.78,
+        "airXAcceleration": 0.00052,
+        "airUpAcceleration": 0.000078,
+        "airDownAcceleration": 0.00104,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": 0.4,
+        "launchMaxXSpeed": 0.4,
+        "launchMinYSpeed": -0.09,
+        "launchMaxYSpeed": -0.04,
+        "launchLength": 1500,
+        "popOutDelayMin": 1800,
+        "popOutDelayRange": 300,
+        "strafeOvershoot": 400,
+        "blastDmg": 26,
+        "blastSplashRadius": 35,
+        "weaponReload": 300,
+        "aimForCenter": true,
+        "barrelX": 64,
+        "barrelY": 11,
+        "shotSpeed": 0.55,
+        "inaccuracy": 0.006,
+        "hitExplosionSize": 2.1,
+        "missExplosionSize": 1.1,
+        "maxRange": 600,
+        "minRange": 60,
+        "shootTroopsRange": 300,
+        "interceptTroops": false,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 20,
+        "minWorkingHP": 1,
+        "returnToRepairHP": 9,
+        "msPerHPRepaired": 2000,
+        "animLook": "rocket_plane",
+        "simpleLookImg": {
+            "src": "modules",
+            "x": 353,
+            "y": 306,
+            "w": 62,
+            "h": 31
+        },
+        "recolorOriginalA": { "r": 217, "g": 213, "b": 203 },
+        "recolorReplacementA": "COA_1",
+        "recolorOriginalB": { "r": 187, "g": 66, "b": 29 },
+        "recolorReplacementB": "COA_2",
+        "supplyCost": 2,
+        "shot": { "src": "spritesheet", "x": 150, "y": 304, "w": 23, "h": 5 },
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticleExternal": "damaged_spark",
+        "explosionSize": 1.8,
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": [ "rocket0", "rocket1", "rocket2", "rocket3", "rocket4", "rocket5" ],
+                    "volume": 1.4,
+                    "pitch": {
+                        "min": 1.1,
+                        "max": 1.35,
+                        "distance": [
+                            0, 1.3,
+                            3000, 0.5
+                        ]
+                    }
+                }
+            ]
+        },
+        "launchSnd": {
+            "layers": [
+                {
+                    "variations": ["plane"],
+                    "volume": 1,
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+    },
+    
+    {
+        "name": "monocoque_torpedo_bomber",
+        "shipWeaponsDodge": 33,
+        "ammoCapacity": 1,
+        "aimForCenter": true,
+        "rearmTime": 14000,
+        "isMachine": true,
+        "doesWork": false,
+        "doesGuard": false,
+        "canBoard": false,
+        "shootsShips": true,
+        "canFly": true,
+        "crashesOnDeath": true,
+        "canWalk": false,
+        "airXMinSpeed": 0.3,
+        "airXTopSpeed": 0.65,
+        "airUpTopSpeed": 0.65,
+        "airDownTopSpeed": 0.91,
+        "airXAcceleration": 0.00065,
+        "airUpAcceleration": 0.000117,
+        "airDownAcceleration": 0.00156,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": 0.4,
+        "launchMaxXSpeed": 0.5,
+        "launchMinYSpeed": -0.09,
+        "launchMaxYSpeed": -0.04,
+        "launchLength": 1500,
+        "popOutDelayMin": 3000,
+        "popOutDelayRange": 300,
+        "strafeOvershoot": 1000,
+        "blastDmg": 115,
+        "blastSplashRadius": 50,
+        "hitExplosionSize": 2.5,
+        "missExplosionSize": 1.3,
+        "weaponReload": 500,
+        "barrelX": 60,
+        "barrelY": 21,
+        "shotSpeed": 0.4,
+        "inaccuracy": 0.0016,
+        "baseInaccuracy": 10,
+        "maxRange": 1100,
+        "shootTroopsRange": 0,
+        "interceptTroops": false,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 18,
+        "minWorkingHP": 1,
+        "returnToRepairHP": 7,
+        "msPerHPRepaired": 2000,
+        "animLook": "torpedo_bomber",
+        "simpleLookImg": {
+            "src": "spritesheet",
+            "x": 544,
+            "y": 699,
+            "w": 80,
+            "h": 30
+        },
+        "recolorOriginalA": { "r": 217, "g": 213, "b": 203 },
+        "recolorReplacementA": "COA_1",
+        "recolorOriginalB": { "r": 187, "g": 66, "b": 29 },
+        "recolorReplacementB": "COA_2",
+        "supplyCost": 2,
+        "shot": { "src": "spritesheet", "x": 549, "y": 675, "w": 24, "h": 4 },
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticleExternal": "damaged_spark",
+        "explosionSize": 2.7,
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "launchSnd": {
+            "layers": [
+                {
+                    "variations": ["plane"],
+                    "volume": 0.7,
+                    "pitch": {
+                        "min": 1.1,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+    },
+    
+    {
+        "name": "monocoque_biplane",
+        "ammoCapacity": 100,
+        "shipWeaponsDodge": 59,
+        "rearmTime": 3000,
+        "isMachine": true,
+        "doesWork": false,
+        "doesGuard": false,
+        "canBoard": false,
+        "shootsShips": true,
+        "canFly": true,
+        "crashesOnDeath": true,
+        "canWalk": false,
+        "airXMinSpeed": 0.45,
+        "airXTopSpeed": 1.17,
+        "airUpTopSpeed": 0.78,
+        "airDownTopSpeed": 1.04,
+        "airXAcceleration": 0.00078,
+        "airUpAcceleration": 0.000091,
+        "airDownAcceleration": 0.0013,
+        "airOvershoot": 0.5,
+        "launchMinXSpeed": 0.5,
+        "launchMaxXSpeed": 0.5,
+        "launchMinYSpeed": -0.09,
+        "launchMaxYSpeed": -0.04,
+        "launchLength": 1000,
+        "popOutDelayMin": 3000,
+        "popOutDelayRange": 300,
+        "strafeOvershoot": 400,
+        "penDmg": 6,
+        "weaponReload": 150,
+        "barrelX": 60,
+        "barrelY": 8,
+        "shotSpeed": 1.1,
+        "inaccuracy": 0.001,
+        "maxRange": 400,
+        "shootTroopsRange": 400,
+        "interceptTroops": true,
+        "crewEffectiveness": 0,
+        "goingUpSpeedMult": 0.9,
+        "maxHP": 18,
+        "minWorkingHP": 1,
+        "returnToRepairHP": 7,
+        "msPerHPRepaired": 2000,
+        "animLook": "biplane",
+        "simpleLookImg": {
+            "src": "spritesheet",
+            "x": 748,
+            "y": 441,
+            "w": 62,
+            "h": 31
+        },
+        "recolorOriginalA": { "r": 217, "g": 203, "b": 177 },
+        "recolorReplacementA": "COA_1",
+        "recolorOriginalB": { "r": 187, "g": 66, "b": 29 },
+        "recolorReplacementB": "COA_2",
+        "supplyCost": 2,
+        "shot": { "src": "spritesheet", "x": 48, "y": 304, "w": 1, "h": 1 },
+        "shouts": "crew",
+        "deathSnd": {
+            "layers": [
+                {
+                    "variations": ["death0", "death1", "death2", "death3", "death4"],
+                    "volume": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "pitch": {
+                        "min": 0.8,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+        "bloodParticleExternal": "damaged_spark",
+        "explosionSize": 1.7,
+        "coughSnd": {
+            "layers": [
+                {
+                    "variations": ["cough0", "cough1", "cough2", "cough3"],
+                    "volume": {
+                        "min": 0.3,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 0.9,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackSnd": {
+            "layers": [
+                {
+                    "variations": ["gatling0", "gatling5", "gatling6"],
+                    "volume": {
+                        "min": 0.2,
+                        "max": 0.4
+                    },
+                    "pitch": {
+                        "min": 1.0,
+                        "max": 1.1
+                    }
+                }
+            ]
+        },
+        "attackParticle": "muzzle_small",
+        "launchSnd": {
+            "layers": [
+                {
+                    "variations": ["plane"],
+                    "volume": 0.7,
+                    "pitch": {
+                        "min": 1.1,
+                        "max": 1.2
+                    }
+                }
+            ]
+        },
+    }
+]

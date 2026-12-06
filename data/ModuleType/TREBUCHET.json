@@ -1,0 +1,91 @@
+[
+	{
+		"name": "FLIPPED_TREBUCHET",
+		"flippedFrom": "TREBUCHET"
+	},
+	{
+		"name": "TREBUCHET",
+		"categories": ["WEAPONS"], "sort": 50,
+		"isWeapon": true,
+		"w": 11, "h": 17,
+		"appearance": { "src": "modules2", "x": 52, "y": 26, "w": 11, "h": 17 },
+		"externalSubColor": { "r": 123, "g": 66, "b": 27 },
+		"mask": { "x": 52, "y": 26 },
+		"external": true,
+		"topOnly": true,
+		"moveDelay": 600,
+		"hp": 650,
+		"ignoreHPAdjacency": true,
+		"fireHP": 0,
+		"weight": 800,
+		"cost": 100,
+		"crew": 4,
+		"recommendedCrew": 5, "recommendedGuards": 1,
+		"producesHorizontalDrag": false,
+		"muzzleFlash": false,
+		"hasArcingShot": true,
+		"shotSpeed": 0.85,
+		"arcGravity": 0.00025,
+		"penDmg": 70,
+		"penSplashRadius": 45,
+		"reload": 8000,
+		"clip": 1,
+		"recoilForce": 0.9,
+		"inaccuracy": 0.001,
+		"accuracyVsAirships": 0.75,
+		"accuracyFromAirships": 0.75,
+		"optimumRange": 400,
+		"maxXRange": 2800,
+        "maxUpRange": 200,
+		"fireArc": { "direction": "forwards", "degrees": 60 },
+		"shotDelay": 200,
+		"muzzleCenterX": 2,
+		"muzzleCenterY": 0.5,
+		"muzzleLength": 0,
+		"weaponAppearance": {
+			"shot": { "src": "modules", "x": 147, "y": 451, "w": 13, "h": 13 },
+			"ignoreBarrelRotation": true,
+			"barrelAnimation": {
+                "interval": 64,
+                "frames": [
+                    { "src": "modules2", "x": 384, "y": 80, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 80, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 800, "y": 80, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 384, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 688, "y": 752, "w": 366, "h": 272 },
+                    { "src": "modules2", "x": 688, "y": 752, "w": 366, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 592, "y": 416, "w": 208, "h": 272 },
+                    { "src": "modules2", "x": 480, "y": 752, "w": 208, "h": 272 },
+                ]
+            },
+			"barrelX": -32, "barrelY": 0,
+			"recoil": 0,
+			"impactParticle": "rock_bit", "numImpactParticles": 20
+		},
+		"fireSound": {
+            "layers": [
+                {
+                    "variations": [ "creak_6" ],
+                    "volume": 0.5,
+                    "pitch": {
+                        "min": 1.1,
+                        "max": 1.3,
+                        "distance": [
+                            0, 1.3,
+                            3000, 0.5
+                        ]
+                    }
+                }
+            ]
+        },
+	}
+]

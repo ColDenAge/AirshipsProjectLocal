@@ -1,0 +1,446 @@
+[
+	{
+		"name": "GRASS",
+		"sort": -999,
+		"removeCost": 3,
+		"addCost": 4,
+		"canPlace": true,
+		"canPlaceInMissionEditor": true,
+		"canOverhang": false,
+		"damageMultiplier": 0.5,
+		"hp": 30,
+		"armour": 11,
+		"weight": 100,
+		"landFormationRemoveStopper": true,
+		"destroyParticle": "dust",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"appearances": {
+			"normal": {
+				"src": "landscapeNormal",
+				"frames": [
+					{ "x": 24, "y": 0, "w": 1, "h": 2 },
+					{ "x": 25, "y": 0, "w": 1, "h": 2 },
+					{ "x": 26, "y": 0, "w": 1, "h": 2 },
+					{ "x": 27, "y": 0, "w": 1, "h": 2 },
+					{ "x": 24, "y": 0, "w": 1, "h": 2, "flipped": true },
+					{ "x": 25, "y": 0, "w": 1, "h": 2, "flipped": true },
+					{ "x": 26, "y": 0, "w": 1, "h": 2, "flipped": true },
+					{ "x": 27, "y": 0, "w": 1, "h": 2, "flipped": true }
+				]
+			},
+			"snow": {
+				"src": "landscapeWinter",
+				"frames": [
+					{ "x": 24, "y": 0, "w": 1, "h": 2 },
+					{ "x": 25, "y": 0, "w": 1, "h": 2 },
+					{ "x": 26, "y": 0, "w": 1, "h": 2 },
+					{ "x": 27, "y": 0, "w": 1, "h": 2 },
+					{ "x": 24, "y": 0, "w": 1, "h": 2, "flipped": true },
+					{ "x": 25, "y": 0, "w": 1, "h": 2, "flipped": true },
+					{ "x": 26, "y": 0, "w": 1, "h": 2, "flipped": true },
+					{ "x": 27, "y": 0, "w": 1, "h": 2, "flipped": true }
+				]
+			},
+		},
+	},
+	{
+		"name": "GRASS_POPPIES",
+		"deriveFrom": "GRASS",
+		"sort": -998,
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 0, "y": 8 },
+						{ "x": 0, "y": 8, "flipped": true },
+						{ "x": 1, "y": 8 },
+						{ "x": 1, "y": 8, "flipped": true },
+						{ "x": 2, "y": 8 },
+						{ "x": 2, "y": 8, "flipped": true },
+						{ "x": 3, "y": 8 },
+						{ "x": 3, "y": 8, "flipped": true },
+						{ "x": 4, "y": 8 },
+						{ "x": 4, "y": 8, "flipped": true },
+						{ "x": 5, "y": 8 },
+						{ "x": 5, "y": 8, "flipped": true },
+						{ "x": 6, "y": 8 },
+						{ "x": 6, "y": 8, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 0, "y": 8 },
+						{ "x": 0, "y": 8, "flipped": true },
+						{ "x": 1, "y": 8 },
+						{ "x": 1, "y": 8, "flipped": true },
+						{ "x": 2, "y": 8 },
+						{ "x": 2, "y": 8, "flipped": true },
+						{ "x": 3, "y": 8 },
+						{ "x": 3, "y": 8, "flipped": true },
+						{ "x": 4, "y": 8 },
+						{ "x": 4, "y": 8, "flipped": true },
+						{ "x": 5, "y": 8 },
+						{ "x": 5, "y": 8, "flipped": true },
+						{ "x": 6, "y": 8 },
+						{ "x": 6, "y": 8, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_RED_FLOWERS",
+		"deriveFrom": "GRASS",
+		"sort": -998,
+		"externalApps": {
+			"normal": {
+				"y": -2,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 0, "y": 4, "w": 1, "h": 2  },
+						{ "x": 0, "y": 4, "w": 1, "h": 2, "flipped": true },
+						{ "x": 1, "y": 4, "w": 1, "h": 2  },
+						{ "x": 1, "y": 4, "w": 1, "h": 2, "flipped": true },
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 0, "y": 8 },
+						{ "x": 0, "y": 8, "flipped": true },
+						{ "x": 1, "y": 8 },
+						{ "x": 1, "y": 8, "flipped": true },
+						{ "x": 2, "y": 8 },
+						{ "x": 2, "y": 8, "flipped": true },
+						{ "x": 3, "y": 8 },
+						{ "x": 3, "y": 8, "flipped": true },
+						{ "x": 4, "y": 8 },
+						{ "x": 4, "y": 8, "flipped": true },
+						{ "x": 5, "y": 8 },
+						{ "x": 5, "y": 8, "flipped": true },
+						{ "x": 6, "y": 8 },
+						{ "x": 6, "y": 8, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_WHITE_FLOWERS",
+		"deriveFrom": "GRASS",
+		"sort": -998,
+		"externalApps": {
+			"normal": {
+				"y": -2,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 3, "y": 4, "w": 1, "h": 2  },
+						{ "x": 3, "y": 4, "w": 1, "h": 2, "flipped": true },
+						{ "x": 2, "y": 4, "w": 1, "h": 2  },
+						{ "x": 2, "y": 4, "w": 1, "h": 2, "flipped": true },
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 0, "y": 8 },
+						{ "x": 0, "y": 8, "flipped": true },
+						{ "x": 1, "y": 8 },
+						{ "x": 1, "y": 8, "flipped": true },
+						{ "x": 2, "y": 8 },
+						{ "x": 2, "y": 8, "flipped": true },
+						{ "x": 3, "y": 8 },
+						{ "x": 3, "y": 8, "flipped": true },
+						{ "x": 4, "y": 8 },
+						{ "x": 4, "y": 8, "flipped": true },
+						{ "x": 5, "y": 8 },
+						{ "x": 5, "y": 8, "flipped": true },
+						{ "x": 6, "y": 8 },
+						{ "x": 6, "y": 8, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_RED_FLOWERS_SHORT",
+		"deriveFrom": "GRASS",
+		"sort": -998,
+		"externalApps": {
+			"normal": {
+				"y": -2,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 0, "y": 6, "w": 1, "h": 2  },
+						{ "x": 0, "y": 6, "w": 1, "h": 2, "flipped": true },
+						{ "x": 1, "y": 6, "w": 1, "h": 2  },
+						{ "x": 1, "y": 6, "w": 1, "h": 2, "flipped": true },
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 0, "y": 8 },
+						{ "x": 0, "y": 8, "flipped": true },
+						{ "x": 1, "y": 8 },
+						{ "x": 1, "y": 8, "flipped": true },
+						{ "x": 2, "y": 8 },
+						{ "x": 2, "y": 8, "flipped": true },
+						{ "x": 3, "y": 8 },
+						{ "x": 3, "y": 8, "flipped": true },
+						{ "x": 4, "y": 8 },
+						{ "x": 4, "y": 8, "flipped": true },
+						{ "x": 5, "y": 8 },
+						{ "x": 5, "y": 8, "flipped": true },
+						{ "x": 6, "y": 8 },
+						{ "x": 6, "y": 8, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_WHITE_FLOWERS_SHORT",
+		"deriveFrom": "GRASS",
+		"sort": -998,
+		"externalApps": {
+			"normal": {
+				"y": -2,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 3, "y": 6, "w": 1, "h": 2  },
+						{ "x": 3, "y": 6, "w": 1, "h": 2, "flipped": true },
+						{ "x": 2, "y": 6, "w": 1, "h": 2  },
+						{ "x": 2, "y": 6, "w": 1, "h": 2, "flipped": true },
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 0, "y": 8 },
+						{ "x": 0, "y": 8, "flipped": true },
+						{ "x": 1, "y": 8 },
+						{ "x": 1, "y": 8, "flipped": true },
+						{ "x": 2, "y": 8 },
+						{ "x": 2, "y": 8, "flipped": true },
+						{ "x": 3, "y": 8 },
+						{ "x": 3, "y": 8, "flipped": true },
+						{ "x": 4, "y": 8 },
+						{ "x": 4, "y": 8, "flipped": true },
+						{ "x": 5, "y": 8 },
+						{ "x": 5, "y": 8, "flipped": true },
+						{ "x": 6, "y": 8 },
+						{ "x": 6, "y": 8, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_FLOATPLANT",
+		"deriveFrom": "GRASS",
+		"sort": -997,
+		"lift": 50,
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+				"frames": [
+					{ "x": 7, "y": 8 },
+					{ "x": 7, "y": 8, "flipped": true },
+					{ "x": 8, "y": 8 },
+					{ "x": 8, "y": 8, "flipped": true },
+					{ "x": 9, "y": 8 },
+					{ "x": 9, "y": 8, "flipped": true },
+					{ "x": 10, "y": 8 },
+					{ "x": 10, "y": 8, "flipped": true },
+					{ "x": 11, "y": 8 },
+					{ "x": 11, "y": 8, "flipped": true },
+					{ "x": 12, "y": 8 },
+					{ "x": 12, "y": 8, "flipped": true }
+				]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 7, "y": 8 },
+						{ "x": 7, "y": 8, "flipped": true },
+						{ "x": 8, "y": 8 },
+						{ "x": 8, "y": 8, "flipped": true },
+						{ "x": 9, "y": 8 },
+						{ "x": 9, "y": 8, "flipped": true },
+						{ "x": 10, "y": 8 },
+						{ "x": 10, "y": 8, "flipped": true },
+						{ "x": 11, "y": 8 },
+						{ "x": 11, "y": 8, "flipped": true },
+						{ "x": 12, "y": 8 },
+						{ "x": 12, "y": 8, "flipped": true }
+					]
+				}
+			},
+		},
+		"particleEmitter": {
+			"type": "susp_block_spark",
+			"emitProbability": 0.00002
+		}
+	},
+	{
+		"name": "GRASS_ROCK",
+		"deriveFrom": "GRASS",
+		"sort": -996,
+		"destroyParticle": "rock_bit",
+		"destroySound": {
+			"layers": [
+				{
+					"variations": ["soft_impact0", "soft_impact1", "soft_impact2"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				},
+				{
+					"variations": ["stones"],
+					"volume": {
+						"min": 0.9,
+						"max": 1.1
+					},
+					"pitch": {
+						"min": 0.8,
+						"max": 1.2
+					}
+				}
+			]
+		},
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 28, "y": 0 },
+						{ "x": 28, "y": 0, "flipped": true },
+						{ "x": 29, "y": 0 },
+						{ "x": 29, "y": 0, "flipped": true },
+						{ "x": 30, "y": 0 },
+						{ "x": 30, "y": 0, "flipped": true },
+						{ "x": 31, "y": 0 },
+						{ "x": 31, "y": 0, "flipped": true },
+						{ "x": 32, "y": 0 },
+						{ "x": 32, "y": 0, "flipped": true }
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 28, "y": 0 },
+						{ "x": 28, "y": 0, "flipped": true },
+						{ "x": 29, "y": 0 },
+						{ "x": 29, "y": 0, "flipped": true },
+						{ "x": 30, "y": 0 },
+						{ "x": 30, "y": 0, "flipped": true },
+						{ "x": 31, "y": 0 },
+						{ "x": 31, "y": 0, "flipped": true },
+						{ "x": 32, "y": 0 },
+						{ "x": 32, "y": 0, "flipped": true }
+					]
+				}
+			},
+		},
+	},
+	{
+		"name": "GRASS_SUSPENDIUM",
+		"deriveFrom": "GRASS",
+		"sort": -995,
+		"lift": 150,
+		"destroyParticle": "susp_block_spark",
+		"externalTopApps": {
+			"normal": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeNormal",
+					"frames": [
+						{ "x": 24, "y": 8 },
+						{ "x": 25, "y": 8 },
+						
+						{ "x": 35, "y": 8 },
+						{ "x": 36, "y": 8 },
+						{ "x": 24, "y": 8, "flipped": true },
+						{ "x": 25, "y": 8, "flipped": true },
+						
+						{ "x": 35, "y": 8, "flipped": true },
+						{ "x": 36, "y": 8, "flipped": true },
+					]
+				}
+			},
+			"snow": {
+				"y": -1,
+				"appearance": {
+					"src": "landscapeWinter",
+					"frames": [
+						{ "x": 24, "y": 8 },
+						{ "x": 25, "y": 8 },
+						
+						{ "x": 35, "y": 8 },
+						{ "x": 36, "y": 8 },
+						{ "x": 24, "y": 8, "flipped": true },
+						{ "x": 25, "y": 8, "flipped": true },
+						
+						{ "x": 35, "y": 8, "flipped": true },
+						{ "x": 36, "y": 8, "flipped": true },
+					]
+				}
+			},
+		},
+		"particleEmitter": {
+			"type": "susp_block_spark",
+			"emitProbability": 0.0001
+		}
+	}
+]

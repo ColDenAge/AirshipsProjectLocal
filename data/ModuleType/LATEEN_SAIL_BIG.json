@@ -1,0 +1,82 @@
+[
+    {
+        "name": "LATEEN_SAIL_BIG",
+        "categories": ["PROPULSION"],
+        "availableFor": ["AIRSHIP"],
+        "armourType": "MAST",
+        "isSail": true,
+        "external": true,
+        "w": 7,
+        "h": 5,
+        "appearance": {
+            "src": "normalsail",
+            "x": 4,
+            "y": 11,
+            "w": 7,
+            "h": 5
+        },
+        "mask": {
+            "x": 4,
+            "y": 11
+        },
+        "externalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 4,
+                    "y": 33,
+                    "w": 7,
+                    "h": 5
+                }
+            }
+        ],
+        "damagedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 21,
+                    "y": 33,
+                    "w": 7,
+                    "h": 5
+                }
+            }
+        ],
+        "destroyedExternalAppearances": [
+            {
+                "x": 0,
+                "y": 0,
+                "appearance": {
+                    "src": "normalsail",
+                    "x": 38,
+                    "y": 33,
+                    "w": 7,
+                    "h": 5
+                }
+            }
+        ],
+        "externalSubColor": { "r": 217, "g": 203, "b": 177 },
+        "externalDrawPriority": true,
+        "windows": [],
+        "hp": 150,
+        "fireHP": 75,
+        "moveDelay": 600,
+        "weight": 170,
+        "cost": 60,
+        "propulsion": 0.19,
+        "producesHorizontalDrag": false,
+        "crew": 3,
+        "recommendedCrew": 4,
+        "upDoors": [ 3 ],
+        "canOccupy": [
+            { "x": 3, "y": 0 },
+            { "x": 3, "y": 1 },
+            { "x": 3, "y": 2 },
+            { "x": 3, "y": 3 },
+            { "x": 3, "y": 4 },
+        ]
+    },
+]
